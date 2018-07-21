@@ -1,8 +1,8 @@
-Spis treści
+# Spis treści
 
-# I. Wstęp
+## I. Wstęp
 
-# II. Kontekst
+## II. Kontekst
 
 - Historia - ludzie, przestrzeń
 
@@ -10,7 +10,7 @@ Spis treści
 
 - Proces, Program, Projekt
 
-# III. Badania
+## III. Badania
 
 - Badania zlecone
 
@@ -18,7 +18,7 @@ Spis treści
 
 - Co z tego wynika
 
-# IV. W poszukiwaniu alternatyw
+## IV. W poszukiwaniu alternatyw
 
 - Wizja społeczna
 
@@ -26,7 +26,7 @@ Spis treści
 
 - Co z tego wynika 
 
-# V. Dąbrowa po dwu latach
+## V. Dąbrowa po dwu latach
 
 - To co jest
 
