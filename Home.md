@@ -4,32 +4,32 @@
 
 ## II. Kontekst
 
-- Historia - ludzie, przestrzeń
+- [[Historia - ludzie, przestrzeń]]
 
-- Rzecz o rewitalizacji
+- [[Rzecz o rewitalizacji]]
 
-- Proces, Program, Projekt
+- [[Proces, Program, Projekt]]
 
 ## III. Badania
 
-- Badania zlecone
+- [[Badania zlecone]]
 
-- Rozpoznanie bojem
+- [[Rozpoznanie bojem]]
 
-- Co z tego wynika
+- [[Co z tego wynika 1]]
 
 ## IV. W poszukiwaniu alternatyw
 
-- Wizja społeczna
+- [[Wizja społeczna]]
 
-- Wizja profesjonalistów
+- [[Wizja profesjonalistów]]
 
-- Co z tego wynika 
+- [[Co z tego wynika 2]]
 
 ## V. Dąbrowa po dwu latach
 
-- To co jest
+- [[To co jest]]
 
-- proces dokąd zmierzamy
+- [[Proces dokąd zmierzamy]]
 
-- pytania
+- [[Pytania]]
