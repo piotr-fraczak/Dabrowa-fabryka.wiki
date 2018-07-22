@@ -6,6 +6,8 @@ Nie jest to książka badawcza. Między badaniem, a obserwacją jest ważna ró�
 
 Czy nie jest tak jednak, że każdy, nawet najbardziej nowatorski, eksperyment opiera się na pewnych - już jakoś sprawdzonych - teoriach, na doświadczeniach innych. Oczywiście każda innowacja jakoś czerpie z posiadanej wiedzy. Jednak zarówno kontekst (społeczne otoczenie) jak i nowatorskie zestawienie tych teorii i doświadczeń każe nam wątpić w przewidywalność obserwowanego procesu. Dlatego jest to eksperyment.  
 
+Dlatego ta książka jest raczej próbą opisu pewnego procesu, który zdarzył się w Dąbrowie Górniczej w latach 2015-2019 ?? (ten tom dotyczy okresu do końca 2017). Postaram się pokazać jak to było. Dodatkowo - na podstawie tego  opisu, a także różnych prób porównywania tegoż eksperymentu do innych, znanych mi doświadczeń, będziemy próbować stworzyć model (a właściwie zbiór, w miarę kompatybilnych ze sobą, modeli cząstkowych). Te - w dużej mierze - hipotezy pozwolą, mam nadzieję podjąć z perspektywy innych miejsc weryfikację istotności stworzonych modeli i ich multiplikowowalność w innych warunkach i miejscach. 
+
 ## II. Kontekst
 
 - [[Historia - ludzie, przestrzeń]]
