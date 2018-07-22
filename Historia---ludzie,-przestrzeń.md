@@ -4,6 +4,10 @@ Ale wiedza o "szlaku" może nie być przeszkodą ale skarbnicą wiedzy, doświad
 
 ## Społeczna historia Dąbrowy
 
-Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu 
+Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu XIX i XX wieku wiąże się z rozwojem gospodarczym i sprawnością instytucji pod koniec XX wieku. Więcej Putnam twierdzi "współcześnie występująca zależność pomiędzy obywatelskością i gospodarką odzwierciedla przede wszystkim wpływ tradycji obywatelskich na gospodarkę, a nie odwrotnie" (s. 240), zaś "[d]obry rząd jest we Włoszech produktem ubocznym amatorskich zespołów muzycznych i klubów piłkarskich a nie modlitwy" (s. 274), czyli zależy od umiejętności (teraz i w historii) samoorganizacji i samopomocy (oczywiście także tej organizowanej przy Kościele Katolickim). 
+
+O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
+
+Dąbrowa rozwijać się na dobre zaczęła dopiero pod zaborem pruskim[1](pp) - bo w latach 1795-1806 Zagłębie podobnie jak Warszawa znalazła się czasowo w obszarze Prus. Z tego też względu jedna z najważniejszych kopalnie (obecnie miejscu tej kopalni znajdują się Park Hallera oraz Park Wodny Nemo) nosiła miano Reden od nazwiska pruskiego urzędnika. 
 
 ## Przestrzenna historia Dąbrowa 
