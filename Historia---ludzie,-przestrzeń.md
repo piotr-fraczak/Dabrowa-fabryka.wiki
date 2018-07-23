@@ -2,33 +2,49 @@ Ważnym elementem otoczenia życia publicznego, a w tym i działań społecznych
 
 Ale wiedza o "szlaku" może nie być przeszkodą ale skarbnicą wiedzy, doświadczeń pomysłów. Zrozumienia tego jak się zachowujemy, odkrycia potrzeb. Dlatego musimy pochylić się nad "szlakiem", na którym jest Dąbrowa Górnicza i jej centrum. 
 
-## Społeczna historia Dąbrowy
+# Społeczna historia Dąbrowy
 
 Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu XIX i XX wieku wiąże się z rozwojem gospodarczym i sprawnością instytucji pod koniec XX wieku. Więcej Putnam twierdzi "współcześnie występująca zależność pomiędzy obywatelskością i gospodarką odzwierciedla przede wszystkim wpływ tradycji obywatelskich na gospodarkę, a nie odwrotnie" (s. 240), zaś "[d]obry rząd jest we Włoszech produktem ubocznym amatorskich zespołów muzycznych i klubów piłkarskich a nie modlitwy" (s. 274), czyli zależy od umiejętności (teraz i w historii) samoorganizacji i samopomocy (oczywiście także tej organizowanej przy Kościele Katolickim). 
 
 O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
 
-### Górnicy 
+Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów: 
+* do 1864 (do  upadku powstania styczniowego i uwłaszczenia chłopów), 
+* do 1894 (początek sprawowania władzy przez Mikołaja II), 
+* do 1905 (do czasu rewolucji)
+* do 1914 (wybuch wojny)
+* do 1
+
+## do 1964
+
+### Górnicy jako kategoria
 
 Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
 Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
 
+$ powstają Kasy Brackie dla Korpusu Górniczego
+
+$ 1861 m.in. z inicjatywy [[Stanisław Kontkiewicz|Stanisława Kontkiewicza]] [[Stowarzyszenie Biblioteczne w Dąbrowie|Stowarzyszenie Biblioteczne ]]
+
+### Powstanie styczniowe
+
+Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać. 
+
 ### Komitet Budowy Kościoła
-Jednym z ważnych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Konsekracja świątyni odbyła się w 1912 roku.
+Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Konsekracja świątyni odbyła się w 1912 roku. 
+
+### Rewolucja 1905
+
+### Do 1918
+
 
 ==Najważniejsze daty==
 
-powstają Kasy Brackie dla Korpusu Górniczego
 
 
-1861 m.in. z inicjatywy [[Stanisław Kontkiewicz|Stanisława Kontkiewicza]] [[Stowarzyszenie Biblioteczne w Dąbrowie|Stowarzyszenie Biblioteczne ]]
-
-1867 górnicy wystawili kaplicę murowaną
 
 1883 prace nad powołaniem m.in. z inicjatywy [[Leopold Piwowar|Leopolda Piwowara]] Towarzystwo Spożywców "Nadzieja". W 1903 spółdzielnia dysponowała 5 sklepami
-
-
 
 1887 powołano komitet budowy świątyni ewangelickiej
 
