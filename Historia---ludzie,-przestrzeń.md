@@ -8,6 +8,22 @@ Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywate
 
 O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
 
-Dąbrowa rozwijać się na dobre zaczęła dopiero pod zaborem pruskim  - bo w latach 1795-1806 Zagłębie podobnie jak Warszawa znalazła się czasowo w obszarze Prus. Z tego też względu jedna z najważniejszych kopalnie (obecnie miejscu tej kopalni znajdują się Park Hallera oraz Park Wodny Nemo) nosiła miano Reden od nazwiska pruskiego urzędnika. 
+Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
+
+Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
+
+### Komitet Budowy Kościoła
+Jednym z ważnych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Konsekracja świątyni odbyła się w 1912 roku.
+
+
+
 
 ## Przestrzenna historia Dąbrowa 
+Dąbrowa rozwijać się na dobre zaczęła dopiero pod zaborem pruskim {1 s. 172 i nast}  - bo w latach 1795-1806 Zagłębie podobnie jak Warszawa znalazła się czasowo w obszarze Prus. Z tego też względu jedna z najważniejszych kopalnie (obecnie miejscu tej kopalni znajdują się Park Hallera oraz Park Wodny Nemo) nosiła miano Reden - od nazwiska pruskiego urzędnika. 
+
+
+## Przypisy
+
+{1} Rafał Wiktor Kowalczyk "Powstanie i rozwój przemysłu w Dąbrowie Górniczej" w DG 
+
+{2} Jacek Szpak życie społeczno politycne oraz ludność i jej struktura społęczno-zawodowa w DG
