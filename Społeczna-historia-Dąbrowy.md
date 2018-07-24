@@ -37,13 +37,17 @@ Przy parafii tworzy się silny ośrodek działań społecznych, którego animato
 
 ### Resursa Obywatelska
 
-Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia Towarzystwa Klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
+Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) liczącego 133 osoby klubu towarzyskiego . Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia Towarzystwa Klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
+
+Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość) tu siedzibe miał 
 
 
 
 ## Rewolucja 1905
 
-### Do 1918
+
+1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
+## Do 1918
 
 
 ==Najważniejsze daty==
