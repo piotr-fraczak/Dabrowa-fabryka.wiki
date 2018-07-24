@@ -19,7 +19,7 @@ Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresi
 
 $ powstają Kasy Brackie dla Korpusu Górniczego
 
-$ 1861 ???? m.in. z inicjatywy [[Stanisław Kontkiewicz|Stanisława Kontkiewicza]] [[Stowarzyszenie Biblioteczne w Dąbrowie|Stowarzyszenie Biblioteczne ]]
+$ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, które w 1863 liczy 58 osób. Biblioteka i jej oddziały istniały jeszcze pod koniec wieku. {3 s. 352}
 
 ### Powstanie styczniowe
 
@@ -28,17 +28,17 @@ Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tere
 ## Do 1905
 
 ### Komitet Budowy Kościoła
-Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. 
+Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Ostatecznie konsekracja świątyni odbyła się w 1912 roku. 
 
-Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które Tw 1910 utrzymywało cztery ochronki dla 185 dzieci.
+Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
 
 
-Konsekracja świątyni odbyła się w 1912 roku. 
 
-###
-1895 Resursa Obywatelska
 
-Punktem przełomowym w życiu Dąbrowy było powstanie Resursy, czyli zarejestrowanego (pod koniec 1894 r) klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885).
+### Resursa Obywatelska
+
+Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia Towarzystwa Klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
+
 
 
 ## Rewolucja 1905
@@ -134,4 +134,6 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 
 {1} Rafał Wiktor Kowalczyk "Powstanie i rozwój przemysłu w Dąbrowie Górniczej" w DG 
 
-{2} Jacek Szpak życie społeczno polityczne oraz ludność i jej struktura społęczno-zawodowa w DG
+{2} Jacek Szpak Życie społeczno polityczne oraz ludność i jej struktura społeczno-zawodowa w DG
+
+{3} Dariusz Nawrot, Jacek Szpak Życie codzienne mieszkańców Dąbrowy Górniczej w DG
