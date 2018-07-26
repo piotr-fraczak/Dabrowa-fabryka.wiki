@@ -27,7 +27,8 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 ###Kadra techniczna
 
-W 1891 w Dąbrowie powstał oddział Cesarskiego Towarzystwa Technicznego  (szybko rozwiazany. 
+Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem była Dąbrowa. Jak wspomina Srokowski "Ustaliło się od dawna w państwie rosyjskim, że w każdym obwodzie górniczym odbywały się od czasu do czasu zjazdy przemysłowców górniczych danego obwodu"{5 
+W 1891 w Dąbrowie powstał oddział Cesarskiego Towarzystwa Technicznego  (szybko rozwiązany). 
 
 1896 otwarto Sekcję Górniczo-Hutniczą Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu s. 354
 
@@ -162,3 +163,8 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 {2} Jacek Szpak Życie społeczno polityczne oraz ludność i jej struktura społeczno-zawodowa w DG
 
 {3} Dariusz Nawrot, Jacek Szpak Życie codzienne mieszkańców Dąbrowy Górniczej w DG
+
+{4}
+
+{5} Srokowski
+
