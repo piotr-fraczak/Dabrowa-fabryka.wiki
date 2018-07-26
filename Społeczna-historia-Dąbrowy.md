@@ -1,6 +1,8 @@
 Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu XIX i XX wieku wiąże się z rozwojem gospodarczym i sprawnością instytucji pod koniec XX wieku. Więcej Putnam twierdzi "współcześnie występująca zależność pomiędzy obywatelskością i gospodarką odzwierciedla przede wszystkim wpływ tradycji obywatelskich na gospodarkę, a nie odwrotnie" (s. 240), zaś "[d]obry rząd jest we Włoszech produktem ubocznym amatorskich zespołów muzycznych i klubów piłkarskich a nie modlitwy" (s. 274), czyli zależy od umiejętności (teraz i w historii) samoorganizacji i samopomocy (oczywiście także tej organizowanej przy Kościele Katolickim). 
 
-O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
+O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia obywatelskie w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
+
+Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów (podział na hanysów i gorali ciągle jeszcze udowadnia, że tradycje mają znaczenie po dziś dzień), ale także od biednej i wiejskiej Kongresówki 
 
 Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów: 
 * do 1864 (do  upadku powstania styczniowego i uwłaszczenia chłopów), 
@@ -11,7 +13,9 @@ Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów:
 
 # do 1964
 
-### Górnicy jako kategoria
+## Zagłębie przemysłowe
+
+###Górnicy jako kategoria
 
 Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
@@ -21,11 +25,27 @@ $ powstają Kasy Brackie dla Korpusu Górniczego
 
 $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, które w 1863 liczy 58 osób. Biblioteka i jej oddziały istniały jeszcze pod koniec wieku. {3 s. 352}
 
-### Powstanie styczniowe
+###Kadra techniczna
+
+W 1891 w Dąbrowie powstał oddział Cesarskiego Towarzystwa Technicznego  (szybko rozwiazany. 
+
+1896 otwarto Sekcję Górniczo-Hutniczą Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu s. 354
+
+### Związki zawodowe 
+
+1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
+
+Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
+
+## Działalność samorządowo niepodległościowa 
+
+
+
+###Powstanie styczniowe
 
 Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać. 
 
-## Do 1905
+##kwestie religijno-narodowościowe
 
 ### Komitet Budowy Kościoła
 Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Ostatecznie konsekracja świątyni odbyła się w 1912 roku. 
@@ -37,17 +57,18 @@ Przy parafii tworzy się silny ośrodek działań społecznych, którego animato
 
 ### Resursa Obywatelska
 
-Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) liczącego 133 osoby klubu towarzyskiego . Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia Towarzystwa Klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
+Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) liczącego 133 osoby klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia to właśnie towarzystwa klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
 
-Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość) tu siedzibe miał 
+Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość), tu siedzibę swoją miało Towarzystwo Muzyczne
+
 
 
 
 ## Rewolucja 1905
 
-
-1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 ## Do 1918
+1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
+
 
 
 ==Najważniejsze daty==
