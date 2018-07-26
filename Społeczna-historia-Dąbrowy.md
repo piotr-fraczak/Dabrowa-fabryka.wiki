@@ -11,11 +11,11 @@ Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów:
 * do 1914 (wybuch wojny)
 * do 1
 
-# do 1964
+do 1964
 
-## Zagłębie przemysłowe
+# Zagłębie przemysłowe
 
-###Górnicy jako kategoria
+### Górnicy jako kategoria
 
 Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
@@ -25,16 +25,24 @@ $ powstają Kasy Brackie dla Korpusu Górniczego
 
 $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, które w 1863 liczy 58 osób. Biblioteka i jej oddziały istniały jeszcze pod koniec wieku. {3 s. 352}
 
-###Kadra techniczna
+### Kadra techniczna
 
-Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem była Dąbrowa. Jak wspomina Srokowski "Ustaliło się od dawna w państwie rosyjskim, że w każdym obwodzie górniczym odbywały się od czasu do czasu zjazdy przemysłowców górniczych danego obwodu"{5 
-W 1891 w Dąbrowie powstał oddział Cesarskiego Towarzystwa Technicznego  (szybko rozwiązany). 
+Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem była Dąbrowa. 
 
-1896 otwarto Sekcję Górniczo-Hutniczą Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu s. 354
+Pierwszą próbą (nieudaną) zorganizowania było w 1891 roku powołanie oddziału Cesarskiego Towarzystwa Technicznego  (szybko rozwiązany). 
+
+W 1892 w Galicji zaczyna się organizować ruch inżynierów, absolwentów szkół politechnicznych. Szukają kontaktu z inżynierami z Królestwa i trafiają m.in. na pracującego w Dąbrowie Stanisława Kontkiewicza, który zostaje przewodniczącym międzyzaborowej "Delegacji". Tenże szukając pomysłu na jawną działalność przedstawicielstwa w Królestwie w 1896 tworzy Sekcję Górniczo-Hutniczą (o numerze VII) przy Warszawskim Oddziale Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu. Oczywiście z siedzibą w Dąbrowie.  
+
+Równocześnie organizują się przemysłowcy. Jak wspomina Srokowski "Ustaliło się od dawna w państwie rosyjskim, że w każdym obwodzie górniczym odbywały się od czasu do czasu zjazdy przemysłowców górniczych danego obwodu"{5 s. 20}. Po trzecim zjeździe w Królestwie Polskim, który odbył się w 1893 roku, utworzono z wyboru Radę Zjazdu do stałej organizacji zjazdów posiadające swoje biuro w Dąbrowie (i przedstawicielstwo w Petersburgu i od 1913 w Warszawie).
+
+Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpracowali przy wydawaniu czasopisma "Przegląd Górniczo-Hutniczy", razem uczestniczyli w zjazdach górników w 1906 w Krakowie i w 1910 we Lwowie. Jak widać centrum życia intelektualnego przemysłu górniczego i hutniczego kwitło w ciągle jeszcze będącej formalnie wsią - Dąbrowie. 
+
+
 
 ### Związki zawodowe 
 
-1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
+1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni P
+iotrkowskiej w Sosnowcu i filią w Dabrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
 
