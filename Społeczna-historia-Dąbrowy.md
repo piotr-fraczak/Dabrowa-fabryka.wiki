@@ -41,7 +41,7 @@ Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpra
 
 ### Związki zawodowe 
 
-Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana.  
+Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym i 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
 
 1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
 
@@ -51,11 +51,11 @@ Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim 
 
 
 
-###Powstanie styczniowe
+### Powstanie styczniowe
 
 Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać. 
 
-##kwestie religijno-narodowościowe
+## kwestie religijno-narodowościowe
 
 ### Komitet Budowy Kościoła
 Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Ostatecznie konsekracja świątyni odbyła się w 1912 roku. 
@@ -71,7 +71,7 @@ Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zar
 
 Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość), tu siedzibę swoją miało Towarzystwo Muzyczne
 
-
+W Resursie również w roku 1912 z inicjatywy Oddziału Polskiego Towarzystwa Krajoznawczego w Zagłębiu stworzono muzeum geologiczne im. Zygmunta Glogera, które po I w.ś. i II w.ś. wskrzeszano w budynku szkoły górniczej
 
 
 ## Rewolucja 1905
