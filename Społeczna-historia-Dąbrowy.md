@@ -41,8 +41,9 @@ Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpra
 
 ### Związki zawodowe 
 
-1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni P
-iotrkowskiej w Sosnowcu i filią w Dabrowie 
+Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana.  
+
+1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
 
