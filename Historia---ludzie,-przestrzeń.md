@@ -8,3 +8,6 @@ Ale wiedza o "szlaku" może nie być przeszkodą ale skarbnicą wiedzy, doświad
 ## Przestrzenna historia Dąbrowa 
 Dąbrowa rozwijać się na dobre zaczęła dopiero pod zaborem pruskim {1 s. 172 i nast}  - bo w latach 1795-1806 Zagłębie podobnie jak Warszawa znalazła się czasowo w obszarze Prus. Z tego też względu jedna z najważniejszych kopalnie (obecnie miejscu tej kopalni znajdują się Park Hallera oraz Park Wodny Nemo) nosiła miano Reden - od nazwiska pruskiego urzędnika. 
 
+w latach 1834-1839 pomiędzy dwiema kopalniami REDEN i KSAWERY (później Koszalew) powstaje trzecia kolonia osadnicza Huta Bankowa. W "Opisie Królestwa Polskiego " z 1850 czytamy:  "Kolonia Reden, stopniowo aż do roku 1842 wznosząca się, już więcej do miasta ma podobieństwa, kolonie zaś Huta Bankowa i Ksawery czysto osadę fabryczną przedstawiają" 
+
+1858 przystanek towarowo-osobowy łączący zakłady przemysłowe z linią kolei warszawsko-wiedeńskiej 
