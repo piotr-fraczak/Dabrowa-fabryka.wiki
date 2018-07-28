@@ -11,3 +11,13 @@ Dąbrowa rozwijać się na dobre zaczęła dopiero pod zaborem pruskim {1 s. 172
 w latach 1834-1839 pomiędzy dwiema kopalniami REDEN i KSAWERY (później Koszalew) powstaje trzecia kolonia osadnicza Huta Bankowa. W "Opisie Królestwa Polskiego " z 1850 czytamy:  "Kolonia Reden, stopniowo aż do roku 1842 wznosząca się, już więcej do miasta ma podobieństwa, kolonie zaś Huta Bankowa i Ksawery czysto osadę fabryczną przedstawiają" 
 
 1858 przystanek towarowo-osobowy łączący zakłady przemysłowe z linią kolei warszawsko-wiedeńskiej 
+
+
+
+okres międzywojenney to kształtowanie miejskiego charakteru Dabrowy. w 1919 . rozpoczeto prace nad uporzadkowaniem, opracowano plany regulacyjne, rozpoczeto budowe wodociągów, uruchomiono tramwaje 
+
+pożyczka z 1926 - umożliwiła zapoczatkowanie budowy "kanalizacji, sieci wodociągowej i innych urzadzeń miesjkich  (...) zdążono jednak przeprowadzić korekty tras wielu ulic, zaznaczył sie też wyraźnie zasadniczy kierunek rozwoju przestrzennego Dąbrowy : Północ-południe z odchyleniem na wschód" ?
+
+duzy wpływ na dzisiejszy wygląd miasta miał budowa Kombinatu Metalurgicznego Huta "Katowice"
+
+w 1964 przystąpiono do budowy centrum - wykorzystując projekty nadesłane na ogólnopolski konkurs urbanistyczny
