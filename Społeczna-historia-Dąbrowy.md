@@ -4,22 +4,18 @@ O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polski
 
 Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów (podział na "hanysów" i "gorali" ciągle jeszcze udowadnia, że tradycje mają znaczenie po dziś dzień), ale także od biednej i wiejskiej Kongresówki 
 
-Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów: 
-* do 1864 (do  upadku powstania styczniowego i uwłaszczenia chłopów), 
-* do 1894 (początek sprawowania władzy przez Mikołaja II), 
-* do 1905 (do czasu rewolucji)
-* do 1914 (wybuch wojny)
-* do 1
+# Do odzyskania Niepodległości 
 
-do 1964
+To nie jest oczywiście jeden okres, a wiele różnych okresów. Jednak spróbujemy opowiedzieć to w sposób miarę uporządkowany i dotyczący tego co dla nas w kontekście tradycji samoorganizacji i form partycypacji może być najważniejsze i co w specjalny sposób wyróżnia Dąbrowę Górniczą. 
 
-# Zagłębie przemysłowe
+## Zagłębie przemysłowe
+To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła się ona dzięki rozwojowi przemysłu. Bezpośrednio wpływało to na dominujące formy samoorganizacji, opowiedzmy o - cieszącym się także dziś prestiżem zawodzie górnika, o formach samoorganizacji przemysłowców i kadry technicznej, oraz samoorganizacji robotników. 
 
 ### Górnicy jako kategoria
 
 Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
-Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
+>>Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
 
 $ powstają Kasy Brackie dla Korpusu Górniczego
 
@@ -40,10 +36,9 @@ Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpra
 
 ### Związki zawodowe 
 
-Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym i 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
+Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym chociażby 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
 
-
->>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na poczatku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
+Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na poczatku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
 1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
