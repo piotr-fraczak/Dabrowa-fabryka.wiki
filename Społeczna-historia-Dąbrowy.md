@@ -2,7 +2,7 @@ Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywate
 
 O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia obywatelskie w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
 
-Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów (podział na hanysów i gorali ciągle jeszcze udowadnia, że tradycje mają znaczenie po dziś dzień), ale także od biednej i wiejskiej Kongresówki 
+Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów (podział na "hanysów" i "gorali" ciągle jeszcze udowadnia, że tradycje mają znaczenie po dziś dzień), ale także od biednej i wiejskiej Kongresówki 
 
 Społeczną historię Dąbrowy podzieliliśmy na siedem ? okresów: 
 * do 1864 (do  upadku powstania styczniowego i uwłaszczenia chłopów), 
@@ -27,7 +27,7 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 ### Kadra techniczna
 
-Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem była Dąbrowa. 
+Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem dla samoorganizacji przemysłówców i inżynierów była Dąbrowa, która na przełomie XIX i XX stała się "największym skupiskiem inteligencji technicznej Zagłębia" {Dąbrowa Górnicza Od rzemiosła do przemysłu" 2009 s. 11} 
 
 Pierwszą próbą (nieudaną) zorganizowania było w 1891 roku powołanie oddziału Cesarskiego Towarzystwa Technicznego  (szybko rozwiązany). 
 
@@ -38,11 +38,12 @@ Równocześnie organizują się przemysłowcy. Jak wspomina Srokowski "Ustaliło
 Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpracowali przy wydawaniu czasopisma "Przegląd Górniczo-Hutniczy", razem uczestniczyli w zjazdach górników w 1906 w Krakowie i w 1910 we Lwowie. Jak widać centrum życia intelektualnego przemysłu górniczego i hutniczego kwitło w ciągle jeszcze będącej formalnie wsią - Dąbrowie. 
 
 
-
 ### Związki zawodowe 
 
 Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym i 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
 
+
+>>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na poczatku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
 1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
@@ -74,16 +75,48 @@ Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od p
 W Resursie również w roku 1912 z inicjatywy Oddziału Polskiego Towarzystwa Krajoznawczego w Zagłębiu stworzono muzeum geologiczne im. Zygmunta Glogera, które po I w.ś. i II w.ś. wskrzeszano w budynku szkoły górniczej
 
 
-## Rewolucja 1905
+Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał temu nie tylko rozwój przemysłu, który potrzebował ludzi do pracy, ale także bliskość granic, skąd przybywali
 
-## Do 1918
+------
 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
+==kilka dat==
+za {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
+
+1820 powstała w ramach kasy Brackiej przy Korpusie Górniczym pierwsza szkoła elementarna dla dzieci górnikók kop. Reden, opłacana ze składek potrącanych im z wynagrodzenia. 
+
+1844 przy Zarzadzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu. dawała ona publiczne występy
+
+Urzędnicy górniczy założyli stowarzyszenie "Biblioteka Dąbrowska", któremu przewodniczył Jan Hempel bibliotekarzem był Franciszek Parysiewicz
+
+1863 w starej Dabrowie, staraniem księdza Czarnieckiego, ze składek mieszkańców wzniesiono kapliczkę, w której kilka razy w roku odprawiał mszę ksiądz z Bendzina. (jest przy szpitalu miejskim ul legionów???)
+
+1872-1877 zbudowano pierwszy kośció p.w. św. Aleksandra - z dobrowolnych składek robotników. 
+
+1884 przy kopalni Flora zawiazała się spółdzielnia spożywców Nadzieja z czytelnią i biblioteką
+
+1887 powstaje teatr amatorski z reżyserem J. Kownackim. Ten sam reżyser w 1889 powołuje (na prośbę zainteresowanych) teatr robotniczy
+
+1906 6 stycznia zebranie założycielskie Oddziału "Uniwersytetu dla Wszystkich" 95 osób 
+- czynne były dwie biblioteki UdW oraz MSzkolnej
+
+1907 pracownicy kopalni Paryż założyli Spółdzielnie Spożywców "Robotnik" Otwarto sklepy w centrum Dąbrowy w kolonii Koszelew oraz uruchomiono świetlicę. Założono również Stowarzyszenie Spożywcze "Robotnik Katolicki" działało do 1925
+
+Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywatną
+
+1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
+
+1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
+
+1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej
+
+1912 Cecylia Kozłowska po likwidacji Towarzystwa Kultury Polskiej przejęła jego bibliotekę i jako prywatna prowadziła w domu Zębala przy szosowej
 
 
-==Najważniejsze daty==
+==pozostałe daty==
 
 
+1916 powstanie cechu ślusarsko-kowalskiego ?
 
 
 1883 prace nad powołaniem m.in. z inicjatywy [[Leopold Piwowar|Leopolda Piwowara]] Towarzystwo Spożywców "Nadzieja". W 1903 spółdzielnia dysponowała 5 sklepami
