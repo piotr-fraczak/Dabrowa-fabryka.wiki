@@ -39,13 +39,14 @@ Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpra
 Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym chociażby 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
 
 Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na poczatku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
+
 1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
 
-## Działalność samorządowo niepodległościowa 
+## Działalność samorządowo-niepodległościowa 
 
-
+E tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej dużo większe natężenie
 
 ### Powstanie styczniowe
 
@@ -58,8 +59,7 @@ Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była akty
 
 Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
 
-
-
+## Edukacja i Kultura
 
 ### Resursa Obywatelska
 
