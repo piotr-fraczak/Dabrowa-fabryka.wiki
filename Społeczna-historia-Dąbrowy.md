@@ -40,7 +40,13 @@ Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpra
 
 Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym chociażby 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
 
-Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na początku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
+Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. 
+
+1. Od budowy kapliczki do Stowarzyszenia
+
+Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Już ponoć {por. 8} w 1863 w starej Dąbrowie, staraniem księdza Czarnieckiego, ze składek mieszkańców wzniesiono kapliczkę, w której kilka razy w roku odprawiał mszę ksiądz z Będzina. (jest przy szpitalu miejskim ul legionów???). W każdym razie przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie dopiero w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Zaangażowany w budowę świątyni był - przybyły w 1897 do parafii - proboszcz Grzegorz Augustynik (1847-1929), który angażując się w działalność społeczną i narodową nie był mile widziany przez władzę. I mimo, że jego społeczne zaangażowanie w środowisku miało być alternatywą dla ruchu socjalistycznego w 1902 r. zostaje odsunięty z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym" (9 s. ). Wraca do Dąbrowy w 1906 i znów angażuje się w działalność. Walczy o kontynuowanie budowy kościoła, zakłada Stowarzyszenie Robotników Chrześcijańskich (SRCh), które w jakimś stopniu pełni funkcje związku zawodowego - występowano w imieniu robotników w konfliktach z pracodawcami i prowadzono doradztwo prawne, powołano kasy; chorobową, wypadkową, oszczędnościowo-pożyczkową, pogrzebową. Jednak przede wszystkim jest organizacją kulturalną-edukacyjną. Organizuje wykłady, prowadzono bibliotekę, kółko teatralne. Buduje dom ludowy. W 1912 roku podczas konsekracja świątyni odbyło się również poświęcenie i domu ludowego. Patron  SRCh był też założycielem (1909) Stowarzyszenia Służących Katolickich im. św. Zofii. 
+
+Oczywiście powstają też prawdziwe związki. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na początku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< {4 s. 47}
 
 1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dąbrowie 
 
@@ -50,7 +56,11 @@ Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim 
 
 Osobną kwestią są działanie rewolucyjne - opisane w innym rozdziale. 
 
-Stowarzyszenia społdzielcze 
+Stowarzyszenia społdzielcze ...
+
+
+
+1907 SRCh uruchomiło sklep spożywczy, którego udziałowcami mogli byś członkowie stowarzyszenia. Później powstał kolejny sklep. 
 
 
 ## Działalność samorządowo-niepodległościowa 
@@ -68,47 +78,20 @@ Wiele się mówi o tym, że Dąbrowa powinna zostać miastem
 
 ### Walka o parafię
 
-### Rewolucja 1905
+### Republika Zagłębiowska
 
 ### Organizacje paramilitarne
 
 ### Komitet Obywatelski i Komitet Ratunkowy
 
-### Republika Zagłębiowska
-
-Już  1917 na terenie obu okupacji Zagłębia (Dąbrowa austriackiej, Sosnowiec niemieckiej) wzrastał ruch strajkowy. 
-
-2 listopada odbyły się dwa wiece (jeden w kopalni Koszalew drugi przy magazynach kolejowych) z postulatem wyborów do Rad Delegatów, a także walne zebranie Związku Zawodowego Metalowców - ustalono stosunek 1 delegat na 100 robotników {6 s 16}, a już 5-7 odbyły się wybory i rada 8 listopada rozpoczęła (po nie dopuszczeniu robotników do Resursy w Kopalni "Paryż") swoje obrady. W postulatach poza pozdrowieniami dla Rządu Komisarzy Ludowych w Rosji (sic!) wezwano do tworzenie w całym kraju Rad (Rady już istniały m.in. w Lublinie ) i Czerwonej Gwardii. W Dąbrowie dopominano się usunięcia wojska, utworzenia komitetów kopalnianych i fabrycznych, których zadaniem było obok spraw bytowych, kontrola i przejmowanie zarządu przedsiębiorstw. "W zakresie spraw finansowych uchwalono, aby członkowie Rady za dniówki poświęcone obradom otrzymywali wynagrodzenie z kasy przedsiębiorstw, w których są zatrudnieni; postanowiono również zażądać od Magistratu finansowania Czerwonej Gwardii" {6 s. 19}.
-
-W Radzie Delegatów walki frakcyjne między popierających Lubelski rząd Ludowy Daszyńskiego PPS-em a zwolennikami dyktatury proletariatu. Co ciekawe w nocy z 9 na 10 listopada PPS-Frakcja przy pomocy oficerów przejęła władze na terenie Dąbrowy Górniczej i na magistracie zamiast flag narodowych wywieszono czerwone chorągwie. Prezydent Piwowar nie ustąpił i nakazał zastąpienie jednej flagi czerwonej biało-czerwoną - zatarg uspokoił przedstawiciel rządu Moraczewski, który był akurat w Zagłębiu. 
-
-9 listopada po przewrocie w Niemczech do akcji rozbrajania i tworzenia Rad Delegatów Robotniczych przystąpił Sosnowiec. Już na pierwszym Komitecie Wykonawczym uznano za konieczne przedyskutowanie z Radą Dąbrowy powołanie wspólnej Rady Zagłębia. 
-
-Tu trzeba dodać, że w Zagłębiu powstało kilka równoległych sił zbrojnych. Obok Czerwonej Gwardii były oczywiście siły zbrojne nowego wojska polskiego, w których oficerami zazwyczaj byli przedstawiciele różnych sił - legioniści, POW-iacy, dowborczycy. Osobno tworzona była Milicja Ludowa PPS, a przy niektórych kopalniach tworzona była Biała Gwardia oparta m.in. o członków NZR. {6 s. 27}. Doszło nawet do konfliktów (m.in. 21 XI w Czeladzi, gdzie Biała Gwardia oddała salwę do robotników -były ofiary-  w obronie zajmowanego lokalu, czy 5 grudnia gdy zaatakowano komisariat Czerwonej Gwardii ) {6 s. 39}. Rząd 30 listopada próbował przeciwstawiać się trudnościom wynikającym "z istnienia  kilku typów organizacji obywatelskich, nie podlegających lub uchylających się od kontroli Państwa" {6 s. 50}
-
-Ważną rolę - o której rzadko się wspomina traktując je jako przedłużenie Rad Delegatów - pełniły komitety fabryczne, które (różnie w różnych zakładach) pełniły swoje funkcje. M.in. przejmowały za zgodą RDR OD zarządy kopalni (np. kopalni Stanisław czy Łagisza) {6 s. 53}. Czasami dochodziło do samosądów jak np. zrzucenie do szybu kopalni Flora dyrektora Felicjana Gadomskiego. 
-
-W grudniu w Dąbrowie wyznaczono kolejne wybory do Rad Delegatów Robotniczych. 16 grudnia powstaje Komunistyczna Partia Robotniczej Polski. Tegoż dnia odbyło się wspólne posiedzenie Rad Delegatów Robotniczych Okręgu Dąbrowskiego i Sosnowieckiego. Wezwano - wbrew opiniom PPS-Frakcji - do strajku powszechnego. Do Zagłębia sprowadzono wojsko, które rozbrajało Czerwoną Gwardię. 2 stycznia ukazał się dekret o wprowadzeniu stanu wyjątkowego, a 6-tego wprowadzono go w powiecie dąbrowsko-będzińskim (trwał do sierpnia). 
-
->> Delegatów do Rad wybierano w zakładach pracy według następujacego klucza: jeden delgat na 100 robotników. Przedsiębiorstwa liczace od 50 do 150 pracujacych wybierały jednego delegata, od 150 do 250 - dwóch itd. Małe przedsiębiorstwa, które zatrudniały poniżej 50 pracowników, wybierały swoich delegatów w ten sposób, że robotnicy kilku zakładów tworzyli wspólny okręg wyborczy" {6 s. 75} W wyniku na 405 delegatów komuniści uzyskali 250, PPS 120, pozostali to NZR, Bund, Poale-Syon {6 s. 76}. Komitet organizacyjny Rady powołąl wydziały "1) aprowizacyjny, 2) organizacyjny, 3) finansowy, 4) statystyczny, 5) ekonomiczny, 6) kulturalno oświatowy, 7) zdrowia publicznego" {6 s. 77}. Sekretariat Rady utworzony został w Sosnowcu, ale podsekretariat w Dąbrowie. 
-
-Przedsiębiorcy finansowali dniówki członkom Rady oraz dwóch członków komitetów fabrycznych i kopalnianych. 
+### [[Zagłębiowska Rada Delegatów Robotniczych]]
 
 
-RDR wezwała do strajku demonstracyjnego 12-13. Mimo, żę PPS wycofała się ze strajku to 13 marca zaczęto rozbrajać Milicję Ludową (PPS), nie mając pewności po której opowie się stronie. Strajk był kontynuowany ale 20 marca RDR musiała przerwać strajk. Ale Rada działała dalej. 
-
-w maju 1919 zlikwidowano komitety fabryczne  i kopalniane, a 20 lipca, gdy policja otoczyła gmach RDR i wszystkich radnych aresztowano i wywieziono wagonami do Piotrkowa. 2 lipca zniesiono stan wyjątkowy. 
-
-{7 Stanisław Wojciechowski "Wspomnienia. Orędzia, Artykuły" Warszawa 1995}
-
-
-
-### Komitet Budowy Kościoła
-Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Ostatecznie konsekracja świątyni odbyła się w 1912 roku. 
-
-Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
 
 ## Edukacja i Kultura
+
+
+Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
 
 ### Resursa Obywatelska
 
@@ -125,15 +108,14 @@ Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał te
 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
 ==kilka dat==
-za {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
+za 8 
 
 1820 powstała w ramach kasy Brackiej przy Korpusie Górniczym pierwsza szkoła elementarna dla dzieci górnikók kop. Reden, opłacana ze składek potrącanych im z wynagrodzenia. 
 
-1844 przy Zarzadzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu. dawała ona publiczne występy
+1844 przy Zarządzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu. dawała ona publiczne występy
 
 Urzędnicy górniczy założyli stowarzyszenie "Biblioteka Dąbrowska", któremu przewodniczył Jan Hempel bibliotekarzem był Franciszek Parysiewicz
 
-1863 w starej Dabrowie, staraniem księdza Czarnieckiego, ze składek mieszkańców wzniesiono kapliczkę, w której kilka razy w roku odprawiał mszę ksiądz z Bendzina. (jest przy szpitalu miejskim ul legionów???)
 
 1872-1877 zbudowano pierwszy kośció p.w. św. Aleksandra - z dobrowolnych składek robotników. 
 
@@ -162,6 +144,7 @@ Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywat
 
 1916 powstanie cechu ślusarsko-kowalskiego ?
 
+1909 przy SRC powołano Towarzystwo "Dom Ludowy" 
 
 1883 prace nad powołaniem m.in. z inicjatywy [[Leopold Piwowar|Leopolda Piwowara]] Towarzystwo Spożywców "Nadzieja". W 1903 spółdzielnia dysponowała 5 sklepami
 
@@ -250,8 +233,15 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 
 {3} Dariusz Nawrot, Jacek Szpak Życie codzienne mieszkańców Dąbrowy Górniczej w DG
 
-{4}
+{4} {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicza Szkic Monograficzny DG 1998}
 
 {5} Srokowski
 
 {6} ???Rady Delegatów Robotniczych w Zagłębiu Dąbrowskim 1918-1919 / Adam Kałuża, Stanisława Poprawska 1961
+
+{7} Stanisław Wojciechowski "Wspomnienia. Orędzia, Artykuły" Warszawa 1995}
+
+{8} Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996
+
+{9} Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" Dąbrowa Górnicza 2009
+
