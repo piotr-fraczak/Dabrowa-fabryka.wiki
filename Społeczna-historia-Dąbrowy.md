@@ -48,6 +48,11 @@ Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim 
 
 >> SDKPIL, PPS-Lewica, PPS-Frakcja, Żydowska Socjalno Demokratyczna Partia Robotnicza  Poale-Syon i Bund - wymieniane zwiazki zawodowe  {6 s. 7}
 
+Osobną kwestią są działanie rewolucyjne - opisane w innym rozdziale. 
+
+Stowarzyszenia społdzielcze 
+
+
 ## Działalność samorządowo-niepodległościowa 
 
 W tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej, dużo większe natężenie. 
@@ -83,7 +88,16 @@ Tu trzeba dodać, że w Zagłębiu powstało kilka równoległych sił zbrojnych
 
 Ważną rolę - o której rzadko się wspomina traktując je jako przedłużenie Rad Delegatów - pełniły komitety fabryczne, które (różnie w różnych zakładach) pełniły swoje funkcje. M.in. przejmowały za zgodą RDR OD zarządy kopalni (np. kopalni Stanisław czy Łagisza) {6 s. 53}. Czasami dochodziło do samosądów jak np. zrzucenie do szybu kopalni Flora dyrektora Felicjana Gadomskiego. 
 
-W grudniu w Dąbrowie wyznaczono kolejne wybory do Rad Delegatów Robotniczych. 16 grudnia powstaje Komunistyczna Partia Robotniczej Polski. Tegoż dnia odbyło się wspólne posiedzenie Rad Delegatów Robotniczych Okręgu Dąbrowskiego i Sosnowieckiego. Wezwano - wbrew opiniom PPS-Frakcji - do strajku powszechnego. Do Zagłębia sprowadzono wojsko, które rozbrajało Czerwoną Gwardię. 2 stycznia ukazał się dekret o wprowadzeniu stanu wyjątkoweg, 
+W grudniu w Dąbrowie wyznaczono kolejne wybory do Rad Delegatów Robotniczych. 16 grudnia powstaje Komunistyczna Partia Robotniczej Polski. Tegoż dnia odbyło się wspólne posiedzenie Rad Delegatów Robotniczych Okręgu Dąbrowskiego i Sosnowieckiego. Wezwano - wbrew opiniom PPS-Frakcji - do strajku powszechnego. Do Zagłębia sprowadzono wojsko, które rozbrajało Czerwoną Gwardię. 2 stycznia ukazał się dekret o wprowadzeniu stanu wyjątkowego, a 6-tego wprowadzono go w powiecie dąbrowsko-będzińskim (trwał do sierpnia). 
+
+>> Delegatów do Rad wybierano w zakładach pracy według następujacego klucza: jeden delgat na 100 robotników. Przedsiębiorstwa liczace od 50 do 150 pracujacych wybierały jednego delegata, od 150 do 250 - dwóch itd. Małe przedsiębiorstwa, które zatrudniały poniżej 50 pracowników, wybierały swoich delegatów w ten sposób, że robotnicy kilku zakładów tworzyli wspólny okręg wyborczy" {6 s. 75} W wyniku na 405 delegatów komuniści uzyskali 250, PPS 120, pozostali to NZR, Bund, Poale-Syon {6 s. 76}. Komitet organizacyjny Rady powołąl wydziały "1) aprowizacyjny, 2) organizacyjny, 3) finansowy, 4) statystyczny, 5) ekonomiczny, 6) kulturalno oświatowy, 7) zdrowia publicznego" {6 s. 77}. Sekretariat Rady utworzony został w Sosnowcu, ale podsekretariat w Dąbrowie. 
+
+Przedsiębiorcy finansowali dniówki członkom Rady oraz dwóch członków komitetów fabrycznych i kopalnianych. 
+
+
+RDR wezwała do strajku demonstracyjnego 12-13. Mimo, żę PPS wycofała się ze strajku to 13 marca zaczęto rozbrajać Milicję Ludową (PPS), nie mając pewności po której opowie się stronie. Strajk był kontynuowany ale 20 marca RDR musiała przerwać strajk. Ale Rada działała dalej. 
+
+w maju 1919 zlikwidowano komitety fabryczne  i kopalniane, a 20 lipca, gdy policja otoczyła gmach RDR i wszystkich radnych aresztowano i wywieziono wagonami do Piotrkowa. 2 lipca zniesiono stan wyjątkowy. 
 
 {7 Stanisław Wojciechowski "Wspomnienia. Orędzia, Artykuły" Warszawa 1995}
 
