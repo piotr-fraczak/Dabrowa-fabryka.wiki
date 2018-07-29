@@ -33,6 +33,8 @@ Równocześnie organizują się przemysłowcy. Jak wspomina Srokowski "Ustaliło
 
 Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpracowali przy wydawaniu czasopisma "Przegląd Górniczo-Hutniczy", razem uczestniczyli w zjazdach górników w 1906 w Krakowie i w 1910 we Lwowie. Jak widać centrum życia intelektualnego przemysłu górniczego i hutniczego kwitło w ciągle jeszcze będącej formalnie wsią - Dąbrowie. 
 
+>> Kapitaliści byli zorganizowani w Związek Pracodawców i w branżowe związki przemysłowców, jak: Towarzystwo Przemysłowców i Rada Zjazdu Przemysłowców Górniczych w Królestwie Polskim w Dąbrowie Górniczej {6 s. 7}
+
 
 ### Związki zawodowe 
 
@@ -40,19 +42,50 @@ Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana.
 
 Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na poczatku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< s. 47 {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicz Szkic Monograficzny DG 1998}
 
-1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dabrowie 
+1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dąbrowie 
 
 Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
 
+>> SDKPIL, PPS-Lewica, PPS-Frakcja, Żydowska Socjalno Demokratyczna Partia Robotnicza  Poale-Syon i Bund - wymieniane zwiazki zawodowe  {6 s. 7}
+
 ## Działalność samorządowo-niepodległościowa 
 
-E tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej dużo większe natężenie
+W tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej, dużo większe natężenie. 
 
 ### Powstanie styczniowe
 
-Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać. 
+Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać, gdy będziemy mówić o dalszych formach samooroganizacji. 
 
-## kwestie religijno-narodowościowe
+### Gminy wiejska
+
+Wiele się mówi o tym, że Dąbrowa powinna zostać miastem 
+
+
+### Walka o parafię
+
+### Rewolucja 1905
+
+### Organizacje paramilitarne
+
+### Komitet Obywatelski i Komitet Ratunkowy
+
+### Republika Zagłębiowska
+
+Już  1917 na terenie obu okupacji Zagłębia (Dąbrowa austriackiej, Sosnowiec niemieckiej) wzrastał ruch strajkowy. 
+
+2 listopada odbyły się dwa wiece (jeden w kopalni Koszalew drugi przy magazynach kolejowych) z postulatem wyborów do Rad Delegatów, a także walne zebranie Związku Zawodowego Metalowców - ustalono stosunek 1 delegat na 100 robotników {6 s 16}, a już 5-7 odbyły się wybory i rada 8 listopada rozpoczęła (po nie dopuszczeniu robotników do Resursy w Kopalni "Paryż") swoje obrady. W postulatach poza pozdrowieniami dla Rządu Komisarzy Ludowych w Rosji (sic!) wezwano do tworzenie w całym kraju Rad (Rady już istniały m.in. w Lublinie ) i Czerwonej Gwardii. W Dąbrowie dopominano się usunięcia wojska, utworzenia komitetów kopalnianych i fabrycznych, których zadaniem było obok spraw bytowych, kontrola i przejmowanie zarządu przedsiębiorstw. "W zakresie spraw finansowych uchwalono, aby członkowie Rady za dniówki poświęcone obradom otrzymywali wynagrodzenie z kasy przedsiębiorstw, w których są zatrudnieni; postanowiono również zażądać od Magistratu finansowania Czerwonej Gwardii" {6 s. 19}.
+
+W Radzie Delegatów walki frakcyjne między popierających Lubelski rząd Ludowy Daszyńskiego PPS-em a zwolennikami dyktatury proletariatu. Co ciekawe w nocy z 9 na 10 listopada PPS-Frakcja przy pomocy oficerów przejęła władze na terenie Dąbrowy Górniczej i na magistracie zamiast flag narodowych wywieszono czerwone chorągwie. Prezydent Piwowar nie ustąpił i nakazał zastąpienie jednej flagi czerwonej biało-czerwoną - zatarg uspokoił przedstawiciel rządu Moraczewski, który był akurat w Zagłębiu. 
+
+9 listopada po przewrocie w Niemczech do akcji rozbrajania i tworzenia Rad Delegatów Robotniczych przystąpił Sosnowiec. Już na pierwszym Komitecie Wykonawczym uznano za konieczne przedyskutowanie z Radą Dąbrowy powołanie wspólnej Rady Zagłębia. 
+
+Tu trzeba dodać, że w Zagłębiu powstało kilka równoległych sił zbrojnych. Obok Czerwonej Gwardii były oczywiście siły zbrojne nowego wojska polskiego, w których oficerami zazwyczaj byli przedstawiciele różnych sił - legioniści, POW-iacy, dowborczycy. Osobno tworzona była Milicja Ludowa PPS, a przy niektórych kopalniach tworzona była Biała Gwardia oparta m.in. o członków NZR. {6 s. 27}. Doszło nawet do konfliktów z ofiarami (m.in. 21 XI w Czeladzi, gdzie Biała Gwardia oddała salwę do robotników w obronie zajmowanego lokalu) {6 s. 39}. Rząd 30 listopada próbował przeciwstawiać się trudnościom wynikającym "z istnienia  kilku typów organizacji obywatelskich, nie podlegających lub uchylających się od kontroli Państwa" {6 s. 50}
+
+Ważną rolę - o której rzadko się wspomina traktując je jako przedłużenie Rad Delegatów - pełniły komitety fabryczne, które (różnie w różnych zakładach) pełniły swoje funkcje. M.in. przejmowały za zgodą RDR OD zarządy kopalni (np. kopalni Stanisław czy Łagisza) {6 s. 53}
+
+
+
+
 
 ### Komitet Budowy Kościoła
 Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Ostatecznie konsekracja świątyni odbyła się w 1912 roku. 
@@ -205,3 +238,4 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 
 {5} Srokowski
 
+{6} ???Rady Delegatów Robotniczych w Zagłębiu Dąbrowskim 1918-1919 / Adam Kałuża, Stanisława Poprawska 1961
