@@ -23,32 +23,7 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 ### [[Kadra techniczna]]
 
-### Związki zawodowe 
-
-Działalność związków zawodowych w zaborze rosyjskim była do 1905 zakazana. To nie znaczy, że nic się nie działo. świadczyły o tym chociażby 1 maja 1894 (opisany w 1 numerze Robotnika), aresztowania 1896 (np. uczniów Sztygarki), powstanie "Górnika" tworzonego już w Dąbrowie (1897), wielka manifestacja 1 maja 1898 i tak dalej, aż do 1905.  
-
-Walkę o duszę robotników prowadziły, obok oczywiście władzy, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. 
-
-1. Od budowy kapliczki do Stowarzyszenia
-
-Jednym z pierwszych elementów samoorganizacji mieszkańców Dąbrowy była aktywność na rzecz lokalnego kościoła. Już ponoć {por. 8} w 1863 w starej Dąbrowie, staraniem księdza Czarnieckiego, ze składek mieszkańców wzniesiono kapliczkę, w której kilka razy w roku odprawiał mszę ksiądz z Będzina. (jest przy szpitalu miejskim ul legionów???). W każdym razie przed 1867 górnicy wystawili kaplicę murowaną, która szybko okazała się zbyt mała i już w 1875, powołany wcześniej Komitet Budowy Kaplicy, doprowadził do wmurowania kamienia węgielnego pod nowa kaplicę św. Aleksandra. Górnicy zobowiązali się zbierać przez 7 lat brakujące środki oddając co miesiąc ze swych zarobków łącznie 100 rubli srebrem. Już rok po poświeceniu w 1877 wierni z Dąbrowy (komitet nie rozwiązał się) zwrócili się o powołanie parafii w Dąbrowie, która wydzieliła się z parafii w Będzinie dopiero w 1891. W 1895 podjęto decyzje o rozbudowie kościoła i wybrano członków Komitetu. Uchwalono też dobrowolne składki w ciągu 10 lat, "przy czym każdy właściciel domu może wnieść na powyższy cel kwotę nie mniejszą, niż podatek podymny", robotnicy w hucie "Bankowej" zadeklarowali 1% swoich zarobków. Zaangażowany w budowę świątyni był - przybyły w 1897 do parafii - proboszcz Grzegorz Augustynik (1847-1929), który angażując się w działalność społeczną i narodową nie był mile widziany przez władzę. I mimo, że jego społeczne zaangażowanie w środowisku miało być alternatywą dla ruchu socjalistycznego w 1902 r. zostaje odsunięty z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym" (9 s. ). Wraca do Dąbrowy w 1906 i znów angażuje się w działalność. Walczy o kontynuowanie budowy kościoła, zakłada Stowarzyszenie Robotników Chrześcijańskich (SRCh), które w jakimś stopniu pełni funkcje związku zawodowego - występowano w imieniu robotników w konfliktach z pracodawcami i prowadzono doradztwo prawne, powołano kasy; chorobową, wypadkową, oszczędnościowo-pożyczkową, pogrzebową. Jednak przede wszystkim jest organizacją kulturalną-edukacyjną. Organizuje wykłady, prowadzono bibliotekę, kółko teatralne. Buduje dom ludowy. W 1912 roku podczas konsekracja świątyni odbyło się również poświęcenie i domu ludowego. Patron  SRCh był też założycielem (1909) Stowarzyszenia Służących Katolickich im. św. Zofii. 
-
-Oczywiście powstają też prawdziwe związki. >>W lipcu [1906 - przyp. PF] PPS utworzyła Związek Zawodowy Przemysłu Górniczego (przemianowany potem na Bezpartyjny Związek Zawodowy Górników), do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. Podobne wpływy posiadał Socjaldemokratyczny Związek Zawodowy Górników i Hutników w Zagłębiu Dąbrowskim, skupiający pod koniec 1907 roku 1 561 członków. W tym samym czasie w dąbrowskich zakładach przemysłowych  działały także inne nieklasowe organizacje zawodowe robotników, chadeckie i proendeckie; np. na początku 1908 roku około 1 5000 robotników zagłębiowskich należało do proendeckiego Związku Zawodowego Robotników Przemysłu Górniczego, który posiadał oddziały w kopalniach "Paryż" i "Flora"<< {4 s. 47}
-
-1908 Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego w Guberni Piotrkowskiej w Sosnowcu i filią w Dąbrowie 
-
-Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim w Warszawie z oddziałem w DG rozwiązane w 1917. Kontynuacją w Łodzi było Stowarzyszenie Zawodowe Robotników Obróbki Metali (Przemysłu Metalowego) zatwierdzone w 1912 
-
->> SDKPIL, PPS-Lewica, PPS-Frakcja, Żydowska Socjalno Demokratyczna Partia Robotnicza  Poale-Syon i Bund - wymieniane zwiazki zawodowe  {6 s. 7}
-
-Osobną kwestią są działanie rewolucyjne - opisane w innym rozdziale. 
-
-Stowarzyszenia społdzielcze ...
-
-
-
-1907 SRCh uruchomiło sklep spożywczy, którego udziałowcami mogli byś członkowie stowarzyszenia. Później powstał kolejny sklep. 
-
+### [[Związki zawodowe]] 
 
 ## Działalność samorządowo-niepodległościowa 
 
