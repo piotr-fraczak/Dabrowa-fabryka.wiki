@@ -29,3 +29,10 @@
 Gmina od 1864 instytucja samorządowa "Zebranie gromady lub gminy było ciałem uchwałodawczym. Wójt i sołtys stali sie irganem wykonawczym, wybieranym wraz z pisarzem i urzędnikami (ławnikami) przez zebranie ogólne odpowiedniego szczebla" (s. 25) w1865 Gmina osad górnicych wyodrebniona z Gminy olkusko-sierwierskiej, w której jeszcze jakiś czas była stała Dabrowa. 
 
 1874 Gmina górnicza
+
+{4}18 sierpnia 1916 roku, rozporzadzeniem naczelnego wodza armii austriackiej, przyznano Dabrowie status miasta (...) Mianowano też 32-osobową Radę Miejską, która wybrała burmistrzem przedsiębiorcę budowlanego Edwarda Kosińskiego; jego zastępcą został wójt Józef kasprzyk. (...) W składzie Rady Miejskiej znalazło się pięciu przedstawicieli robotników, którzy od poczatku domagali się, by Rada nie była mianowana lecz wybierana (...) Ich wniosek popierałapopierała cała Rada, lecz gdy zapowiadane przez Austriaków wybory nie dochodziły do skutku, postanowiła się (w połowie 1917 roku) rozwiązać, by przyspieszyć decyzję w tej sprawie. s 33
+
+W roku 1920 władze miejskie zagroziły nawet dymisją, o ile nie otrzymają od rządu pomocy finansowej i odpowiednich uprawnień do ściągania od miejscowego przemysłu podatków. s. 35
+
+
+
