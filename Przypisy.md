@@ -5,11 +5,11 @@
 
 {3} Dariusz Nawrot, Jacek Szpak Życie codzienne mieszkańców Dąbrowy Górniczej w DG
 
-{4} {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicza Szkic Monograficzny DG 1998}
+{4} Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicza Szkic Monograficzny Dąbrowa Górnicza 1998
 
 {5} Srokowski
 
-{6} ???Rady Delegatów Robotniczych w Zagłębiu Dąbrowskim 1918-1919 / Adam Kałuża, Stanisława Poprawska 1961
+{6} Adam Kałuża, Stanisława Poprawska Rady Delegatów Robotniczych w Zagłębiu Dąbrowskim 1918-1919 Katowice 1961
 
 {7} Stanisław Wojciechowski "Wspomnienia. Orędzia, Artykuły" Warszawa 1995}
 
@@ -20,3 +20,12 @@
 {10} Zygmunt Woźniczka Ruch robotniczy - rewolucyjne tradycje Dąbrowy Górniczej w DG
 
 {11} Piotr Frączak Komuna Warszawska czy Rzeczpospolita Partycypacyjna? Federalistka nr 16/2014 http://asocjacje.org/wp-content/uploads/2015/12/F16.pdf
+
+{12} Włodzimierz Starościak 280 lat historii Dabrowy Górniczej Zeszyt Muzealny 10 Dąbrowa Górnicza 2006
+
+==notatki==
+
+12
+Gmina od 1864 instytucja samorządowa "Zebranie gromady lub gminy było ciałem uchwałodawczym. Wójt i sołtys stali sie irganem wykonawczym, wybieranym wraz z pisarzem i urzędnikami (ławnikami) przez zebranie ogólne odpowiedniego szczebla" (s. 25) w1865 Gmina osad górnicych wyodrebniona z Gminy olkusko-sierwierskiej, w której jeszcze jakiś czas była stała Dabrowa. 
+
+1874 Gmina górnicza
