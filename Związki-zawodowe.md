@@ -19,3 +19,5 @@ Osobną kwestią są działanie rewolucyjne - opisane w innym rozdziale.
 Stowarzyszenia społdzielcze ...
 
 1907 SRCh uruchomiło sklep spożywczy, którego udziałowcami mogli byś członkowie stowarzyszenia. Później powstał kolejny sklep.
+
+[[Przypisy]]
