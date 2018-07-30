@@ -1,6 +1,6 @@
-Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu XIX i XX wieku wiąże się z rozwojem gospodarczym i sprawnością instytucji pod koniec XX wieku. Więcej Putnam twierdzi "współcześnie występująca zależność pomiędzy obywatelskością i gospodarką odzwierciedla przede wszystkim wpływ tradycji obywatelskich na gospodarkę, a nie odwrotnie" (s. 240), zaś "[d]obry rząd jest we Włoszech produktem ubocznym amatorskich zespołów muzycznych i klubów piłkarskich a nie modlitwy" (s. 274), czyli zależy od umiejętności (teraz i w historii) samoorganizacji i samopomocy (oczywiście także tej organizowanej przy Kościele Katolickim). 
+Robert Putnam w swojej epokowej pracy "Demokracja w działaniu. Tradycje obywatelskie we współczesnych Włoszech" sugestywnie pokazuje jak zaangażowanie społeczne mieszkańców północnych Włoch z przełomu XIX i XX wieku wiąże się z rozwojem gospodarczym i sprawnością instytucji pod koniec XX wieku. Więcej Putnam twierdzi "współcześnie występująca zależność pomiędzy obywatelskością i gospodarką odzwierciedla przede wszystkim wpływ tradycji obywatelskich na gospodarkę, a nie odwrotnie" (0 s. 240), zaś "[d]obry rząd jest we Włoszech produktem ubocznym amatorskich zespołów muzycznych i klubów piłkarskich a nie modlitwy" (s. 274), czyli zależy od umiejętności (teraz i w historii) samoorganizacji i samopomocy (oczywiście także tej organizowanej przy Kościele Katolickim). 
 
-O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia obywatelskie w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
+O tym, że te ogólne prawo jest - w pewnym stopniu - do zastosowania i w polskich warunkach pokazują badania, które wskazują na powiązanie dzisiejszego zaangażowania społecznego z tym w którym zaborze dana miejscowość znajdowała się przed 1918 roku. Jan Herbst próbując odnaleźć stowarzyszeniowy model społeczeństwa obywatelskiego w Polsce wskazuje na to, że badania wskazują różnice odzwierciedlające "podziały o charakterze historycznym i strukturalnym" {0,1 s. 117}. Jednak to nie jest jakiś determinizm historyczny (sam Herbst wskazuje na przykłady "wysp" o wysokiej aktywności), tym bardziej, że i II w.ś. i okres PRL-u wiele uczyniły, by zerwać ciągłość tradycji lokalnych. Jednak niewątpliwie historia jest jednym z ważnych i realnych wyznaczników tego jak toczy się teraźniejszość. Pozostaje pytanie czy ta teoria dotyczy także Dąbrowy, a jeśli tak - to czy doświadczenia obywatelskie w Dąbrowie sprzyjają czy też nie rozwojowi gospodarczemu i dobremu rządowi? 
 
 Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów (podział na "hanysów" i "gorali" ciągle jeszcze udowadnia, że tradycje mają znaczenie po dziś dzień), ale także od biednej i wiejskiej Kongresówki 
 
@@ -21,20 +21,7 @@ $ powstają Kasy Brackie dla Korpusu Górniczego
 
 $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, które w 1863 liczy 58 osób. Biblioteka i jej oddziały istniały jeszcze pod koniec wieku. {3 s. 352}
 
-### Kadra techniczna
-
-Ogromną rolę w działalności społecznej pełniła kadra zarządzająco-techniczna. Będzie o tym jeszcze, ale teraz trzeba pokazać jak ważnym ośrodkiem dla samoorganizacji przemysłówców i inżynierów była Dąbrowa, która na przełomie XIX i XX stała się "największym skupiskiem inteligencji technicznej Zagłębia" {Dąbrowa Górnicza Od rzemiosła do przemysłu" 2009 s. 11} 
-
-Pierwszą próbą (nieudaną) zorganizowania było w 1891 roku powołanie oddziału Cesarskiego Towarzystwa Technicznego  (szybko rozwiązany). 
-
-W 1892 w Galicji zaczyna się organizować ruch inżynierów, absolwentów szkół politechnicznych. Szukają kontaktu z inżynierami z Królestwa i trafiają m.in. na pracującego w Dąbrowie Stanisława Kontkiewicza, który zostaje przewodniczącym międzyzaborowej "Delegacji". Tenże szukając pomysłu na jawną działalność przedstawicielstwa w Królestwie w 1896 tworzy Sekcję Górniczo-Hutniczą (o numerze VII) przy Warszawskim Oddziale Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu. Oczywiście z siedzibą w Dąbrowie.  
-
-Równocześnie organizują się przemysłowcy. Jak wspomina Srokowski "Ustaliło się od dawna w państwie rosyjskim, że w każdym obwodzie górniczym odbywały się od czasu do czasu zjazdy przemysłowców górniczych danego obwodu"{5 s. 20}. Po trzecim zjeździe w Królestwie Polskim, który odbył się w 1893 roku, utworzono z wyboru Radę Zjazdu do stałej organizacji zjazdów posiadające swoje biuro w Dąbrowie (i przedstawicielstwo w Petersburgu i od 1913 w Warszawie).
-
-Obie te inicjatywy zazębiały się ze sobą. Kontkiewicz i Srokowski współpracowali przy wydawaniu czasopisma "Przegląd Górniczo-Hutniczy", razem uczestniczyli w zjazdach górników w 1906 w Krakowie i w 1910 we Lwowie. Jak widać centrum życia intelektualnego przemysłu górniczego i hutniczego kwitło w ciągle jeszcze będącej formalnie wsią - Dąbrowie. 
-
->> Kapitaliści byli zorganizowani w Związek Pracodawców i w branżowe związki przemysłowców, jak: Towarzystwo Przemysłowców i Rada Zjazdu Przemysłowców Górniczych w Królestwie Polskim w Dąbrowie Górniczej {6 s. 7}
-
+### [[Kadra techniczna]]
 
 ### Związki zawodowe 
 
