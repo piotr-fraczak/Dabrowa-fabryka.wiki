@@ -18,3 +18,5 @@
 {9} Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" Dąbrowa Górnicza 2009
 
 {10} Zygmunt Woźniczka Ruch robotniczy - rewolucyjne tradycje Dąbrowy Górniczej w DG
+
+{11} Piotr Frączak Komuna Warszawska czy Rzeczpospolita Partycypacyjna? Federalistka nr 16/2014 http://asocjacje.org/wp-content/uploads/2015/12/F16.pdf
