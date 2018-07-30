@@ -212,23 +212,4 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 [[Towarzystwo Muzyczne w Dąbrowie|Towarzystwo Muzyczne]]
 
 
-## Przypisy
-
-{1} Rafał Wiktor Kowalczyk "Powstanie i rozwój przemysłu w Dąbrowie Górniczej" w DG 
-
-{2} Jacek Szpak Życie społeczno polityczne oraz ludność i jej struktura społeczno-zawodowa w DG
-
-{3} Dariusz Nawrot, Jacek Szpak Życie codzienne mieszkańców Dąbrowy Górniczej w DG
-
-{4} {Włodzimierz Starościak Marek Ziemba Dąbrowa Górnicza Szkic Monograficzny DG 1998}
-
-{5} Srokowski
-
-{6} ???Rady Delegatów Robotniczych w Zagłębiu Dąbrowskim 1918-1919 / Adam Kałuża, Stanisława Poprawska 1961
-
-{7} Stanisław Wojciechowski "Wspomnienia. Orędzia, Artykuły" Warszawa 1995}
-
-{8} Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996
-
-{9} Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" Dąbrowa Górnicza 2009
-
+## [[Przypisy]]
