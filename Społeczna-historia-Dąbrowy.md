@@ -13,13 +13,16 @@ To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła si�
 
 ### Górnicy jako kategoria
 
-Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który przez wiele lat zwalniał ze służby wojskowej, tworzył kasy gdzie gromadzono środki na odszkodowania i emerytury. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
+Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który miał zapewniać (także czasem pod przymusem) dożywotnią służbę. Bycie w Korpusie zwalniało ze służby wojskowej, zapewniało odpowiedni mundur (składał się zarówno z urzędników górniczych jak i robotników), zapewniał też ubezpieczenie w kasach brackich, w których gromadzono środki potrącane z wynagrodzeń. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
+Kasy Brackie na terenach Królestwa dotyczyły właściwie tylko górników i stały się powszechne dopiero od 1890 roku, choć tuż za granicą - na Śląsku czy 
 >>Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
 
 $ powstają Kasy Brackie dla Korpusu Górniczego
 
 $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, które w 1863 liczy 58 osób. Biblioteka i jej oddziały istniały jeszcze pod koniec wieku. {3 s. 352}
+
+>>Korpus Górniczy – specjalna formacja w Królestwie Polskim, obejmująca personel techniczny i administracyjny oraz robotników rządowych kopalni i zakładów hutniczych, powołana 12 marca 1817 roku w celu zapewnienia dopływu siły roboczej i stabilizacji w rządowym górnictwie i hutnictwie.  stanowiących cenne źródło informacji o ówczesnych pracownikach kopalni i hut (zachowały się księgi zawierające ok. 1400 rodowodów). Podobne korpusy górnicze organizowano od schyłku XVIII w. w rządowych zakładach ma Górnym Śląsku, nie miały one tam jednak ani tak szerokiego zasięgu, ani takiej trwałości jak Korpus Górniczy w Królestwie Polskim._
 
 ### [[Kadra techniczna]]
 
