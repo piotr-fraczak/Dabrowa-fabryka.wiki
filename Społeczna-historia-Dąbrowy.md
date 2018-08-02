@@ -15,11 +15,12 @@ Ale też na tle biednej i wiejskiej Kongresówki, Zagłębie obok Warszawą i Ł
 To nie jest oczywiście jeden okres, a wiele różnych okresów. Jednak spróbujemy opowiedzieć to w sposób miarę uporządkowany i dotyczący tego co dla nas w kontekście tradycji samoorganizacji i form partycypacji może być najważniejsze i co w specjalny sposób wyróżnia Dąbrowę Górniczą. 
 
 ## Zagłębie przemysłowe
-To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła się ona dzięki rozwojowi przemysłu. Bezpośrednio wpływało to na dominujące formy samoorganizacji, opowiedzmy o - cieszącym się także dziś prestiżem zawodzie górnika, o formach samoorganizacji przemysłowców i kadry technicznej, oraz samoorganizacji robotników. 
+To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła się ona dzięki rozwojowi przemysłu - Dąbrowa w istocie powstawała jako osiedla przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej.Bezpośrednio wpływało to na dominujące formy samoorganizacji, opowiedzmy , o formach samoorganizacji przemysłowców i kadry technicznej, oraz samoorganizacji robotników. Z tych ostatnich warto wyróżnic - cieszącego się przez całe wieki prestiżem - zawód górnika. 
+
+### [[Kadra techniczna]]
 
 ### Górnicy jako kategoria - [[Zagłębie Górnicze]]
 
-### [[Kadra techniczna]]
 
 ### [[Związki zawodowe]] 
 
