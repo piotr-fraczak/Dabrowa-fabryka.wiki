@@ -37,6 +37,15 @@ maksymalne liczby członków 1907-1908  1) 2141, 2) 1571, 3) 1021
 
 
 1912-1913 walka o kasy chorych? - wybory przedstawicieli robotniczych 
-#Przypisy
+
+# RDR
+
+# Związki w II RP
+
+Jako pierwszy, w maju 1919 roku ZRPG zjednoczył się ze związkami z b. zaboru austriackiego tworząc Związek Robotników Przemysłu Górniczego i Naftowego, gdzie Zagłębie stanowiło samodzielny okrąg {G2 s. 202}. Na śląsku dzialał Centralny Związek Zawodowy Polski, z którym 1925 nastapiło złączenie ( "Główną przeszkodą stanowiła odmienna na Śląsku struktura ruchu zawodowego. Klasowy związek nie miał tu bowiem tak dominującego znaczenia jak w zagłębiach Dabrowskim czy Krakowskim i wszystkie ważniejsze akcje trzeba było uzgadniać z ugodowa nastawionymi związkami chrześcijańskimi lub Zjednoczenia Zawodowego Polskiego" {G2 s. 207} )
+
+# Przypisy
 
 {G1} Jan Ziemba Ruch zawodowy górników w Zagłębiu Dąbrowskim w "Dzieje  górniczego ruchu zawodowego w Polsce t I Katowice 1971
+
+G2} Jan Ziemba Klasowy związek górników w Zagłębiu Dąbrowskim w latach 1918-1939 w "Dzieje  górniczego ruchu zawodowego w Polsce t II Warszawa 1986
