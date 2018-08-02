@@ -17,3 +17,7 @@ Podobnie rzecz wyglądała z samoorganizacją przemysłowców. Do Towarzystwa Po
  
 >> Kapitaliści byli zorganizowani w Związek Pracodawców i w branżowe związki przemysłowców, jak: Towarzystwo Przemysłowców i Rada Zjazdu Przemysłowców Górniczych w Królestwie Polskim w Dąbrowie Górniczej {6 s. 7}
 
+>> Towarzystwo Francusko-Włoskie (kopalnie Paryż i Koszelew w Dąbrowie) Towarzystwo Francusko-Rosyjskie (kopalnia Reden) Towarzystwo Flora: W 1903 r. Bank Krajowy stworzył spółkę pod nazwą "Towarzystwo Akcyjne Kopalń Węgla Flora", która przejęła samą kopalnię "FLORA" oraz sąsiadujące pola górnicze. Wydobywano tu 200 000 do 300 000 ton węgla rocznie, co w tym roku było największym wydobyciem ze wszystkich kopalń dąbrowskich. W 1913 r. większość akcji kopalni, wykupili kapitaliści francuscy. Od 1919 roku władzę w kopalni sprawuje Towarzystwo Akcyjne Kopalni Flora w Dąbrowie. Sytuacja kopalni polepszała się. Dobra passa trwała do 1923 roku. Po przyłączeniu do Polski części Górnego Śląska, wraz z dobrze oprzyrządowanymi kopalniami, tamtejsze zakłady były konkurencyjne w stosunku do zagłębiowskich. Trudną sytuację, pogłębiła hiperinflacja trwająca do stycznia 1926 roku. Dodatkowo sytuację kopalni pogorszyła wojna celna 1925 roku pomiędzy Polską a Niemcami... POZA TYM małe kopalnie Jan, Mikołaj Stanisław
+
+
+
