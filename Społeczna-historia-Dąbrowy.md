@@ -17,8 +17,7 @@ To nie jest oczywiście jeden okres, a wiele różnych okresów. Jednak spróbuj
 ## Zagłębie przemysłowe
 To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła się ona dzięki rozwojowi przemysłu. Bezpośrednio wpływało to na dominujące formy samoorganizacji, opowiedzmy o - cieszącym się także dziś prestiżem zawodzie górnika, o formach samoorganizacji przemysłowców i kadry technicznej, oraz samoorganizacji robotników. 
 
-### Górnicy jako kategoria
-
+### Górnicy jako kategoria - [[Zagłębie Górnicze]]
 Dąbrowa powstawała jako osiedle przemysłowe. Miało to ogromne konsekwencje dla układu przestrzennego (patrz dalej), ale także dla historii społecznej. Przemysł potrzebował dwu typu pracowników - fachowców i taniej siły roboczej. O pierwszą trzeba było zabiegać. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który miał zapewniać (także czasem pod przymusem) dożywotnią służbę. Bycie w Korpusie zwalniało ze służby wojskowej, zapewniało odpowiedni mundur (składał się zarówno z urzędników górniczych jak i robotników), zapewniał też ubezpieczenie w kasach brackich, w których gromadzono środki potrącane z wynagrodzeń. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
 Kasy Brackie na terenach Królestwa dotyczyły właściwie tylko górników i stały się powszechne dopiero od 1890 roku, choć tuż za granicą - na Śląsku czy 
