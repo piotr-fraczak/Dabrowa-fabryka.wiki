@@ -1,17 +1,42 @@
-# Tradycje tradycji
+## Tradycje tradycji
 
 Górnicy były zawsze specjalną kategorią już w średniowieczu gwarectwa jako forma samoorganizacji i różnego rodzaju przywileje wyróżniały ich pozycję. Chociażby gwarectwa (?) na przełomie XV/XVI w. w Olkuszu stosowano wspólne kieraty do wyciągania rudy, wspólnie budowano chodniki, odwadniano kopalnie. Tam też w 1671 roku zorganizowano Kasę Wspólnej Pomocy Między Górnikami , która miała „m.in. pokrywać koszty związane z obroną dawnych praw i wolności górników, wypłacać renty i zapomogi dla pracujących, chorych, niedołężnych, wdów i sierot po zmarłych górnikach, na pogrzeby” [Inglota 1971, s. 13].
 
 W kontekście górnictwa nie sposób nie wspomnieć o kopalni soli w Wieliczce, którą Stefan Bratkowski określa jako „pierwsze przedsiębiorstwo przemysłowe”, wyprzedzające o stulecia inne podobne w Europie. Mało tego, jak udowadnia, było to przedsiębiorstwo zatrudniające pracowników najemnych (różniło je to od gwarectw), którzy do tego posiadali swój związek zawodowy. „Nasi górnicy nie byli mistrzami cechowymi ani gwarkami. Byli wolnymi ludźmi i sprzedawali swą pracę”, co więcej, system zarządzania opierał się na pewnym samorządzie: „to bractwo samo rozdziela stanowiska pracy” [Bratkowski 2000, s. 187 i 196] – coś jakby dziś demokracja przemysłowa w przedsiębiorstwie państwowym (wtedy Wieliczka była królewska).
 
-W późniejszych czasach początków masowego górnictwa o pracowników, szczególne tych zatrudnionych pod ziemią - trzeba było specjalnie zabiegać.  I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który miał zapewniać dożywotnią służbę w górnictwie. Była to ciężka, czasem przymusowa, praca, ale wiązała się z przywilejami. Bycie w Korpusie zwalniało ze służby wojskowej, zapewniało odpowiedni mundur (Korpus składał się zarówno z urzędników górniczych jak i robotników), zapewniał też ubezpieczenie w kasach brackich, w których gromadzono środki potrącane z wynagrodzeń. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
+W późniejszych czasach początków masowego górnictwa o pracowników, szczególne tych zatrudnionych pod ziemią - trzeba było specjalnie zabiegać. Początkowo zmuszano chłopów pańszczyźnianych, lub nie nadających się (np. z powodu wzrostu) do wojska rekrutów. Próbowano też skusić górników z innych ziem. I tak już w czasie Księstwa Warszawskiego dawano sporo przywilejów imigrującym górnikom i rzemieślnikom {1 s. 182} by ściągnąć fachowców. W 1817 stworzono Korpus Górniczy, który miał zapewniać dożywotnią służbę w górnictwie. Była to więc ciężka, czasem przymusowa, praca, ale wiązała się z przywilejami. Bycie w Korpusie zwalniało ze służby wojskowej, zapewniało odpowiedni mundur (Korpus składał się zarówno z urzędników górniczych jak i robotników), zapewniał też ubezpieczenie w kasach brackich, w których gromadzono środki potrącane z wynagrodzeń. W 1862 r, Korpus wprowadzono w zakładach prywatnych, by w 1876 rozwiązać go {2 s. 105}. 
 
-# Kasy brackie
-Za czasów górnictwa rzadowego górnicy (w kopalniach rządowych) mieli instytucje bezpłatnej opieki lekarskiej i kasę bracką. Od 1859 takie kasy powstwały też w prywatnuch przedsiębiorstwach np. w 1878 przy Towarzystwie Francusko Włoskim, w 1883 w kopalni "Flora" {G1 s. 250}. Prawo w Królestwie (tuż za granicami Zagłębia kwestie te były już dawno uregulowane) powoli zapewniało ochronę górnikom. Jednak dopiero w 1902 ustawa nałożyła na przemysłowców obowiązki wypłaty odszkodowań. 
+## Kasy brackie
+
+Za czasów górnictwa rządowego górnicy (w kopalniach rządowych) mieli instytucje bezpłatnej opieki lekarskiej i kasę bracką. Od 1859 takie kasy powstawały też w prywatnych przedsiębiorstwach np. w 1878 przy Towarzystwie Francusko Włoskim, w 1883 w kopalni "Flora" {G1 s. 250}.  Kasy Brackie na terenach Królestwa dotyczyły właściwie tylko górników i stały się powszechne dopiero od 1890 roku, choć tuż za granicą - na Śląsku czy w Galicji ubezpieczenia górnicze były określone ustawowo. Choć kopalnie miały płacać składki do Kas w wysokości co najmniej 1/3 składek robotniczych, to jednak z powodu, iż same kasy prowadzone były przez kopalnie czasem prowadziło do nadużyć. Prawo w Królestwie powoli (tuż za granicami Zagłębia kwestie te były już dawno uregulowane) zapewniało ochronę górnikom. Jednak dopiero w 1902 ustawa nałożyła na przemysłowców obowiązki wypłaty odszkodowań. 
+http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
 
 
-Kasy Brackie na terenach Królestwa dotyczyły właściwie tylko górników i stały się powszechne dopiero od 1890 roku, choć tuż za granicą - na Śląsku czy 
->>Na terenach polskich, poza górnictwem, nie rozwinięto działalności w zakresie tworzenia robotniczych kas pomocy. W Zagłębiu Dąbrowskim do kas bratnich w 1898 r. należało 22000 na ogółem 38000 górników. Składki wynosiły 1 - 3 % zarobków. Administracja kas była prowadzona przez kopalnie. Od 1900 r kopalnie miały opłacać składki w wysokości co najmniej 1/3 składek robotniczych. Na terenie zaboru rosyjskiego w przeciwieństwie do niemieckiego i austriackiego działalność tych kas nie była określona ustawowo i stanowiła dobrowolne zobowiązanie poszczególnych kopalni. http://www.wkuwanko.pl/ekonomia/ekonomia-historia-ubezpieczen-spolecznych-w-polsce-[16-stron]_33_1136.html
+## Sztygarka i biedaszyby
+
+Górnictwo oczywiście miało wiele wymiarów. Dobrze oddaja to skrajności, które możemy zaobserwowac w Dąbrowie. 
+
+Z jednej strony, tym co wyznaczało Dąbrowę jako centrum górnicze była -  powstała w  1889 roku, po wieloletnich staraniach - szkoła średnia dla sztygarów i majstrów "Sztygarka". Kształciła kadry górnicze, ale też zaangażowanych działaczy (o tym dalej). Dzięki niej można było wejść do elity górniczej.
+
+Z drugiej jednak strony, w sytuacjach ekstremalnych ( pojawiały się w Dąbrowie tzw. biedaszyby, czyli nielegalne, niezabezpieczone miejsca wydobycia węgla. W czasie wojennego głodu w czasie I wojny światowej tworzono na dużą skalę takie przydomowe biedaszyby "w podwórkach, ogrodach, stodołach" {12 brak numeracji stron}. Z kolei w czasie kryzysu gospodarczego przełomu lat dwudziestych i trzydziestych takie biedaszyby stanowiły już zagrożenie właściciele dużych kopalń i systematycznie, czasem przemocą, likwidowane.  "Niszczenie szybików doprowadzało niejednokrotnie do bójek, a nawet
+długotrwałych w alk biedaszybikarzy z policją i ekipami kopalnianymi. Zdarzało się również, że zrozpaczeni ludzie odmawiali opuszczenia swoich kopalenek, odpowiadając, że wolą umrzeć od razu niż konać powoli z nę­dzy {G3 Jerzy Jaros
+HISTORIA
+GÓRNICTWA WĘGLOWEGO
+W ZAGŁĘBIU GÓRNOŚLĄSKIM
+W LATACH 1914-1945 Katowice, Krakow 1969 s. 218}. Ponoć "[j]ednym z ostatnich biedaszybikarzy był bezrobotny Antoni Michalski, aresztowany w dniu 16 VI 1942 r. za nielegalne wydobywanie węgla"  {G3 250}
+
+## Przymus czy przywileje
+
+Po II w. ś. powtórzyła się sytuacja z początku XIX wieku. Ponieważ Armia Czerwona przeprowadziła wczesną wiosną 1945 r. na terenie Zagłębia i Górnego Śląska "łapankę" na "niemieckich" górników, których wyworzono do kopań w ZSRR. Wicewojewoda Jerzy Ziętek próbował przeciwdziałać i ocalił przed wywózką ponoć kilkaset osób, ale ilu Polaków nie udało się wśród wywożonych ujawnić nie wiadomo. Kopalnie stały puste. Zapełniali je najpierw niemieccy więźniowie, potem po prostu żołnierze Wojska Polskiego zmuszani do pracy pod ziemią. Wydajność spadała i dopiero Gierek (sam przecież górnik) zmienił politykę rządu - próbując przywilejami skusić nowych wydajnych pracowników i stworzyć nowy stan górnicy. Barbórka jako prawie święto państwowe (wszystkie dzieci w przedszkolach w całej Polsce klejące czapki górnicze), specjalne sklepy, czternastki itp. Jednak niewydolny system szybko obok marchewki zastosował i kij (czterobrygadowy czas pracy). W Dąbrowie w 1980 podpisano porozumienia katowickie. (wiecej w rozdziale o ruchu robotniczym)
+
+http://www.newsweek.pl/polska/gornicy-w-prl-czy-faktycznie-byli-uprzywilejowani,21514,1,1.html
+
+## Pytania 
+
+Czy Dąbrowa, której rozkład przestrzenny w dużej mierze został narzucony przez powstające kopalnie i powiązane z nimi zakłady przemysłowe, ma coś jeszcze z bycia miastem górniczym? Czy to przeszłość, o której trzeba zapomnieć, pozostawiajac dla turystów do oglądania kopalni ćwiczebnej w Muzeum Sztygarka? A może coś tradycji górniczej tkwi w mieszkańcach Dąbrowy. 
+
+----
+
 
 $ powstają Kasy Brackie dla Korpusu Górniczego
 
