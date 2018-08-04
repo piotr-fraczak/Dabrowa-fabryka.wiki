@@ -44,31 +44,6 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 >>Korpus Górniczy – specjalna formacja w Królestwie Polskim, obejmująca personel techniczny i administracyjny oraz robotników rządowych kopalni i zakładów hutniczych, powołana 12 marca 1817 roku w celu zapewnienia dopływu siły roboczej i stabilizacji w rządowym górnictwie i hutnictwie.  stanowiących cenne źródło informacji o ówczesnych pracownikach kopalni i hut (zachowały się księgi zawierające ok. 1400 rodowodów). Podobne korpusy górnicze organizowano od schyłku XVIII w. w rządowych zakładach ma Górnym Śląsku, nie miały one tam jednak ani tak szerokiego zasięgu, ani takiej trwałości jak Korpus Górniczy w Królestwie Polskim._
 
-# ruch strajkowy do 1905
-
->kończy się strajkami i Republiką Zagłębiowską - w czasie których na okres 10 dni władza przejęta została przez Komitet Obywatelski utworzony przez PPS i SDKPiL. Na wieść o manifeście cara Mikołaja II z 30 października 1905 r., zapowiadającym likwidację samodzierżawia i ustanowienie w Rosji monarchii konstytucyjnej już 31 października 1905 r. w Sosnowcu stanęły wszystkie fabryki i kopalnie. Pochód, składający się z kilku tysięcy robotników, ruszył w kierunku Będzina z zamiarem uwolnienia z tamtejszego więzienia więźniów politycznych. Jednak pod Środulą na pochód uderzyli kozacy, którzy szablami i nahajkami zakończonymi ołowianymi kulkami rozpędzili demonstrację. Mimo tego wieczorem w teatrze w Sosnowcu odbył się wiec, na którym podarto manifest carski i ogłoszono strajk powszechny. W tym samym czasie działacze PPS z Sosnowca opanowali drukarnię Jarmułowicza i rozpoczęli odbijanie ulotek i nielegalnego dotychczas "Górnika". 1 listopada przywódcy strajku powszechnego zwrócili się do naczelnika powiatu będzińskiego Mirbacha z żądaniem oficjalnego przekazania władzy. Władza nie została co prawda oficjalnie przekazana, jednak naczelnik Mirbach zgodził się na usunięcie posterunków policyjnych i powstrzymanie kozaków od napadów na demonstrantów. W ten sposób władza na terenie miast i osiedli Zagłębia Dąbrowskiego de facto przeszła w ręce rewolucjonistów. Wybrano Komitet Obywatelski, w skład którego weszli przedstawiciele PPS i SDKPiL. Sosnowiec podzielono na obwody i wyznaczono tzw. obwodowych, którzy przy pomocy powołanej milicji robotniczej mieli czuwać nad porządkiem i ładem w mieście. Rozpoczęto też proces wyłaniania instytucji samorządowych i powoływania sądów obywatelskich. Utworzenie zalążków polskich organów samorządowych i administracyjnych oraz ich działalność nazwano wówczas "Republiką Zagłębiowską". Po 10 dniach jej działalności władze carskie zaczęły powoli opanowywać sytuację. 13 listopada 1905 r. rozpoczęły się pierwsze aresztowania. 
-
-# Związki zawodowe
-
-1) Związek Zawodowy Górników i Matalowców  powstał z początkiem 1906 w warsztatach Towarzystwa Sosnowieckiego, po 10 miesiącach podzielił się i część wstąpiła do powstałego 2 lutego Bezpartyjnego Związku Zawodowego Górników Zagłębia Dąbrowskiego.zalegalizowany (wpisany do rejestru stowarzyszeń) 22 grudnia 1907 a zlikwidowany 31 lipca 1908 (pozostałe pieniądze (300 rbl) na idywidualne nazwisko wpłacono jako lokatę do spółdzielni Robotnik, gdzie powiększone o procenty dotrwały do reaktywacji w 1916 {G1 s. 294}  (*) pod koniec 1905 udało sie u władz aystriackich uzyskać zgodę na reaktywację związku.  włączenie majątku byłego towarzystwa Oświata w Dąbrowie dla szerzenia oświaty związkowej {G1 s. 308}
-
-2) Socjaldemokratyczny Związek Zawodowy Górników i Hutników (Socjaldemokratyczny Związek Zawodowy Robotników Przemysłu Górniczego i Hutniczego) (1906-1908) nielegalny, choć działający, szczególnie na pocżątku jawnie. Przystąpił do kartelu , tj. centrali socjaldemokratycznych związków zawodowych {G1 s. 283} Próby wskrzeszenia w 1912 działalność zanika w 1914, kolejna próba w 9 grudnia 1917
-
-3) Polski Związek Zawodowy Robotników Przemysłu Górniczego powstały w poł 1906 a zalegalizowany 4 sierpnia 1907 działał bez przerwy
-
-4) Stowarzyszenie Robotników Chrześcijańskich
-
-maksymalne liczby członków 1907-1908  1) 2141, 2) 1571, 3) 1021
-
-
-1912-1913 walka o kasy chorych? - wybory przedstawicieli robotniczych 
-
-# RDR
-
-# Związki w II RP
-
-Jako pierwszy, w maju 1919 roku ZRPG zjednoczył się ze związkami z b. zaboru austriackiego tworząc Związek Robotników Przemysłu Górniczego i Naftowego, gdzie Zagłębie stanowiło samodzielny okrąg {G2 s. 202}. Na śląsku dzialał Centralny Związek Zawodowy Polski, z którym 1925 nastapiło złączenie ( "Główną przeszkodą stanowiła odmienna na Śląsku struktura ruchu zawodowego. Klasowy związek nie miał tu bowiem tak dominującego znaczenia jak w zagłębiach Dabrowskim czy Krakowskim i wszystkie ważniejsze akcje trzeba było uzgadniać z ugodowa nastawionymi związkami chrześcijańskimi lub Zjednoczenia Zawodowego Polskiego" {G2 s. 207} )
-
 # Przypisy
 
 {G1} Jan Ziemba Ruch zawodowy górników w Zagłębiu Dąbrowskim w "Dzieje  górniczego ruchu zawodowego w Polsce t I Katowice 1971
