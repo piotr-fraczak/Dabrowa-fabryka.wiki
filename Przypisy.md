@@ -1,4 +1,10 @@
 
+{G1} Jan Ziemba Ruch zawodowy górników w Zagłębiu Dąbrowskim w "Dzieje  górniczego ruchu zawodowego w Polsce t I Katowice 1971
+
+{G2} Jan Ziemba Klasowy związek górników w Zagłębiu Dąbrowskim w latach 1918-1939 w "Dzieje  górniczego ruchu zawodowego w Polsce t II Warszawa 1986
+
+{G3} Jerzy Jaros HISTORIA GÓRNICTWA WĘGLOWEGO W ZAGŁĘBIU GÓRNOŚLĄSKIM W LATACH 1914-1945 Katowice, Krakow 1969 
+
 {1} Rafał Wiktor Kowalczyk "Powstanie i rozwój przemysłu w Dąbrowie Górniczej" w DG 
 
 {2} Jacek Szpak Życie społeczno polityczne oraz ludność i jej struktura społeczno-zawodowa w DG
