@@ -40,4 +40,4 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 >>Korpus Górniczy – specjalna formacja w Królestwie Polskim, obejmująca personel techniczny i administracyjny oraz robotników rządowych kopalni i zakładów hutniczych, powołana 12 marca 1817 roku w celu zapewnienia dopływu siły roboczej i stabilizacji w rządowym górnictwie i hutnictwie.  stanowiących cenne źródło informacji o ówczesnych pracownikach kopalni i hut (zachowały się księgi zawierające ok. 1400 rodowodów). Podobne korpusy górnicze organizowano od schyłku XVIII w. w rządowych zakładach ma Górnym Śląsku, nie miały one tam jednak ani tak szerokiego zasięgu, ani takiej trwałości jak Korpus Górniczy w Królestwie Polskim._
 
-[[Bibliografia]]
+[[Przypisy]]
