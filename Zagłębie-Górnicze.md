@@ -19,11 +19,7 @@ Górnictwo oczywiście miało wiele wymiarów. Dobrze oddaja to skrajności, kt�
 Z jednej strony, tym co wyznaczało Dąbrowę jako centrum górnicze była -  powstała w  1889 roku, po wieloletnich staraniach - szkoła średnia dla sztygarów i majstrów "Sztygarka". Kształciła kadry górnicze, ale też zaangażowanych działaczy (o tym dalej). Dzięki niej można było wejść do elity górniczej.
 
 Z drugiej jednak strony, w sytuacjach ekstremalnych ( pojawiały się w Dąbrowie tzw. biedaszyby, czyli nielegalne, niezabezpieczone miejsca wydobycia węgla. W czasie wojennego głodu w czasie I wojny światowej tworzono na dużą skalę takie przydomowe biedaszyby "w podwórkach, ogrodach, stodołach" {12 brak numeracji stron}. Z kolei w czasie kryzysu gospodarczego przełomu lat dwudziestych i trzydziestych takie biedaszyby stanowiły już zagrożenie właściciele dużych kopalń i systematycznie, czasem przemocą, likwidowane.  "Niszczenie szybików doprowadzało niejednokrotnie do bójek, a nawet
-długotrwałych w alk biedaszybikarzy z policją i ekipami kopalnianymi. Zdarzało się również, że zrozpaczeni ludzie odmawiali opuszczenia swoich kopalenek, odpowiadając, że wolą umrzeć od razu niż konać powoli z nę­dzy {G3 Jerzy Jaros
-HISTORIA
-GÓRNICTWA WĘGLOWEGO
-W ZAGŁĘBIU GÓRNOŚLĄSKIM
-W LATACH 1914-1945 Katowice, Krakow 1969 s. 218}. Ponoć "[j]ednym z ostatnich biedaszybikarzy był bezrobotny Antoni Michalski, aresztowany w dniu 16 VI 1942 r. za nielegalne wydobywanie węgla"  {G3 250}
+długotrwałych w alk biedaszybikarzy z policją i ekipami kopalnianymi. Zdarzało się również, że zrozpaczeni ludzie odmawiali opuszczenia swoich kopalenek, odpowiadając, że wolą umrzeć od razu niż konać powoli z nę­dzy {G3 s. 218}. Ponoć "[j]ednym z ostatnich biedaszybikarzy był bezrobotny Antoni Michalski, aresztowany w dniu 16 VI 1942 r. za nielegalne wydobywanie węgla"  {G3 250}
 
 ## Przymus czy przywileje
 
@@ -44,8 +40,4 @@ $ 1861 Kadra techniczna organizuje Stowarzyszenie Biblioteczne w Dąbrowie, któ
 
 >>Korpus Górniczy – specjalna formacja w Królestwie Polskim, obejmująca personel techniczny i administracyjny oraz robotników rządowych kopalni i zakładów hutniczych, powołana 12 marca 1817 roku w celu zapewnienia dopływu siły roboczej i stabilizacji w rządowym górnictwie i hutnictwie.  stanowiących cenne źródło informacji o ówczesnych pracownikach kopalni i hut (zachowały się księgi zawierające ok. 1400 rodowodów). Podobne korpusy górnicze organizowano od schyłku XVIII w. w rządowych zakładach ma Górnym Śląsku, nie miały one tam jednak ani tak szerokiego zasięgu, ani takiej trwałości jak Korpus Górniczy w Królestwie Polskim._
 
-# Przypisy
-
-{G1} Jan Ziemba Ruch zawodowy górników w Zagłębiu Dąbrowskim w "Dzieje  górniczego ruchu zawodowego w Polsce t I Katowice 1971
-
-G2} Jan Ziemba Klasowy związek górników w Zagłębiu Dąbrowskim w latach 1918-1939 w "Dzieje  górniczego ruchu zawodowego w Polsce t II Warszawa 1986
+[[Bibliografia]]
