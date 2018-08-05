@@ -24,29 +24,7 @@ To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła si�
 
 ### [[Związki zawodowe]] 
 
-## Działalność samorządowo-niepodległościowa 
-
-W tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej, dużo większe natężenie. 
-
-### Powstanie styczniowe
-
-Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać, gdy będziemy mówić o dalszych formach samooroganizacji. 
-
-### Gminy wiejska
-
-Wiele się mówi o tym, że Dąbrowa powinna zostać miastem 
-
-
-### Walka o parafię
-
-### Republika Zagłębiowska
-
-### Organizacje paramilitarne
-
-### Komitet Obywatelski i Komitet Ratunkowy
-
-### [[Zagłębiowska Rada Delegatów Robotniczych]]
-
+## [[Działalność samorządowo-niepodległościowa]]
 
 
 ## Edukacja i Kultura
