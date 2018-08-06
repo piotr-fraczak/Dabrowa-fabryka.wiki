@@ -6,13 +6,11 @@ Ruch robotniczy organizował się na trzech poziomach: manifestacji, strajków, 
 
 Walkę o duszę robotników prowadziły, obok oczywiście władz zaborczych, cztery nurty ideowe: - chadecja mające oparcie w Kościele Katolickim, Narodowy Związek Robotniczy związany wtedy jeszcze z endecją, Polska Partia Socjalistyczne oraz Socjaldemokracja Królestwa Polskiego i Litwy. Działania robotników w fabrykach, a więc i związki zawodowe miały powiązania z poszczególnymi partiami. O ich znaczeniu mówią liczby i tak szacuje się, że maksymalne liczby członków w całym Zagłębiu w latach 1907-1908   
 
-1) Stowarzyszenie Robotników Chrześcijańskich (które tylko w pewnym sensie pełniło funkcję związku) 4243 (za {Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" DG 2009
+1) Stowarzyszenie Robotników Chrześcijańskich (które tylko w pewnym sensie pełniło funkcję związku) 4243 (za {14}
 
 2) Bezpartyjnego Związku Zawodowego Górników Zagłębia Dąbrowskiego 2141, {G1 s. 308? }
 
 3) Socjaldemokratyczny Związek Zawodowy Górników i Hutników 1571, {G1 s. 308? }
-
-4) Polski Związek Zawodowy Robotników Przemysłu Górniczego 1021 {G1 s. 308? }
 
 
 
@@ -26,26 +24,34 @@ Zaangażowany w budowę świątyni był - przybyły w 1897 do parafii - proboszc
 
 # Socjaliści, czyli związki bezpartyjne
 
-Związek Zawodowy Górników i Matalowców  powstał z początkiem 1906 w warsztatach Towarzystwa Sosnowieckiego, po 10 miesiącach podzielił się i część do "metalowców", a część wstąpiła do powstałego 2 lutego Bezpartyjnego Związku Zawodowego Górników Zagłębia Dąbrowskiego (wpisany do rejestru stowarzyszeń w  22 grudnia 1907) {G1 s. 294} 
+Trudno w sposób jednoznaczny opisać historię związków bezpartyjnych. Przyjmijmy, że pierwotnie działał
+Związek Zawodowy Górników i Matalowców  powstały z początkiem 1906 w warsztatach Towarzystwa Sosnowieckiego, po 10 miesiącach podzielił się i część wstąpiła powstających równolegle:
 
->> do współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu.  do którego współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu. 
+1. Związku Zawodowego Robotników Przemysłu Metalowego, który w listopadzie 1907 ma on w Dąbrowie 1522 członków na ok. 14 500 w całym Królestwie. Związek zostaje poddany represją i zamknięty pod koniec roku. Dopiero w 1912 częściowo odtwarza się jako Związek Zawodowy Robotników Przemysłu Metalowego gub. Piotrkowskiej, który w 1913 tworzy oddział w Dąbrowie. 
 
-Związek został zlikwidowany 31 lipca 1908 (pozostałe pieniądze (300 rbl) na idywidualne nazwisko wpłacono jako lokatę do spółdzielni Robotnik, gdzie powiększone o procenty dotrwały do reaktywacji w 1916 
 
-pod koniec 1905 udało się u władz aystriackich uzyskać zgodę na reaktywację związku.  włączenie majątku byłego towarzystwa Oświata w Dąbrowie dla szerzenia oświaty związkowej {G1 s. 308}
+2. Związku Zawodowego Górników Zagłębia Dąbrowskiego (wpisany do rejestru stowarzyszeń w  22 grudnia 1907) {G1 s. 294}. Do współzałożycieli należał m.in. Stanisław Łukasik z Kopalni "Paryż"; w listopadzie 1907 należało do niego 462 robotników dąbrowskich, na ogólną liczbę 1645 członków w całym Zagłębiu {   ...}. Związek został zlikwidowany 31 lipca 1908, co ciekawe członkom zwiazku udało się zabezpieczyć kasę związku (300 rbl), które na indywidualne nazwisko wpłacono jako lokatę do spółdzielni Robotnik, gdzie kwota ta powiększona o procenty dotrwały do reaktywacji w 1916 {G1 s. 308}. Związek udało się reaktywować za czasów okupacji austriackiej. 
+
+>>Związku Zawodowego Górników Zagłębia Dąbrowskiego włączenie majątku byłego Towarzystwa Oświata w Dąbrowie dla szerzenia oświaty związkowej {G1 s. 308}
+
+
+
 
 
 # Komuniści
 
-Socjaldemokratyczny Związek Zawodowy Górników i Hutników (Socjaldemokratyczny Związek Zawodowy Robotników Przemysłu Górniczego i Hutniczego) (1906-1908) nielegalny, choć działający, szczególnie na początku jawnie. Przystąpił do kartelu, tj. centrali socjaldemokratycznych związków zawodowych {G1 s. 283} Próby wskrzeszenia w 1912 działalność zanika znów w 1914, kolejna próba w 9 grudnia 1917.
-
+Socjaldemokracja Królestwa Polskiego i Litwy próbuje zorganizować związki zawodowe. Jan Ziemba w swojej wydanej za PRL-u mówi o Socjaldemokratycznym Związek Zawodowy Górników i Hutników (Socjaldemokratyczny Związek Zawodowy Robotników Przemysłu Górniczego i Hutniczego). Stanisław Kowalewski w tekście z 1932 o takim nie wspomina, informując jedynie o Socjaldemokratycznym Związku Robotników Przemysłu Metalurgicznego, którego liczba członków w całym Zagłębiu to w połowie 1907 niespełna 300 osób. Trzeba pamietać, że wbrew pozostałym związkom zawodowym  socjaldemokratyczne nie starały się o legalizację i choć przez pewien czas - szczególnie na początku - działały jawnie. Więc i ich liczebność, a nawet nazwy mogą nie by łatwe do ostatecznego ustalenia.  Przystąpił do kartelu, tj. centrali socjaldemokratycznych związków zawodowych {G1 s. 283} Próby wskrzeszenia związku w 1912 pod koniec  1917 nie przyniosły rezultatu. 
 
 # Narodowcy
 
+Polski Związek Zawodowy Robotników Przemysłu Górniczego (Polski Związek Zawodowy Przemysłu Górniczego) powstały w poł.  1906 a zalegalizowany 4 sierpnia 1907  (posiadał oddziały w kopalniach "Paryż" i "Flora"<< {4 s. 47}) nie został rozwiązany. Według Jan Ziemba 1021 {G1 s. 308? } według Stanisław Kowalewski 240
 
-Polski Związek Zawodowy Robotników Przemysłu Górniczego powstały w poł 1906 a zalegalizowany 4 sierpnia 1907  (posiadał oddziały w kopalniach "Paryż" i "Flora"<< {4 s. 47}) nie został rozwiązany
+Ciekawy jest również Polski Związek Zawodowy Robotników Przemysłu Żelaznego, który jednak - o ile mi wiadomo - nie miał oddziału w Dąbrowie, jednak miał silny oddział w Sosnowcu (w Sosnowcu były oddziały także innych związków, których śladów w Dąbrowie nie ma). Tam też zaczął przed  I w.ś. budować (przy wsparciu przemysłowców) własny dom. 
 
 
+# Działalność pozazawodowa
+
+Związki zawodowe pełniły - w miarę możliwości równieź rolę samopomocowa i kulturalną - były to formy róznego rodzaju kas samopomocy (np. pośmiertnych), kas pozyczkowo-oszczędnościowych, kooperatyw (w tym przede wszystkim kooperatyw spółdzielczych), szkół, kursów, bibliotek. warto o tym pamiętac gdy będziemy mówili  o formach samoorganizacji w Dąbrowie. 
 
 # Związki w II RP
 
