@@ -31,6 +31,8 @@
 
 {13}  Stanisław Kowalewski Historja związków zawodowychrobotników polskich w Królestwie polskim do wybuchu wojny światowej Poznań 1932
 
+{14} Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" DG 2009
+
 ==notatki==
 
 12
