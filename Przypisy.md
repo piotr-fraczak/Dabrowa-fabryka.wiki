@@ -29,6 +29,8 @@
 
 {12} Włodzimierz Starościak 280 lat historii Dabrowy Górniczej Zeszyt Muzealny 10 Dąbrowa Górnicza 2006
 
+{13}  Stanisław Kowalewski Historja związków zawodowychrobotników polskich w Królestwie polskim do wybuchu wojny światowej Poznań 1932
+
 ==notatki==
 
 12
