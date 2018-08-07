@@ -5,6 +5,8 @@
 
 {G3} Jerzy Jaros HISTORIA GÓRNICTWA WĘGLOWEGO W ZAGŁĘBIU GÓRNOŚLĄSKIM W LATACH 1914-1945 Katowice, Krakow 1969 
 
+{G4} Tomasz Kurpierz, Jarosłąw Neja "Solidarność" śląsko-dąbrowska 1980-1981 Katowice 2012
+
 {1} Rafał Wiktor Kowalczyk "Powstanie i rozwój przemysłu w Dąbrowie Górniczej" w DG 
 
 {2} Jacek Szpak Życie społeczno polityczne oraz ludność i jej struktura społeczno-zawodowa w DG
