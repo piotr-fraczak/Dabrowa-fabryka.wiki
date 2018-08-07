@@ -24,3 +24,4 @@ Wiele się mówi o tym, że Dąbrowa powinna zostać miastem
 
 ### [[Zagłębiowska Rada Delegatów Robotniczych]]
 
+### [[Solidarność 1980-1981]]
