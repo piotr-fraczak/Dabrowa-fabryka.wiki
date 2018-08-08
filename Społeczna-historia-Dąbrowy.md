@@ -24,10 +24,12 @@ To co w oczywisty sposób wyróżniało Dąbrowę był fakt, że rozwinęła si�
 
 ### [[Związki zawodowe]] 
 
+## [[Organizacje paramilitarne]]
+
 ## [[Działalność samorządowo-niepodległościowa]]
 
 
-## Edukacja i Kultura
+## [[Edukacja i Kultura]]
 
 
 Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
