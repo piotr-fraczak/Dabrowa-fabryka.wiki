@@ -1,5 +1,4 @@
-
-W tej kategorii chciałbym pokazać działalność, która była podejmowana na rzecz niepodległości, ale w konkretnych przypadkach przybierała formy lokalnej samoorganizacji, a czasem wręcz samorządności. Takie działania zdarzały się w różnych miejscach, ale w Dąbrowie z uwagi na położenie geograficzne, a także charakter regiony przyjmowały dość specyficzny charakter, a co więcej, dużo większe natężenie. 
+Każde miejsce ma swoją historię i w jakimś kontekście jest wyjątkowe. Dąbrowa jest wyjątkowa między innym w tym, że jest miejscem, gdzie historia samorządności, takiej prawdziwej samorządności, gdy ludzie brali sprawy w swoje ręce jest szczególnie bogata. Podobne rzeczy działy oczywiście i w innych miejscowościach, ale w Zagłębiu i w Dąbrowie,  z uwagi na położenie geograficzne, a także charakter regionu,  przybierało specyficzne formy i charakter, a co więcej, dużo większe natężenie. 
 
 ### Powstanie styczniowe
 
