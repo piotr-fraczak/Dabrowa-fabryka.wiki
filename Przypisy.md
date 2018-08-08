@@ -35,6 +35,8 @@
 
 {14} Czesław Ryszka "Prałat Grzegorz Augustynik. Twórca Perły Zagłębia" DG 2009
 
+{15} Dariusz Nawrot Dąbrowicy podczas zrywów narodowych" w DG
+
 ==notatki==
 
 12
