@@ -32,7 +32,7 @@ http://www.newsweek.pl/polska/gornicy-w-prl-czy-faktycznie-byli-uprzywilejowani,
 Czy Dąbrowa, której rozkład przestrzenny w dużej mierze został narzucony przez powstające kopalnie i powiązane z nimi zakłady przemysłowe, ma coś jeszcze z bycia miastem górniczym? Czy to przeszłość, o której trzeba zapomnieć, pozostawiajac dla turystów do oglądania kopalni ćwiczebnej w Muzeum Sztygarka? A może coś tradycji górniczej tkwi w mieszkańcach Dąbrowy. 
 
 ----
-
+pałce http://rcin.org.pl/Content/29802/WA004_13311_U9062_Janowicz-Zarys_oh.pdf
 
 $ powstają Kasy Brackie dla Korpusu Górniczego
 
