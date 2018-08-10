@@ -1,12 +1,18 @@
-Każde miejsce ma swoją historię i w jakimś kontekście jest wyjątkowe. Dąbrowa jest wyjątkowa między innym w tym, że jest miejscem, gdzie historia samorządności, takiej prawdziwej samorządności, gdy ludzie brali sprawy w swoje ręce jest szczególnie bogata. Podobne rzeczy działy oczywiście i w innych miejscowościach, ale w Zagłębiu i w Dąbrowie,  z uwagi na położenie geograficzne, a także charakter regionu,  przybierało specyficzne formy i charakter, a co więcej, dużo większe natężenie. 
+Każde miejsce ma swoją historię i w jakimś kontekście jest wyjątkowe. Dąbrowa jest wyjątkowa między innym z tego powodu, że jest miejscem, gdzie historia samorządności - takiej prawdziwej samorządności, w której ludzie brali sprawy w swoje ręce - jest szczególnie bogata. Podobne rzeczy działy oczywiście i w innych miejscowościach, ale w Zagłębiu i w Dąbrowie,  z uwagi na położenie geograficzne, a także charakter regionu,  przybierało specyficzne formy i charakter, a co więcej, często występowały w dużo większym natężeniem. 
 
-### Powstanie styczniowe
 
-Zwycięstwa oddziałów powstańczych (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy. Tworzy się tam spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Warto o tym pamiętać, gdy będziemy mówić o dalszych formach samooroganizacji. 
+
+### Historia powstań
+
+Dwa razy podczas zaborów Dąbrowa wyzwalana została przez wojska powstańcze. Po pierwsze organizacje powstańcze z 1806 działające w ramach ruchu wywołanego na wezwanie gen. Henryka Dąbrowskiego  - zapoznane zwycięskie powstanie wielkopolskie - wyzwoliły Zagłębie (zanim otrzymało swoją nazwę, czasem określano to mianem Nowego Śląska) zapewniając ich funkcjonowanie w tworzącym się Księstwie Warszawskim. Ciekawe byłoby znaleźć gdzieś informacje na temat struktury tworzonych wówczas. Podobnie zresztą jak struktur cywilnych podczas powstania 1863, gdy
+zwycięstwa oddziałów polskich (dość szeroko opisywane) wyzwalają tereny w kącie trzech cesarzy i to jest pierwszy widoczny sukces powstania. Tworzy się tu spontanicznie cywilna władza powstańcza, która przez około dwa tygodnie zarządza terenem Zagłębia. Być może już wtedy pojawiała się po raz pierwszy nazwa komitetu obywatelskiego?
+
 
 ### Gminy wiejska
 
-Wiele się mówi o tym, że Dąbrowa powinna zostać miastem 
+Wiele się mówi o tym, że Dąbrowa powinna zostać miastem dużo wcześniej niż w 1916 roku. Jednak wiejskość Dąbrowy miała też jaśniejszą stronę. Trzeba bowiem pamietać, że "Powstanie styczniowe i  jego upadek przyspieszyły reformy wsi Królestwa Polskiego. Wprowadzenie w marcu 1864 roku reformy ustroju gminnego, tworzącej pierwsze rozwiązania samorządowe, jednocześnie z ukazem uwłaszczeniowym było w tym czasie posunięciem politycznym. Chodziło m.in. o jeszcze większe pogłębienie konfliktu między dominium a wsią". {Tomasz Dziki "Administracja gmin wiejskich w Królestwie Polskim w latach 1815–1864" w "Klio. Czasopismo poświęcone dziejom Polski i powszechnym" t. 32 (1)/2015, s. 111–138}.  Oznaczało to, że w gminie wiejskiej istniały formy samorządności "Zebranie gromady lub gminy było ciałem uchwałodawczym. Wójt i sołtys stali się organem wykonawczym, wybieranym wraz z pisarzem i urzędnikami (ławnikami) przez zebranie ogólne odpowiedniego szczebla" {12 s. 25} 
+
+w 1865 Gmina osad górniczych wyodrębniona z Gminy olkusko-sierwierskiej, w której jeszcze jakiś czas była stała Dabrowa.
 
 
 ### Walka o parafię
