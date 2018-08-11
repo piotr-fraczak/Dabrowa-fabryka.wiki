@@ -1,7 +1,5 @@
 Każde miejsce ma swoją historię i w jakimś kontekście jest wyjątkowe. Dąbrowa jest wyjątkowa między innym z tego powodu, że jest miejscem, gdzie historia samorządności - takiej prawdziwej samorządności, w której ludzie brali sprawy w swoje ręce - jest szczególnie bogata. Podobne rzeczy działy oczywiście i w innych miejscowościach, ale w Zagłębiu i w Dąbrowie,  z uwagi na położenie geograficzne, a także charakter regionu,  przybierało specyficzne formy i charakter, a co więcej, często występowały w dużo większym natężeniem. 
 
-
-
 ### Historia powstań
 
 Dwa razy podczas zaborów Dąbrowa wyzwalana została przez wojska powstańcze. Po pierwsze organizacje powstańcze z 1806 działające w ramach ruchu wywołanego na wezwanie gen. Henryka Dąbrowskiego  - zapoznane zwycięskie powstanie wielkopolskie - wyzwoliły Zagłębie (zanim otrzymało swoją nazwę, czasem określano to mianem Nowego Śląska) zapewniając ich funkcjonowanie w tworzącym się Księstwie Warszawskim. Ciekawe byłoby znaleźć gdzieś informacje na temat struktury tworzonych wówczas. Podobnie zresztą jak struktur cywilnych podczas powstania 1863, gdy
@@ -14,7 +12,6 @@ Wiele się mówi o tym, że Dąbrowa powinna zostać miastem dużo wcześniej ni
 
 w 1865 Gmina osad górniczych wyodrębniona z Gminy olkusko-sierwierskiej, w której jeszcze jakiś czas była stała Dabrowa.
 
-246
 ### Walka o parafię
 
 Kolejną walka o samorządność była - długa dość walka mieszkańców o parafię. Już w 1877 w wybudowanym czynem społecznym kościele zamieszkał wikary, który odprawiał stałe nabożeństwo. Jednak parafia nadal była w Będzinie i w Dąbrowie nie można było m.in. zakładać nowych bractw, udzielać ślubów i  odprawiać obrzędów pogrzebowych {16 s. 246}. Komitet Budowy Kaplicy (Komitet Kościoła w Dąbrowie) bo wybudowaniu kościoła nie rozwiązał się i podjął starania o uniezależnienie się od Będzina. Spowodowało to napięcie stosunków z parafią. W 1886 kościół w Dąbrowie został kościołem filialnym z większymi kompetencjami, ale to nie zakończyło aktywności mieszkańców. Ponowili prośby i "zobowiązali się ustanowić stały fundusz na utrzymanie parafii, zakupić plac pod cmentarz oraz ponieść wydatki na utrzymanie księdza oraz służby kościelnej" {16 s. 247}. Jednak dopiero w 1891 ogłoszono decyzję o powstaniu nowej parafii, a spory o część gruntów toczyły się jeszcze do 1902 roku.
@@ -25,9 +22,9 @@ W 1905 ruch rewolucyjny ogarnął Zagłębie. Na wieść o manifeście carskim z
 
 ### Komitet Obywatelski i Komitet Ratunkowy
 
+Gdy w lipcu 1914 zbliżała I w.ś., a władze rosyjskie - przewidująco wycofywać się zaczęły z terenów przygranicznych - mieszkańcy po raz kolejny musieli się sami zorganizować. Zaczęło się od straży obywatelskich (o tym osobno), ale już po chwili "w poszczególnych miejscowościach zaczęły powstawać komitety, mające na celu czynienie zadość odrębnym zadaniom i potrzebom jak: wyszukiwanie źródeł dochodu, rozstrzyganie sporów pomiędzy ludnością i karanie przestępców, przemysł i handel, zdrowie publiczne, szkolnictwo, pośrednictwo pracy, sprawy weterynaryjne, zaopatrywanie ludności w żywność, opieka nad biednymi" {Srokowski s. 147}. Te poszczególne komitety w ramach gminy tworzyły komitet obywatelski (podobne komitety powstawały na terenie całego Królestwa) z tym, że specyfiką zagłębiowska było, iż 1) zwały się te "samozwańcze" struktury samorządowe, radami miejskimi i gminnymi (co utrudnia ich odróżnienie od rad tworzonych później w oparciu o prawo okupacyjne, 2) szybko stworzyły system - budowany "od dołu" (porozumienie poszczególnych rad lokalnych) system dla całego Zagłębia. Siedziba Rady Okręgowej - zapewnie z uwagi na siedzibę  Rady Zjazdu Przemysłowców Górniczych - została ustalona w Dąbrowie Górniczej. 
 
-
-{19 s. }
+Podział Zagłębia na dwie strefy okupacyjne, z Dąbrową w strefie austriackiej, nie zakończyło tej współpracy. Również likwidacja komitetów obywatelskich i zastąpienie ich radami z wyborami kurialnymi nie zastopowało pracy tych spontanicznych, które - z okrojonymi kompetencjami - działały dalej już to jako rady opiekuńcze, lub komitety ratunkowe (tak było w Dąbrowie). {por. 19}
 
 
 ### [[Zagłębiowska Rada Delegatów Robotniczych]]
