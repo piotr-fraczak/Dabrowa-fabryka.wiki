@@ -41,6 +41,10 @@
 
 {17} Piotr Frączak "Strukturalne i organizacyjne ograniczenia artykulacji interesów w NSZZ "Solidarność" w: Jerzy Hausner (red.) "Narodziny demokratycznych instytucji" Studia nad Systemem Reprezentacji Interesów Tom 3 Kraków 1995
 
+{18} S. A. Radek: Rewolucja w Zagłębiu Dąbrowskim 1894 - 1905 - 1914, Sosnowiec 1929, https://www.sbc.org.pl/dlibra/publication/222556/edition/210347
+
+{19} Piotr Frączak "Władze obywatelskie Dąbrowy i Zagłębia Dąbrowskiego w latach 1914-1915 ze szczególnym uzwględnieniem straży obywatelskich" w DG
+
 ==notatki==
 
 12
