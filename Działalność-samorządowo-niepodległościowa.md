@@ -10,22 +10,25 @@ zwycięstwa oddziałów polskich (dość szeroko opisywane) wyzwalają tereny w 
 
 ### Gminy wiejska
 
-Wiele się mówi o tym, że Dąbrowa powinna zostać miastem dużo wcześniej niż w 1916 roku. Jednak wiejskość Dąbrowy miała też jaśniejszą stronę. Trzeba bowiem pamietać, że "Powstanie styczniowe i  jego upadek przyspieszyły reformy wsi Królestwa Polskiego. Wprowadzenie w marcu 1864 roku reformy ustroju gminnego, tworzącej pierwsze rozwiązania samorządowe, jednocześnie z ukazem uwłaszczeniowym było w tym czasie posunięciem politycznym. Chodziło m.in. o jeszcze większe pogłębienie konfliktu między dominium a wsią". {Tomasz Dziki "Administracja gmin wiejskich w Królestwie Polskim w latach 1815–1864" w "Klio. Czasopismo poświęcone dziejom Polski i powszechnym" t. 32 (1)/2015, s. 111–138}.  Oznaczało to, że w gminie wiejskiej istniały formy samorządności "Zebranie gromady lub gminy było ciałem uchwałodawczym. Wójt i sołtys stali się organem wykonawczym, wybieranym wraz z pisarzem i urzędnikami (ławnikami) przez zebranie ogólne odpowiedniego szczebla" {12 s. 25} 
+Wiele się mówi o tym, że Dąbrowa powinna zostać miastem dużo wcześniej niż w 1916 roku. Jednak wiejskość Dąbrowy miała też jaśniejszą stronę. Trzeba bowiem pamietać, że "Powstanie styczniowe i  jego upadek przyspieszyły reformy wsi Królestwa Polskiego. Wprowadzenie w marcu 1864 roku reformy ustroju gminnego, tworzącej pierwsze rozwiązania samorządowe, jednocześnie z ukazem uwłaszczeniowym było w tym czasie posunięciem politycznym. Chodziło m.in. o jeszcze większe pogłębienie konfliktu między dominium a wsią". {Tomasz Dziki "Administracja gmin wiejskich w Królestwie Polskim w latach 1815–1864" w "Klio. Czasopismo poświęcone dziejom Polski i powszechnym" t. 32 (1)/2015, s. 111–138}.  Oznaczało to, że w gminie wiejskiej istniały formy samorządności "Zebranie gromady lub gminy było ciałem uchwałodawczym. Wójt i sołtys stali się organem wykonawczym, wybieranym wraz z pisarzem i urzędnikami (ławnikami) przez zebranie ogólne odpowiedniego szczebla" {12 s. 25}. 
 
 w 1865 Gmina osad górniczych wyodrębniona z Gminy olkusko-sierwierskiej, w której jeszcze jakiś czas była stała Dabrowa.
 
-
+246
 ### Walka o parafię
+
+Kolejną walka o samorządność była - długa dość walka mieszkańców o parafię. Już w 1877 w wybudowanym czynem społecznym kościele zamieszkał wikary, który odprawiał stałe nabożeństwo. Jednak parafia nadal była w Będzinie i w Dąbrowie nie można było m.in. zakładać nowych bractw, udzielać ślubów i  odprawiać obrzędów pogrzebowych {16 s. 246}. Komitet Budowy Kaplicy (Komitet Kościoła w Dąbrowie) bo wybudowaniu kościoła nie rozwiązał się i podjął starania o uniezależnienie się od Będzina. Spowodowało to napięcie stosunków z parafią. W 1886 kościół w Dąbrowie został kościołem filialnym z większymi kompetencjami, ale to nie zakończyło aktywności mieszkańców. Ponowili prośby i "zobowiązali się ustanowić stały fundusz na utrzymanie parafii, zakupić plac pod cmentarz oraz ponieść wydatki na utrzymanie księdza oraz służby kościelnej" {16 s. 247}. Jednak dopiero w 1891 ogłoszono decyzję o powstaniu nowej parafii, a spory o część gruntów toczyły się jeszcze do 1902 roku.
 
 ### Republika Zagłębiowska
 
-# ruch strajkowy do 1905
-
->kończy się strajkami i Republiką Zagłębiowską - w czasie których na okres 10 dni władza przejęta została przez Komitet Obywatelski utworzony przez PPS i SDKPiL. Na wieść o manifeście cara Mikołaja II z 30 października 1905 r., zapowiadającym likwidację samodzierżawia i ustanowienie w Rosji monarchii konstytucyjnej już 31 października 1905 r. w Sosnowcu stanęły wszystkie fabryki i kopalnie. Pochód, składający się z kilku tysięcy robotników, ruszył w kierunku Będzina z zamiarem uwolnienia z tamtejszego więzienia więźniów politycznych. Jednak pod Środulą na pochód uderzyli kozacy, którzy szablami i nahajkami zakończonymi ołowianymi kulkami rozpędzili demonstrację. Mimo tego wieczorem w teatrze w Sosnowcu odbył się wiec, na którym podarto manifest carski i ogłoszono strajk powszechny. W tym samym czasie działacze PPS z Sosnowca opanowali drukarnię Jarmułowicza i rozpoczęli odbijanie ulotek i nielegalnego dotychczas "Górnika". 1 listopada przywódcy strajku powszechnego zwrócili się do naczelnika powiatu będzińskiego Mirbacha z żądaniem oficjalnego przekazania władzy. Władza nie została co prawda oficjalnie przekazana, jednak naczelnik Mirbach zgodził się na usunięcie posterunków policyjnych i powstrzymanie kozaków od napadów na demonstrantów. W ten sposób władza na terenie miast i osiedli Zagłębia Dąbrowskiego de facto przeszła w ręce rewolucjonistów. Wybrano Komitet Obywatelski, w skład którego weszli przedstawiciele PPS i SDKPiL. Sosnowiec podzielono na obwody i wyznaczono tzw. obwodowych, którzy przy pomocy powołanej milicji robotniczej mieli czuwać nad porządkiem i ładem w mieście. Rozpoczęto też proces wyłaniania instytucji samorządowych i powoływania sądów obywatelskich. Utworzenie zalążków polskich organów samorządowych i administracyjnych oraz ich działalność nazwano wówczas "Republiką Zagłębiowską". Po 10 dniach jej działalności władze carskie zaczęły powoli opanowywać sytuację. 13 listopada 1905 r. rozpoczęły się pierwsze aresztowania. 
-
-### Organizacje paramilitarne
+W 1905 ruch rewolucyjny ogarnął Zagłębie. Na wieść o manifeście carskim zapowiadającym ustanowienie monarchii konstytucyjnej (30 października 1905 r.) robotnicy próbowali uwolnić więźniów politycznych przetrzymywanych w Będzinie, pochód został rozpędzony przez kozaków i w Sosnowcu ogłoszono strajk powszechny. Rewolucjoniści faktycznie przejęli władzę.  Był to ruch na tyle silny i skoordynowany, że mówi się o Republice Zagłębiowskiej - w ramach której na okres 9 dni władza przejęta została przez Komitet Obywatelski utworzony głównie przez PPS i SDKPiL zanim władza wprowadziła stan wojenny {18 s. 72}. Jako ciekawostkę, ale być może nie bez wpływu na przyszłe losy, należy wspomnieć o tzw. Republice Sławkowskiej, w której, w tym samym czasie, w niedalekim od Dąbrowy Sławkowie - mocą decyzji mieszkańców, a z inicjatywy naczelnika Straży Ogniowej Ochotniczej inżyniera Władysława Sujkowskiego,  - Komitet Obywatelski przejął na 12 dni władzę w gminie... 
 
 ### Komitet Obywatelski i Komitet Ratunkowy
+
+
+
+{19 s. }
+
 
 ### [[Zagłębiowska Rada Delegatów Robotniczych]]
 
