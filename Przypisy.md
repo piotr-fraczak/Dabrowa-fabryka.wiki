@@ -37,6 +37,10 @@
 
 {15} Dariusz Nawrot Dąbrowicy podczas zrywów narodowych" w DG
 
+{16} Mariusz Trąba Stosunki wyznaniowe na terenie Dąbrowy Górniczej w DG
+
+{17} Piotr Frączak "Strukturalne i organizacyjne ograniczenia artykulacji interesów w NSZZ "Solidarność" w: Jerzy Hausner (red.) "Narodziny demokratycznych instytucji" Studia nad Systemem Reprezentacji Interesów Tom 3 Kraków 1995
+
 ==notatki==
 
 12
