@@ -22,3 +22,5 @@ Jednak Sokół nie był jedyną organizacją paramilitarną w Dąbrowie przed wy
 
 
 żydzi https://sztetl.org.pl/pl/miejscowosci/d/776-dabrowa-gornicza/99-historia-spolecznosci/137225-historia-spolecznosci
+
+Tu trzeba dodać, że w Zagłębiu powstało kilka równoległych sił zbrojnych. Obok Czerwonej Gwardii były oczywiście siły zbrojne nowego wojska polskiego, w których oficerami zazwyczaj byli przedstawiciele różnych sił - legioniści, POW-iacy, dowborczycy. Osobno tworzona była Milicja Ludowa PPS, a przy niektórych kopalniach tworzona była Biała Gwardia oparta m.in. o członków NZR. {6 s. 27}. Doszło nawet do konfliktów (m.in. 21 XI w Czeladzi, gdzie Biała Gwardia oddała salwę do robotników -były ofiary- w obronie zajmowanego lokalu, czy 5 grudnia gdy zaatakowano komisariat Czerwonej Gwardii ) {6 s. 39}. Rząd 30 listopada próbował przeciwstawiać się trudnościom wynikającym "z istnienia kilku typów organizacji obywatelskich, nie podlegających lub uchylających się od kontroli Państwa" {6 s. 50}
