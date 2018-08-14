@@ -45,6 +45,8 @@
 
 {19} Piotr Frączak "Władze obywatelskie Dąbrowy i Zagłębia Dąbrowskiego w latach 1914-1915 ze szczególnym uzwględnieniem straży obywatelskich" w DG
 
+{20} Arkadiusz Rybak Szkolnictwo Elementarne na terenie Dąbrowy Gorniczej w XIX wieku w: DG
+
 ==notatki==
 
 12
