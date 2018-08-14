@@ -47,6 +47,8 @@
 
 {20} Arkadiusz Rybak Szkolnictwo Elementarne na terenie Dąbrowy Gorniczej w XIX wieku w: DG
 
+{21} Antonina Szybowska Życie kulturalne w Dąbrowie Górniczej w DG
+
 ==notatki==
 
 12
