@@ -1,26 +1,24 @@
 
-##Pierwsze inicjatywy
+##Pierwsze inicjatywy do 1905 roku
 
+Pierwsze inicjatywy zaczęły się w Dąbrowie jeszcze przed powstaniem styczniowym. Związane były one już to działaniami filatropijnymi przemysłowców i aktywnością kadry inżynierskiej.   Urzędnicy górniczy założyli  w 1861 stowarzyszenie "Biblioteka Dąbrowska", która działała jako prawdziwe stowarzyszenie. Książki mogli wypożyczać tylko członkowie, którzy płacili składki (na zakup kolejnych woluminów), praca wykonywana była honorowo (czyli społecznie). Specyfiką lokalną było istnienie dużych zakładów przemysłowych. Powodowało to, że wiele inicjatyw np. szkoły (już w 1820 pierwsza szkoła elementarna dla dzieci górników kop. Reden), szpitale (Towarzystwo Francusko-Włoskie utworzyło szpitale w 1892 i 1895), inicjatywy kulturalne (np. w 1844 przy Zarządzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu, która dawała publiczne występy), straże pożarne działały przy poszczególnych zakładach. 
 
-
-Pierwsze inicjatywy zaczęły się w Dąbrowie jeszcze przed powstaniem styczniowym. Związane były one już to działaniami filatropijnymi przemysłowców i aktywnością kadry inżynierskiej. W 1820 powstała w ramach kasy Brackiej przy Korpusie Górniczym pierwsza szkoła elementarna dla dzieci górników kop. Reden, opłacana ze składek potrącanych im z wynagrodzenia. W 1844 przy Zarządzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu, która dawała publiczne występy. 
-
-Urzędnicy górniczy założyli stowarzyszenie "Biblioteka Dąbrowska", któremu przewodniczył Jan Hempel bibliotekarzem był Franciszek Parysiewicz
-Historia działań społecznych, które w swojej istocie sprowadzać się będą do 
-
-działań oświeceniowych - naukowo-edukacyjną- kulturalnych
-
-
-Przy parafii tworzy się silny ośrodek działań społecznych, którego animatorem jest ks. Grzegorz Augustynik. W 1900 papież pobłogosławił ideę Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu. Samo Bractwo zatwierdzone zostało po pierwszych sukcesach w 1909, a w 1916 r. liczyło 1200 członków. Pełniło też rolę bractwa trzeźwości W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. 
 
 ### Resursa Obywatelska
 
-Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) liczącego 133 osoby klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia to właśnie towarzystwa klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. 
+Punktem przełomowym w życiu Dąbrowy było powstanie w 1895 Resursy, czyli zarejestrowanego (pod koniec 1894 r) liczącego 133 osoby klubu towarzyskiego. Resursy powstawały w całym Królestwie, jednak Zagłębie było szczególne. W niedalekiej odległości działały już Sosnowieckie Zebranie Towarzyskie (1873) Będzińskie Zebranie Towarzyskie (1885) {4 s. 37}. Celem tych organizacji było zapewnienie członkom (członkami mogli być mężczyźni, a od 1890 co najmniej 1/2 zarządu musiała być Rosjanami, a naczelnik powiatu wchodził w skład zarządu z urzędu) możliwości spędzenia wolnego czasu, do czego potrzebne było zapewnienie sal klubowych (stąd nazwa Resursa raz oznacza Towarzystwa raz sam budynek w którym odbywały się spotkania). Przy zakazie zebrań bez pozwolenia to właśnie towarzystwa klubowe otwierały szerokie możliwości organizowania spotkań i działań społecznych. Ulica Trzeciego Maja zwała się wtedy... Klubową.  
 
-Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość), tu siedzibę swoją miało Towarzystwo Muzyczne
+Resursa stała się z miejsca ośrodkiem życia społeczno-kulturalnego. Tu od przeniosły się działające w Dąbrowie teatry (tracąc swoją otwartość), tu siedzibę swoją miało Towarzystwo Muzyczne. W Resursie również w roku 1912 z inicjatywy Oddziału Polskiego Towarzystwa Krajoznawczego w Zagłębiu stworzono muzeum geologiczne im. Zygmunta Glogera, które po I w.ś. i II w.ś. wskrzeszano w budynku szkoły górniczej. 
 
-W Resursie również w roku 1912 z inicjatywy Oddziału Polskiego Towarzystwa Krajoznawczego w Zagłębiu stworzono muzeum geologiczne im. Zygmunta Glogera, które po I w.ś. i II w.ś. wskrzeszano w budynku szkoły górniczej
+### Przy parafii
 
+Aktywność społeczna organizowała się również przy parafii, której animatorem był ks. Grzegorz Augustynik. Założył - pobłogosławione w 1900 przez papieża Bractwo Matki Boskiej Anielskiej i Adoracji Najświętszego Sakramentu(zatwierdzone w 1909, a liczące w 1916 r. 1200 członków) Pełniło ono też rolę bractwa trzeźwości, które w Królestwie Polskim były zakazane. W 1902 powstaje Towarzystwo Pomocy dla Biednych Chrześcijan, które w 1910 utrzymywało cztery ochronki dla 185 dzieci. W 1902 r. ks. Augustynik odsunięty zostaje z probostwa za "sprzyjanie prądom socjalistycznym w środowisku robotniczym". Dzięki interwencji parafian w 1906 wraca do Dąbrowy. I organizuje Stowarzyszenie Robotników Chrześcijański i Stowarzyszenie Służących Katolickich św. Zyty, o których była już mowa. Podkreślić trzeba o poświęconym w 1912 (razem z kościołem) Domem Ludowym Stowarzyszenia Robotników Chrześcijańskich (znanym Dąbrowianom jako budynek Kina ARS). 
+
+### Wokół idei narodowej
+
+### Wokół idei socjalistycznej
+
+### Inne inicjatywy 
 
 Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał temu nie tylko rozwój przemysłu, który potrzebował ludzi do pracy, ale także bliskość granic, skąd przybywali
 
