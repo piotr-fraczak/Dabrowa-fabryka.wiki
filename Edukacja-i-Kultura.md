@@ -1,5 +1,6 @@
+## Edukacja i kultura
 
-##Pierwsze inicjatywy do 1905 roku
+### Pierwsze inicjatywy 
 
 Pierwsze inicjatywy zaczęły się w Dąbrowie jeszcze przed powstaniem styczniowym. Związane były one już to działaniami filatropijnymi przemysłowców i aktywnością kadry inżynierskiej.   Urzędnicy górniczy założyli  w 1861 stowarzyszenie "Biblioteka Dąbrowska", która działała jako prawdziwe stowarzyszenie. Książki mogli wypożyczać tylko członkowie, którzy płacili składki (na zakup kolejnych woluminów), praca wykonywana była honorowo (czyli społecznie). Specyfiką lokalną było istnienie dużych zakładów przemysłowych. Powodowało to, że wiele inicjatyw np. szkoły (już w 1820 pierwsza szkoła elementarna dla dzieci górników kop. Reden), szpitale (Towarzystwo Francusko-Włoskie utworzyło szpitale w 1892 i 1895), inicjatywy kulturalne (np. w 1844 przy Zarządzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu, która dawała publiczne występy), straże pożarne działały przy poszczególnych zakładach. 
 
@@ -18,91 +19,113 @@ Aktywność społeczna organizowała się również przy parafii, której animat
 
 W lutym 1889 oficjalnie (poprzednio prowadzone były kursy dokształcające) otwarto szkołę średnią dla sztygarów i majstrów, popularnie zwaną „Sztygarką”. Ówczesne życie podziemne w Polsce koncentrowało się wokół średnich szkół, gdzie samokształceniowe koła przybierały tajnych organizacji. Gdy dziś patrzymy na bohaterów czasów odzyskiwania niepodległości zazwyczaj widzimy dorosłych wychowanych na tajnych grupach samokształceniowych (Piłsudski, Dmowski, a z dąbrowiaków choćby Srokowski w gimnazjum kieleckim). Tak było i w Sztygarce, w której dominowały grupy o prowiniencji socjalistycznej (to był czas, gdy dotychczasowe jednolite dość środowisko dzieliło się na narodowców i socjalistów), jak twierdzi Radek "Buntownicza myśl socjalistyczna na teren Zagłębia Dąbrowskiego przyniesiona została w r. 1892-4 przez uczni szkoły sztygarów w Dąbrowie, a pierwszymi jej siewcami byli: Tytus Filipowicz, Jan Rutkiewicz, Ćwierciakiewicz, Ludwik i Zygmunt Rodziewicze, Pyz, Nielepiec i inni. Oni to otrzymywali lub przywozili sami paczki bibuły - to jest odezwy i pisma i nocną porą, najczęściej nad ranem, rozklejali je na murach kopalń, na słupach i rozrzucali na ścieżkach i drogach, któremi robotnicy szli do roboty. Robotnicy kartki te podejmowali, czytali i radzili w cichości, sekretnie o sprawach w tych kartkach opisanych". 
 
+### Działalność równoległa
+
+Tu trzeba kilka słów wyjaśnienia, które dzisiejszemu czytelnikowi pomogą zrozumieć różnorodność inicjatyw społecznych tamtych czasów. Początkowy marazm popowstaniowy dość szybko wyłonił dwie frakcje społeczne konserwatystów i pozytywistów. Pierwsi jako przeciwnicy nowinek, chętnie wszystko pozostawiliby tak jak jest, a organizacje społeczeństwa ograniczyli do tradycyjnych wspólnot w Kościele Katolickim. Pozytywiści zaś pragnęli pracą u podstaw, bez romantycznych zrywów, budować przyszłość opartą na postępie i rozumie. Dość szybko te dwie postawy, wspólne co do krytyki działań nielegalnych i powstaniowych, znalazły odpowiedź w tworzonej przez młodzież aktywności opartej początkowo na kółkach samokształceniowych. Z natury działań tajnych i młodzieżowych były to postawy często radykalne. Jednak i ten ruch po początkowej jednolitości, zaczął się dzielić na narodowy i socjalistyczny. Po 1905 roku wyraźnie te dwa rodzaje podziałów (konserwatyści - postępowcy, narodowcy - socjaliści) zaczęły się na siebie nakładać. Oznacza to, że wiele działań społecznych powiązanych było (czy to tylko ideowo czy też organizacyjnie) z poszczególnymi postawami. Miało to oczywiście wiele złych stron, ale z punktu widzenia aktywności społecznej skutkowało wielością i różnorodnością organizacji. 
+
+### Po pierwsze edukacja 
+
+Kwestia edukacji to wówczas była kwestia kluczowa. Dotyczyła i dzieci (choćby rusyfikacja) i dorosłych (masowy analfabetyzm). Oczywiście w kwestii edukacji też były różnice ideologiczne co przekładało się na rodzaje organizacji. Jeszcze przed 1905 rokiem na terenie Zagłębia działało tajne Towarzystwo Oświaty Narodowe. Tu biegł nielegalny przewóz "bibuły". Za odbiór i rozpowszechnianie przesyłek odpowiadali: sztygar
+kopalni Reden, Jan Rudowski, mieszkający w Dąbrowie bracia Teofil i Kazimierz Waligórscy oraz syn powstańca z 1863 r., lekarz A. Sterczyński. {http://rcin.org.pl/Content/16545/WA303_24991_KH94-r1987-R94-nr2_KH-05-Wol.pdf}. W oparciu o struktury TON-u po 1905 roku budowano jawną już (przez chwilę) organizację Polska Macierz Szkolna
+
+
+### Po drugie samopomoc
+
+### Po trzecie kultura
+
+Wokół idei postępu 
 
 ### Wokół idei narodowej
 
-### Wokół idei socjalistycznej
+1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
+
+
 
 ### Inne inicjatywy 
 
 Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał temu nie tylko rozwój przemysłu, który potrzebował ludzi do pracy, ale także bliskość granic, skąd przybywali
 
 ------
-1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
-==kilka dat==
-za 8 
-
-
-
-
-1872-1877 zbudowano pierwszy kośció p.w. św. Aleksandra - z dobrowolnych składek robotników. 
-
-1884 przy kopalni Flora zawiazała się spółdzielnia spożywców Nadzieja z czytelnią i biblioteką
-
-1887 powstaje teatr amatorski z reżyserem J. Kownackim. Ten sam reżyser w 1889 powołuje (na prośbę zainteresowanych) teatr robotniczy
+edukacja
 
 1906 6 stycznia zebranie założycielskie Oddziału "Uniwersytetu dla Wszystkich" 95 osób 
 - czynne były dwie biblioteki UdW oraz MSzkolnej
 
-1907 pracownicy kopalni Paryż założyli Spółdzielnie Spożywców "Robotnik" Otwarto sklepy w centrum Dąbrowy w kolonii Koszelew oraz uruchomiono świetlicę. Założono również Stowarzyszenie Spożywcze "Robotnik Katolicki" działało do 1925
+1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
-Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywatną
-
-1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
-
-1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
-
-1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej
-
-1912 Cecylia Kozłowska po likwidacji Towarzystwa Kultury Polskiej przejęła jego bibliotekę i jako prywatna prowadziła w domu Zębala przy szosowej
+W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później tworzy się zagłębiowski oddział [[Uniwersytet dla Wszystkich|Uniwersytetu dla Wszystkich]], a po jego rozwiązaniu w 1908 oddział  [[Towarzystwo Kultury Polskiej|Towarzystwa Kultury Polskiej]]. 
 
 
-==pozostałe daty==
+
+spółdzielnie
+
+1884 przy kopalni Flora zawiazała się spółdzielnia spożywców Nadzieja z czytelnią i biblioteką {8}
 
 
-1916 powstanie cechu ślusarsko-kowalskiego ?
+1907 pracownicy kopalni Paryż założyli Spółdzielnie Spożywców "Robotnik" Otwarto sklepy w centrum Dąbrowy w kolonii Koszelew oraz uruchomiono świetlicę. Założono również Stowarzyszenie Spożywcze "Robotnik Katolicki" działało do 1925 8
 
-1909 przy SRC powołano Towarzystwo "Dom Ludowy" 
+1913 otwarty zostaje oddział Warszawskiego Związku Towarzystw Spożywczych (założonego przez Towarzystwo Kooperatystów, a przymiotnik Warszawski zastępował niezaakceptowany przez władze carskie przymiotnik polski)
 
 1883 prace nad powołaniem m.in. z inicjatywy [[Leopold Piwowar|Leopolda Piwowara]] Towarzystwo Spożywców "Nadzieja". W 1903 spółdzielnia dysponowała 5 sklepami
 
+1899 Józef Kasprzyk zakłada spółdzielnie w Starej Dąbrowie
+
+
+1906 Powstaje Towarzystwo Spółdzielców "Robotnik"
+
+
+Kultura
+
+1872-1877 zbudowano pierwszy kośció p.w. św. Aleksandra - z dobrowolnych składek robotników. 8
+
+
+
+1887 powstaje teatr amatorski z reżyserem J. Kownackim. Ten sam reżyser w 1889 powołuje (na prośbę zainteresowanych) teatr robotniczy 8
+
+==Dobroczynne==
+
+
+Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywatną 8
+
+1912 Cecylia Kozłowska po likwidacji Towarzystwa Kultury Polskiej przejęła jego bibliotekę i jako prywatna prowadziła w domu Zębala przy szosowej 8
+
+
+1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} 8
+
+1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej 8
+
+
+
+1909 przy SRC powołano Towarzystwo "Dom Ludowy" 
+
+
+
 1887 powołano komitet budowy świątyni ewangelickiej
 
-1889 po studiach do Dąbrowy wraca [[Srokowski Kazimierz|Kazimierz Srokowski]
-
-1891 powstaje oddział Cesarskiego  Towarzystwa Technicznego
 
 
 
-
-1896 tworzy się Sekcja Górniczo-Hutnicza [[Towarzystwo Popierania Rosyjskiego Przemysłu i Handl| Towarzystwa Popierania Rosyjskiego Przemysłu i Handlu]]
 
 1896 powstaje dom zakonny szarytek
 
-1897 do parafii w Dąbrowie przeniesiony został ks. [[Grzegorz Augustynik]]
+
 
 1898 prośba o utworzenie Towarzystwa Muzycznego zatwierdzone dopiero w 1900. Towarzystwo działało w [Resursa Obywatelska w Dąbrowie|Resursie Obywatelskej]]
 
-1899 Józef Kasprzyk zakłada spółdzielnie w Starej Dąbrowie
+
 
 1900 Żydowskie Towarzystwo Muzyczne
 
 1902 powstaje [[Towarzystwo Pomocy dla Biednych Chrześcijan w Dąbrowie|Towarzystwo Pomocy dla Biednych Chrześcijan]]
 
-1903 wraca do Dąbrowy [[Adam Piwowar]], ale w wyniku aresztowania i zesłania na dobre wraca dopiero po 1905 roku
 
-1905 powołano Komitet Obywatelski złożony z partii robotniczych dając początek tzw. Republice Zagłębiowskiej
 
 1905 [[Towarzystwo Gimnastyczne Sokół w Dąbrowie|Towarzystwo Gimnastyczne Sokół]] zdelegalizowane w 1907 działało pod postacją innych organizacji - kół śpiewaczych czy literackich
 
-1906 powstaje [[Stowarzyszenie Robotników Chrześcijańskich w Dąbrowie|Stowarzyszenie Robotników Chrześcijańskich]]
 
-W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później tworzy się zagłębiowski oddział [[Uniwersytet dla Wszystkich|Uniwersytetu dla Wszystkich]], a po jego rozwiązaniu w 1908 oddział  [[Towarzystwo Kultury Polskiej|Towarzystwa Kultury Polskiej]]. 
 
-1906 Powstaje Towarzystwo Spółdzielców "Robotnik"
 
-1907-1908 powstają filie legalnych związków zawodowych, były to [[Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego]], [[Stowarzyszenie Zawodowe Robotników Przemysłu Metalowego w Królestwie Polskim]], a po rozwiązaniu tego ostatniego [[Stowarzyszenie Zawodowe Robotników Obróbki Metali]]
 
 1908 działało Dąbrowskie Koło Wycieczkowe dając początek ruchowi skautowskiemu w Dąbrowie
 
@@ -118,28 +141,10 @@ W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później 
 
 1912 rozpoczyna działalność Krajoznawczo Muzeum im. Zygmunta Glogera w Dąbrowie Górniczej; 
 
-1913 otwarty zostaje oddział Warszawskiego Związku Towarzystw Spożywczych
+
 
 1913 zatwierdzone zostaje związane ze środowiskiem żydowskim Drugie Towarzystwo Oszczędnościowo-Pożyczkowe
 
 1914 Związek Herbaciarni Żydowskich dla Biednych
 
 1914  (?) Żydowski Komitet Dobroczynności
-
-
-
-
-[[Rada Zjazdów Przemysłowców Górniczych i Hutniczych]]
-
-
-[[Skauting w Dąbrowie|Skauting]]
-
-
-
-
-
-[[Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego filia w Dąbrowie|Stowarzyszenie Zawodowe Robotników Przemysłu Węglowego ]]
-
-
-[[Towarzystwo Muzyczne w Dąbrowie|Towarzystwo Muzyczne]]
-
