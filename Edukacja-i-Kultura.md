@@ -26,8 +26,13 @@ Tu trzeba kilka słów wyjaśnienia, które dzisiejszemu czytelnikowi pomogą zr
 ### Po pierwsze edukacja 
 
 Kwestia edukacji to wówczas była kwestia kluczowa. Dotyczyła i dzieci (choćby rusyfikacja) i dorosłych (masowy analfabetyzm). Oczywiście w kwestii edukacji też były różnice ideologiczne co przekładało się na rodzaje organizacji. Jeszcze przed 1905 rokiem na terenie Zagłębia działało tajne Towarzystwo Oświaty Narodowe. Tu biegł nielegalny przewóz "bibuły". Za odbiór i rozpowszechnianie przesyłek odpowiadali: sztygar
-kopalni Reden, Jan Rudowski, mieszkający w Dąbrowie bracia Teofil i Kazimierz Waligórscy oraz syn powstańca z 1863 r., lekarz A. Sterczyński. {http://rcin.org.pl/Content/16545/WA303_24991_KH94-r1987-R94-nr2_KH-05-Wol.pdf}. W oparciu o struktury TON-u po 1905 roku budowano jawną już (przez chwilę) organizację Polska Macierz Szkolna
+kopalni Reden, Jan Rudowski, mieszkający w Dąbrowie bracia Teofil i Kazimierz Waligórscy oraz syn powstańca z 1863 r., lekarz A. Sterczyński. {http://rcin.org.pl/Content/16545/WA303_24991_KH94-r1987-R94-nr2_KH-05-Wol.pdf}. W oparciu o struktury TON-u po 1905 roku budowano jawną już (przez chwilę) organizację Polska Macierz Szkolna. 
 
+Równolegle, choć w niektórych kwestiach od 1905 wspólnie, działało szereg instytucji oświatowych, które kojarzyć można z ideą postępu i powstałym na fali rewolucji Związkiem Towarzystw Samopomocy Społecznej.  W Dąbrowie jeszcze pod koniec XIX wieku działało w Sztygarce Koło Oświaty Ludowej, w 1905 kształtuje się Komitet Oświatowy do pracy z analfabetami, później oddział "Uniwersytetu dla Wszystkich", który po rozwiązaniu tej organizacji w 1908 działa jako oddział Towarzystwa Kultury Polskiej. 
+
+I Polska Macierz Szkolna i Uniwersytet dla Wszystkich prowadzą swoje biblioteki, które po delegalizacji działały jako prywatne: Wacława Kaznowskiego (przy Klubowej 8) i Cecylii Kozłowskiej (przy Szosowej 19) {12} działano więc w bardzo różny sposób i po formalnym zamknięciu organizacji. 
+
+Działały też dwie organizacje nauczycielskie Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 
 
 ### Po drugie samopomoc
 
@@ -49,13 +54,12 @@ Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał te
 
 edukacja
 
-1906 6 stycznia zebranie założycielskie Oddziału "Uniwersytetu dla Wszystkich" 95 osób 
-- czynne były dwie biblioteki UdW oraz MSzkolnej
+
 
 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
-W r. 1906 organizuje się Komitet Oświatowy do pracy z analfabetami, później tworzy się zagłębiowski oddział [[Uniwersytet dla Wszystkich|Uniwersytetu dla Wszystkich]], a po jego rozwiązaniu w 1908 oddział  [[Towarzystwo Kultury Polskiej|Towarzystwa Kultury Polskiej]]. 
-
+ 
+- czynne były dwie biblioteki UdW oraz MSzkolnej W r.
 
 
 spółdzielnie
