@@ -27,12 +27,15 @@ Tu trzeba kilka słów wyjaśnienia, które dzisiejszemu czytelnikowi pomogą zr
 
 Kwestia edukacji to wówczas była kwestia kluczowa. Dotyczyła i dzieci (choćby rusyfikacja) i dorosłych (masowy analfabetyzm). Oczywiście w kwestii edukacji też były różnice ideologiczne co przekładało się na rodzaje organizacji. Jeszcze przed 1905 rokiem na terenie Zagłębia działało tajne Towarzystwo Oświaty Narodowe. Tu biegł nielegalny przewóz "bibuły". Za odbiór i rozpowszechnianie przesyłek odpowiadali: sztygar
 kopalni Reden, Jan Rudowski, mieszkający w Dąbrowie bracia Teofil i Kazimierz Waligórscy oraz syn powstańca z 1863 r., lekarz A. Sterczyński. {http://rcin.org.pl/Content/16545/WA303_24991_KH94-r1987-R94-nr2_KH-05-Wol.pdf}. W oparciu o struktury TON-u po 1905 roku budowano jawną już (przez chwilę) organizację Polska Macierz Szkolna. 
+1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}. Polska Macierz Szkolną reaktywowano w 1916 roku. 
+
+
 
 Równolegle, choć w niektórych kwestiach od 1905 wspólnie, działało szereg instytucji oświatowych, które kojarzyć można z ideą postępu i powstałym na fali rewolucji Związkiem Towarzystw Samopomocy Społecznej.  W Dąbrowie jeszcze pod koniec XIX wieku działało w Sztygarce Koło Oświaty Ludowej, w 1905 kształtuje się Komitet Oświatowy do pracy z analfabetami, później oddział "Uniwersytetu dla Wszystkich", który po rozwiązaniu tej organizacji w 1908 działa jako oddział Towarzystwa Kultury Polskiej. 
 
 I Polska Macierz Szkolna i Uniwersytet dla Wszystkich prowadzą swoje biblioteki, które po delegalizacji działały jako prywatne: Wacława Kaznowskiego (przy Klubowej 8) i Cecylii Kozłowskiej (przy Szosowej 19) {12} działano więc w bardzo różny sposób i po formalnym zamknięciu organizacji. 
 
-Działały też dwie organizacje nauczycielskie Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 
+Działały też powstałe na fali odwilży po 1905 roku dwie organizacje nauczycielskie; Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
 ### Po drugie samopomoc
 
@@ -42,24 +45,12 @@ Wokół idei postępu
 
 ### Wokół idei narodowej
 
-1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}
-
-
 
 ### Inne inicjatywy 
 
 Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał temu nie tylko rozwój przemysłu, który potrzebował ludzi do pracy, ale także bliskość granic, skąd przybywali
 
 ------
-
-edukacja
-
-
-
-1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
-
- 
-- czynne były dwie biblioteki UdW oraz MSzkolnej W r.
 
 
 spółdzielnie
@@ -81,18 +72,11 @@ spółdzielnie
 
 Kultura
 
-1872-1877 zbudowano pierwszy kośció p.w. św. Aleksandra - z dobrowolnych składek robotników. 8
-
-
 
 1887 powstaje teatr amatorski z reżyserem J. Kownackim. Ten sam reżyser w 1889 powołuje (na prośbę zainteresowanych) teatr robotniczy 8
 
 ==Dobroczynne==
 
-
-Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywatną 8
-
-1912 Cecylia Kozłowska po likwidacji Towarzystwa Kultury Polskiej przejęła jego bibliotekę i jako prywatna prowadziła w domu Zębala przy szosowej 8
 
 
 1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} 8
@@ -123,19 +107,11 @@ Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywat
 
 1902 powstaje [[Towarzystwo Pomocy dla Biednych Chrześcijan w Dąbrowie|Towarzystwo Pomocy dla Biednych Chrześcijan]]
 
-
-
 1905 [[Towarzystwo Gimnastyczne Sokół w Dąbrowie|Towarzystwo Gimnastyczne Sokół]] zdelegalizowane w 1907 działało pod postacją innych organizacji - kół śpiewaczych czy literackich
-
-
-
-
 
 1908 działało Dąbrowskie Koło Wycieczkowe dając początek ruchowi skautowskiemu w Dąbrowie
 
 1908 Mariawici  budują społeczność w Dąbrowie 
-
-1909 powstaje [[Stowarzyszenie Sług św. Zyty w Dąbrowie|Stowarzyszenie Sług św. Zyty]]
 
 1911 pierwsze drużyny skautowe w Dąbrowie
 
@@ -144,8 +120,6 @@ Iż Kazanowski przejął bibliotekę Macierzy Szkolnej prowadząc ja jako prywat
 1912 powstaje [[Koło Strzeleckie w Dąbrowie]] [[Związek Strzelecki|Związku Strzeleckiego]]
 
 1912 rozpoczyna działalność Krajoznawczo Muzeum im. Zygmunta Glogera w Dąbrowie Górniczej; 
-
-
 
 1913 zatwierdzone zostaje związane ze środowiskiem żydowskim Drugie Towarzystwo Oszczędnościowo-Pożyczkowe
 
