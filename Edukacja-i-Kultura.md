@@ -1,4 +1,3 @@
-## Edukacja i kultura
 
 ### Pierwsze inicjatywy 
 
@@ -33,18 +32,14 @@ Równolegle, choć w niektórych kwestiach od 1905 wspólnie, działało szereg 
 
 Działały też powstałe na fali odwilży po 1905 roku dwie organizacje nauczycielskie; Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
 
-
-
-
 ### Po drugie kultura
 
 Jak wspominaliśmy instytucje kulturalne pojawiły się w Dąbrowie bardzo wcześnie. Po orkiestrze górniczej szybko doczekała się Dąbrowa własnego teatru amatorskiego W 1887 powstaje teatr z reżyserem J. Kownackim. O realacjach w ówczesnej Dąbrowie mówi fakt, iż ten sam reżyser w 1889 powołuje (na prośbę zainteresowanych) teatr robotniczy {8}. 1898 mieszkańcy wystąpili z prośbą utworzenia Towarzystwa Muzycznego - zatwierdzone zostało dopiero w 1900. Towarzystwo działało w Resursie Obywatelskej. 
 
 Ważna była oczywiście i kwestia bibliotek. Poza pierwszym Stowarzyszeniem "Biblioteka Dąbrowska" zapewne wiele było takich inicjatyw. Koło Oświaty Ludowej w Sztygarce zapewne tworzyło tajną bibliotekę. W 1884 przy kopalni Flora zawiązała się spółdzielnia spożywców Nadzieja z czytelnią i biblioteką {8}. Swoje biblioteki miał i dom ludowy przy Stowarzyszeniu Robotników Chrzescijańskich. Miała i Polska Macierz Szkolna i Uniwersytet dla Wszystkich. Biblioteki te, po delegalizacji macierzystych organizacji działały jako prywatne: Wacława Kaznowskiego (przy Klubowej 8) i Cecylii Kozłowskiej (przy Szosowej 19) {12}, by następnie znów się stać publicznymi - bibliotekę po Towarzystwie Kultury Polskiej przejęło Towarzystwo Bibliotek dla Wszystkich im Hugona Kołłątaja (przekazane w 1927 na Bibliotekę Publiczną) 
 
-Wspomnieliśmy o domu ludowym. Tu też mamy sporo różnych inicjatyw. Poza Resursą i DL SRCh powstało jeszcze Towarzystwo 
+Wspomnieliśmy o domu ludowym. Tu też mamy sporo różnych inicjatyw. Poza Resursą w 1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej 8. Swój dom ludowy chciała mieć też PPS i wybudowano go w latach 1922-1923 przy ulicy 3-go Maja (zawalił się całkiem niedawno). Złośliwi nazywali go przed II w.ś. pałacem, choć prawdziwy Pałąc Kultury Zagłębia powstał dopiero po wojnie. 
 
-1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej 8
 1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} 8
 
 ### Po drugie samopomoc
