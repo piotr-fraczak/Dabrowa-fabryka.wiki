@@ -28,9 +28,14 @@ Kwestia edukacji to wówczas była kwestia kluczowa. Dotyczyła i dzieci (choćb
 kopalni Reden, Jan Rudowski, mieszkający w Dąbrowie bracia Teofil i Kazimierz Waligórscy oraz syn powstańca z 1863 r., lekarz A. Sterczyński. {http://rcin.org.pl/Content/16545/WA303_24991_KH94-r1987-R94-nr2_KH-05-Wol.pdf}. W oparciu o struktury TON-u po 1905 roku budowano jawną już (przez chwilę) organizację Polska Macierz Szkolna. 
 1908 - powstało Towarzystwo "Zapomoga" w 1910 liczyło 400 członków. Udzielano pomocy niezamożnym uczniom, kontynuując działalnośc Macierzy Szkolnej, by w roku 1913 przekształcić się w Towarzystwo Oświatowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996}. Polska Macierz Szkolną reaktywowano w 1916 roku. 
 
-Równolegle, choć w niektórych kwestiach od 1905 wspólnie, działało szereg instytucji oświatowych, które kojarzyć można z ideą postępu i powstałym na fali rewolucji Związkiem Towarzystw Samopomocy Społecznej.  W Dąbrowie jeszcze pod koniec XIX wieku działało w Sztygarce Koło Oświaty Ludowej, w 1905 kształtuje się Komitet Oświatowy do pracy z analfabetami, później oddział "Uniwersytetu dla Wszystkich", który po rozwiązaniu tej organizacji w 1908 działa jako oddział Towarzystwa Kultury Polskiej. 
+Równolegle, choć w niektórych kwestiach od 1905 wspólnie, działało szereg instytucji oświatowych, które kojarzyć można z ideą postępu i powstałym na fali rewolucji Związkiem Towarzystw Samopomocy Społecznej.  W Dąbrowie jeszcze pod koniec XIX wieku działało w Sztygarce Koło Oświaty Ludowej, w 1904 tworzy się Koło Wychowawców, a po 1905 rozpoczyna działalność Komitet Oświatowy do pracy z analfabetami, później oddział "Uniwersytetu dla Wszystkich", który po rozwiązaniu tej organizacji w 1908 działa jako oddział Towarzystwa Kultury Polskiej do jej zamknięcia.. 
 
-Działały też powstałe na fali odwilży po 1905 roku dwie organizacje nauczycielskie; Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej
+Działały też powstałe na fali odwilży po 1905 roku dwie organizacje nauczycielskie; Stowarzyszenie Nauczycielstwa Polskiego (miało w Dąbrowie swojego przedstawiciela w Radzie Gminy w 1915) i Polski Związek Nauczycielski, które połączyły się w 1917. 1911 Towarzystwo Pomocy Biednym Uczniom Siedmioklasowej Szkoły Handlowej Lucyny Młodzianowskiej. 
+
+Warto tu wspomnieć, że legalne działania oświatowe to tylko czubek góry lodowej. Donosiciel z pobliskiej Niwki poinformował carską policję w 1911 o 10 nielegalnych szkołach w swojej okolicy, w części których nauczanie odbywało się... na zmiany, a szczery donosiciel pisał "poza tem we wsi Niwce i w osadzie Modrzejów jest jeszcze więcej szkół tajnych, których wykryć nie zdołałem" .http://historia.ofop.eu/Raport_o_tajnych_szko%C5%82ach_w_Zag%C5%82%C4%99biu_D%C4%85browskiem
+
+Szkoły prywatne i społeczne jak np. prowadzone przez Stowarzyszenie Kupców Polskich Koedukacyjne Gimnazjum Kupieckie, pełnią ważna rolę, ale po 1918 samorząd przejmuje opiekę na większością systemu oświaty. 
+
 
 ### Po drugie kultura
 
@@ -40,9 +45,13 @@ Ważna była oczywiście i kwestia bibliotek. Poza pierwszym Stowarzyszeniem "Bi
 
 Wspomnieliśmy o domu ludowym. Tu też mamy sporo różnych inicjatyw. Poza Resursą w 1909 inż. Konstanty Frąckiewicz z Huty Bankowej założył we wrześniu Towarzystwo "Dom Ludowy" w domu Zębala przy szosowej 8. Swój dom ludowy chciała mieć też PPS i wybudowano go w latach 1922-1923 przy ulicy 3-go Maja (zawalił się całkiem niedawno). Złośliwi nazywali go przed II w.ś. pałacem, choć prawdziwy Pałąc Kultury Zagłębia powstał dopiero po wojnie. 
 
-1908 wrzesień zawiązało się Dabrowskie Koło Wycieczkowe{Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} 8
+1908 wrzesień zawiązało się Dąbrowskie Koło Wycieczkowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} {8} a w 1912 - Powstał Oddział Polskiego Towarzystwa Krajoznawczego
 
-### Po drugie samopomoc
+### Po trzecie sport
+
+O organizacjach paramilitarnych (do których zaliczyliśmy Sokoła) już było. Trzeba tu jeszcze jednak wspomnieć o drużynach harcerskich 
+
+###Po drugie samopomoc
 
 
 
@@ -53,6 +62,22 @@ Wokół idei postępu
 
 ### Inne inicjatywy 
 
+
+
+
+* 1908 - Powstało Towarzystwo "Zapomoga"
+1909 - Utworzenie Towarzystwa Sportowego "Dąbrowa" przy Sosnowieckim Towarzystwie Cyklistów
+
+ 1915 - Założenie koła sportowego "Odrodzona Polska" później KS "Zagłębianka"
+1916 - W wyniku połączenia I Drużyny Skautowej im. Dionizego Czachowskiego, II Drużyny Skautowej im. Tadeusza Kościuszki oraz III Drużyny Skautowej im. Romualda Traugutta, powstaje 12 Zagłębiowska Drużyna Harcerska im. Dionizego Czachowskiego. 
+
+ 1934 - Klub Sportowy "Zagłębianka" otrzymuje teren od kopalni "Paryż" pod budowę stadionu na Ksawerze.
+
+1934.04.23 - odbyło się nadzwyczajne walne zebranie koła męskiego i żeńskiego Ch. Zw. Mł. Pr. "Odrodzenie", na którym postanowiono rozwiązać placówkę, a natomiast powołać do życia dawniejsze Koło Stow. Rob. Chrześć. Przy udziale delegata Stow. Rob. Chrześć, kol. T. Szostaka, który jednocześnie przewodniczył zebraniu. Na zebraniu postanowiono ożywić działalność Młodzieży na terenie Stow. Rob. Chrześć. Do zarządu zostali wybrani delegat z zarządu Stow. Rob. Chrześć, jako kierownik Młodzieży kol. B. Gąstalik, dawniejszy prezes powyższego Koła. Postanowiono prosić do patronatu Ks. Proboszcza Stefana Niedźwiedzkiego p.p prezesa Stow. Rob Chrześć. Fr. Holewińskiego, Sl. Bieleckiego i Ed. Grajdka, następnie wybrano zarząd Młodzieży prezes B. Wrzesień, I vice-prezes Cz. Gryn, II vice-prezes F. Górska, sekretarz W. Madejski, skarbnik j. Cichy, gospodarz Wł. Samborska. Na zebraniu tem postanowiono ożywić pracę sekcji sceniczno-muzyczncj, założyć świetlicę, urządzić cykl wycieczek krajoznawczych do Piekar, Krakowa, Ojcowa i Okradzionowa i wiele innych prac ideowo oświatowych. Na wniosek, kol. Szostaka nadano imię temuż Kołu Ks. G. Augustynika.
+
+
+
+
 Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał temu nie tylko rozwój przemysłu, który potrzebował ludzi do pracy, ale także bliskość granic, skąd przybywali
 
 ------
@@ -60,7 +85,9 @@ Dąbrowa zawsze była miastem "imigracyjnym" i wielokulturowości - sprzyjał te
 
 spółdzielnie
 
+1907 - Powstała Spółdzielnia Spożywców "Robotnik", założona przez grupę robotników kopalni "Paryż". Otwarto sklepy w centrum Dąbrowy przy ulicy Szosowej 13 i w kolonii Koszelew
 
+* 1907 - Powstało Stowarzyszenie Spożywcze "Robotnik Katolicki"
 
 1907 pracownicy kopalni Paryż założyli Spółdzielnie Spożywców "Robotnik" Otwarto sklepy w centrum Dąbrowy w kolonii Koszelew oraz uruchomiono świetlicę. Założono również Stowarzyszenie Spożywcze "Robotnik Katolicki" działało do 1925 8
 
