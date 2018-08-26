@@ -49,6 +49,8 @@
 
 {21} Antonina Szybowska Życie kulturalne w Dąbrowie Górniczej w DG
 
+22 Bołdyrew, Aneta Żłobki i stacje „Kropla Mleka” jako placówki wspierające ubogie rodziny w Królestwie Polskim na przełomie XIX i XX wieku w: Wychowanie w Rodzinie, T. 14 (2/2016) s.103-119
+
 ==notatki==
 
 12
