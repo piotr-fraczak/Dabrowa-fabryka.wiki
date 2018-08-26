@@ -2,21 +2,24 @@
 
 ### charytatywne
 
-Charytatywna rola wspólnot religijnych była początkowo uzupełniania a w kolejnych dziesięcioleciach zastępowania działaniami świeckimi. Część kwestii tradycyjnie uznanych za charytatywne przejmowały - choć nie zawsze z chęcią - zakłady przemysłowe. Inicjatywa wyszła z Kościoła. Na początku wieku powstało z inicjatywy księdza Augustynika „Towarzystwo Pomocy dla Biednych Chrześcijan, które w roku 1910 liczyło 247 członków rzeczywistych 119 wspierających – utrzymywało 4 ochronki dla 185 dzieci. 
+Charytatywna rola wspólnot religijnych była początkowo uzupełniania a w kolejnych dziesięcioleciach zastępowania działaniami świeckimi. Część kwestii tradycyjnie uznanych za charytatywne przejmowały - choć nie zawsze z chęcią - zakłady przemysłowe. Inicjatywa wyszła z Kościoła.` _W 1896 powstaje dom zakonny szarytek._` Na początku wieku powstało z inicjatywy księdza Augustynika „Towarzystwo Pomocy dla Biednych Chrześcijan", które w roku 1910 liczyło 247 członków rzeczywistych 119 wspierających – utrzymywało 4 ochronki dla 185 dzieci. Augustynik był inicjatorem i Towarzystwo porady lekarskiej dla biednych dzieci” i Towarzystwo pomocy dla kształcącej się młodzieży „Zapomoga” (1908). 
+
+„Towarzystwo Pomocy dla Biednych Chrześcijan" w 1931 roku wezwało do pomocy siostry pasjonistki, które zamieszkały w domu, należącym do Towarzystwa przy ul. Królowej Jadwigi 13 i objęły przedszkole, zakład dla sierot z rodzin górników i hutników.Zorganizowały też pracownię szycia i haftu, w której uczyły się zawodu starsze dziewczęta. W 1949 roku zrezygnowano z ich pomocy.  http://nmpanielska.pl/siostry_zakonne
+
+### Inicjatywy świeckie
+
+Tzw. Środowiska postępowe (wówczas można było mówić o Chrześcijańskich-, Narodowych- i Postępowych- demokratach)  - już to z powodu ideowych (przeciwnicy filantropii a zwolennicy pracy organicznej), już to z powodu braku wystarczających środków (te były u właścicieli przedsiębiorstw i u ziemiaństwa) - skłaniali się ku samopomocy (o tym dalej). Nie unikali też działań pomocowych nastawionych na działania profilaktyczne i edukacyjne.  W 1907 roku założono stację „Kropla Mleka” (później "Stacja Opieki nad Matką i Dzieckiem") w Dąbrowie. Poza lekarzami, w tym  Szymonem Starkiewiczem, organizowały akcję  panie Ficińska i Łempicka {22 s. 115}. Stacja udzielała matkom wskazówek w zakresie zdrowia i pielęgnowania niemowląt, naturalnego karmienia i   dostarczaniem odpowiednio przyrządzonego mleka krowiego dla tych dzieci, które nie były karmione piersią. Od maja do października 1907 roku
+pod opieką stacji znajdowało 140 dzieci.
+
+### Masoneria  
+
+Ciekawą forma działalności w tym środowisku było wolnomularstwo czyli masoneria. Dzisiejsze skojarzenia z pojęciem "masona" (tak jak "żyda", "cyklisty") nie mają się nijak do rzeczywistości. Historia Polski bez masonerii to historia choćby bez twórców Konstytucji 3 Maja, bez Dąbrowskiego w hymnie (i bez twórcy tego hymnu), bez Waleriana Łukasińskiego i jego konspiracji, czy bez wileńskich filaretów... Zresztą Loże wolnomularskie działały legalnie (do 1938) w II Rzeczypospolitej i tak na wiosnę 1924 powstała w Zagłębiu loża Staszic, która grupowała działaczy społecznych i wspierała rozwój spółdzielczości, działalność filantropijną. 
 
 
-Były to swoistego rodzaju świetlice środowiskowe dla dzieci z ubogich rodzin, część z nich nocowała cześć dochodziła. Miały możliwość uczenia się, zabawy, otrzymywały posiłki, zdobywały umiejętności praktyczne. 
-Towarzystwo porady lekarskiej dla biednych dzieci” leczyło i uświadamiało w służbie zdrowia młodego pokolenia
- „Towarzystwo Dom ludowy” – prowadziło działalność kulturalną odczyty wieczornice, chóry, orkiestrę, organizowało zabawy towarzyskie, liczyło 650 członków  w 1910 roku.
-Towarzystwo pomocy dla kształcącej się młodzieży „Zapomoga” – udzielało wsparcia biednej młodzieży na kształcenie  - w 1910 r. 400 członków. Młodzież była objęta w nim troską poprzez pomoc w zdobywaniu wiedzy i kwalifikacji zawodowych a także zaangażowanie w działalność kulturalną.
-
-1908 - Powstało Towarzystwo "Zapomoga"
-
-Zgromadzenie Sióstr Męki Pana Naszego Jezusa Chrystusa (w skrócie: Siostry Pasjonistki) zostało założone w 1918 roku przez MATKĘ JÓZEFĘ HAŁACIŃSKĄ.
-W centrum duchowości zgromadzenia Założycielka postawiła cierpiącego Chrystusa. Wpatrując się z miłości w Jego Oblicze, dostrzegała niepowtarzalną wartość każdego człowieka, Odkupionego Jego Krwią, dlatego też pragnęła, by siostry przez modlitwę, ofiarę i pracę apostoską jak najpełniej uczestniczyły w dziele zbawienia wszystkich ludzi.
-W 1931 roku w lipcu kierownictwo Towarzystwa Pomocy Biednym Chrzecijanom skierowało do Zgromadzenia prośbę o podjęcie pracy w Dąbrowie Górniczej.. Matka Józefa ochotnie przyjęła to zaproszenie. Siostry zamieszkały w domu, należącym do Towarzystwa przy ul. Królowej Jadwigi 13. Od 1 wrzenia objęły przedszkole na 250 dzieci, zakład dla sierot z rodzin górników i hutników .Zorganizowały pracownię szycia i haftu, w której uczyły się zawodu starsze dziewczęta  Część środków finansowych, potrzebnych do prowadzenia powierzonych dzieł, siostry otrzymywały od dyrekcji kopalń i hut, pozostałą część zdobywały przez kwestowanie, przez proszenie o dary w naturze i w formie pieniężnej w okolicznych majątkach i przedsiębiorstwach. Siostry jeździły, a nawet chodziły pieszo, żeby tylko zdobyć środki dla swoich podopiecznych. Rozpoczęte dzieła prowadziły siostry do roku 1949, nawet przez okres okupacji.  29 stycznia w 1949 roku Urząd Miejski w Dąbrowie Górniczej rozwiązał umowę z ostatnią kierowniczką przedszkola i domu dla sierot, s. Ireną Żurek. Pracownie haftu, kroju i szycia przestały istnieć W przedszkolu i w domu sierot personel zakonny został zastąpiony przez personel świecki. Siostry zamieszkały w budynku parafialnym przy ul. Królowej Jadwigi 17a i podjęły prace przy parafii M.B.Anielskiej, którą do dziś kontynuują. http://nmpanielska.pl/siostry_zakonne
 
 ### Inne inicjatywy 
+
+Liga Obrony Praw Człowieka i Obywatela
 
 
 
@@ -56,7 +59,6 @@ Kultura
 
 
 
-1896 powstaje dom zakonny szarytek
 
 
 
