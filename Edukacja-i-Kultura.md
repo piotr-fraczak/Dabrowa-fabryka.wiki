@@ -47,18 +47,23 @@ Wspomnieliśmy o domu ludowym. Tu też mamy sporo różnych inicjatyw. Poza Resu
 
 1908 wrzesień zawiązało się Dąbrowskie Koło Wycieczkowe {Włodzimierz Starościak Dąbrowa Górnicza w latach 1755-1919 Vademecum historyczne (w rocznicę 80-lecia istnienia miasta) 1996} {8} a w 1912 - Powstał Oddział Polskiego Towarzystwa Krajoznawczego
 
+harcerstwo
+
 ### Po trzecie sport
+Trzeba tu jeszcze jednak wspomnieć tworzącym się sporcie. Trzeba pamiętać, że sport ówczesny był raczej formą towarzyskiego spędzania czasu, formą samoorganizacji, był więc w pełni sportem amatorskim a nie wyczynowym. Po rozwiązaniu Sokoła (o którym już było) dla jego kontynuacji w podziemiu wykorzystywane były różnego rodzaju jawne organizacje. M.in. do ćwiczeń polowych wykorzystywano jako pretekst wycieczki krajoznawcze. Działające w Dąbrowie Polskie Towarzystwo Tatrzańskie i Polskie Towarzystwo Krajoznawcze oraz niezalegalizowane, a stanowiące podstawę tworzącego się ruchu skautowego, Dąbrowskie Koło Wycieczkowe były podstawą zorganizowanej turystyki. 
 
-O organizacjach paramilitarnych (do których zaliczyliśmy Sokoła) już było. Trzeba tu jeszcze jednak wspomnieć o drużynach harcerskich 
-
-###Po drugie samopomoc
-
+W 1909 po wielu zabiegach utworzono Towarzystwo Sportowe "Dąbrowa"  przy Sosnowieckim Towarzystwie Cyklistów. Afiliacja pozwalała uniknąć trudnej rejestracji i konieczności przyjęcia na prezesa Rosjanina. Towarzystwo zajmowało się różnymi dyscyplinami sportu. Szczególnie była to piłka nożna (zdobywająca sobie na początku XX wieku ogromna popularność), ale np. powstała w II RP sekcja kolarska - organizowała rajdy kolarskie na dużą skalę. Towarzystwo kontynuowało swoją prace również po wojnie przyjmując formę klubu sportowego i występując m.in. pod nazwą Międzyzakładowego Klubu Sportowego "Dąbrowa". Rozwój organizacji sportowych nastąpił w latach 20-tych XX wieku. Tworzy się na bazie jeszcze inicjatyw z czasów dawniejszych koło sportowe "Odrodzona Polska" później KS "Zagłębianka", Robotniczy Klub Sportowy Zagłębie
 
 
 Wokół idei postępu 
 
 ### Wokół idei narodowej
 
+### charytatywne
+
+Zgromadzenie Sióstr Męki Pana Naszego Jezusa Chrystusa (w skrócie: Siostry Pasjonistki) zostało założone w 1918 roku przez MATKĘ JÓZEFĘ HAŁACIŃSKĄ.
+W centrum duchowości zgromadzenia Założycielka postawiła cierpiącego Chrystusa. Wpatrując się z miłości w Jego Oblicze, dostrzegała niepowtarzalną wartość każdego człowieka, Odkupionego Jego Krwią, dlatego też pragnęła, by siostry przez modlitwę, ofiarę i pracę apostoską jak najpełniej uczestniczyły w dziele zbawienia wszystkich ludzi.
+W 1931 roku w lipcu kierownictwo Towarzystwa Pomocy Biednym Chrzecijanom skierowało do Zgromadzenia prośbę o podjęcie pracy w Dąbrowie Górniczej.. Matka Józefa ochotnie przyjęła to zaproszenie. Siostry zamieszkały w domu, należącym do Towarzystwa przy ul. Królowej Jadwigi 13. Od 1 wrzenia objęły przedszkole na 250 dzieci, zakład dla sierot z rodzin górników i hutników .Zorganizowały pracownię szycia i haftu, w której uczyły się zawodu starsze dziewczęta  Część środków finansowych, potrzebnych do prowadzenia powierzonych dzieł, siostry otrzymywały od dyrekcji kopalń i hut, pozostałą część zdobywały przez kwestowanie, przez proszenie o dary w naturze i w formie pieniężnej w okolicznych majątkach i przedsiębiorstwach. Siostry jeździły, a nawet chodziły pieszo, żeby tylko zdobyć środki dla swoich podopiecznych. Rozpoczęte dzieła prowadziły siostry do roku 1949, nawet przez okres okupacji.  29 stycznia w 1949 roku Urząd Miejski w Dąbrowie Górniczej rozwiązał umowę z ostatnią kierowniczką przedszkola i domu dla sierot, s. Ireną Żurek. Pracownie haftu, kroju i szycia przestały istnieć W przedszkolu i w domu sierot personel zakonny został zastąpiony przez personel świecki. Siostry zamieszkały w budynku parafialnym przy ul. Królowej Jadwigi 17a i podjęły prace przy parafii M.B.Anielskiej, którą do dziś kontynuują. http://nmpanielska.pl/siostry_zakonne
 
 ### Inne inicjatywy 
 
@@ -66,9 +71,7 @@ Wokół idei postępu
 
 
 * 1908 - Powstało Towarzystwo "Zapomoga"
-1909 - Utworzenie Towarzystwa Sportowego "Dąbrowa" przy Sosnowieckim Towarzystwie Cyklistów
 
- 1915 - Założenie koła sportowego "Odrodzona Polska" później KS "Zagłębianka"
 1916 - W wyniku połączenia I Drużyny Skautowej im. Dionizego Czachowskiego, II Drużyny Skautowej im. Tadeusza Kościuszki oraz III Drużyny Skautowej im. Romualda Traugutta, powstaje 12 Zagłębiowska Drużyna Harcerska im. Dionizego Czachowskiego. 
 
  1934 - Klub Sportowy "Zagłębianka" otrzymuje teren od kopalni "Paryż" pod budowę stadionu na Ksawerze.
