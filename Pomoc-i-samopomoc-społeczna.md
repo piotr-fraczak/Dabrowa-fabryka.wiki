@@ -1,8 +1,11 @@
 
 
-### charytatywne
 
-Charytatywna rola wspólnot religijnych była początkowo uzupełniania a w kolejnych dziesięcioleciach zastępowania działaniami świeckimi. Część kwestii tradycyjnie uznanych za charytatywne przejmowały - choć nie zawsze z chęcią - zakłady przemysłowe. Inicjatywa wyszła z Kościoła.` _W 1896 powstaje dom zakonny szarytek._` Na początku wieku powstało z inicjatywy księdza Augustynika „Towarzystwo Pomocy dla Biednych Chrześcijan", które w roku 1910 liczyło 247 członków rzeczywistych 119 wspierających – utrzymywało 4 ochronki dla 185 dzieci. Augustynik był inicjatorem i Towarzystwo porady lekarskiej dla biednych dzieci” i Towarzystwo pomocy dla kształcącej się młodzieży „Zapomoga” (1908). 
+
+Charytatywna rola wspólnot religijnych była początkowo uzupełniania a w kolejnych dziesięcioleciach zastępowania działaniami świeckimi. Część kwestii tradycyjnie uznanych za charytatywne przejmowały - choć nie zawsze z chęcią - zakłady przemysłowe. 
+
+### Inicjatywy katolickie
+Sporo inicjatyw wychodziło z kręgów kościelnych. Szczególnie był tu aktywny ksiądz Augustynik wyszła z Kościoła.` _W 1896 powstaje dom zakonny szarytek._` Na początku wieku powstało z inicjatywy księdza Augustynika „Towarzystwo Pomocy dla Biednych Chrześcijan", które w roku 1910 liczyło 247 członków rzeczywistych 119 wspierających – utrzymywało 4 ochronki dla 185 dzieci. Augustynik był inicjatorem i Towarzystwo porady lekarskiej dla biednych dzieci” i Towarzystwo pomocy dla kształcącej się młodzieży „Zapomoga” (1908). 
 
 „Towarzystwo Pomocy dla Biednych Chrześcijan" w 1931 roku wezwało do pomocy siostry pasjonistki, które zamieszkały w domu, należącym do Towarzystwa przy ul. Królowej Jadwigi 13 i objęły przedszkole, zakład dla sierot z rodzin górników i hutników.Zorganizowały też pracownię szycia i haftu, w której uczyły się zawodu starsze dziewczęta. W 1949 roku zrezygnowano z ich pomocy.  http://nmpanielska.pl/siostry_zakonne
 
