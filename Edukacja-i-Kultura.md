@@ -5,6 +5,8 @@
 
 1912 rozpoczyna działalność Krajoznawczo Muzeum im. Zygmunta Glogera w Dąbrowie Górniczej; 
 
+1915 powstaje syjonistyczna biblioteka, a później (inf. 1917) Dom Ludowy Bet-Am
+
 ### Pierwsze inicjatywy 
 
 Pierwsze inicjatywy zaczęły się w Dąbrowie jeszcze przed powstaniem styczniowym. Związane były one już to działaniami filatropijnymi przemysłowców i aktywnością kadry inżynierskiej.   Urzędnicy górniczy założyli  w 1861 stowarzyszenie "Biblioteka Dąbrowska", która działała jako prawdziwe stowarzyszenie. Książki mogli wypożyczać tylko członkowie, którzy płacili składki (na zakup kolejnych woluminów), praca wykonywana była honorowo (czyli społecznie). Specyfiką lokalną było istnienie dużych zakładów przemysłowych. Powodowało to, że wiele inicjatyw np. szkoły (już w 1820 pierwsza szkoła elementarna dla dzieci górników kop. Reden), szpitale (Towarzystwo Francusko-Włoskie utworzyło szpitale w 1892 i 1895), inicjatywy kulturalne (np. w 1844 przy Zarządzie Górniczym funkcjonowała orkiestra utrzymywana z dobrowolnych składek górników, hutników i urzędników całego okręgu, która dawała publiczne występy), straże pożarne działały przy poszczególnych zakładach. 
