@@ -1,3 +1,9 @@
+### Notatki 
+
+
+1900 Żydowskie Towarzystwo Muzyczne
+
+1912 rozpoczyna działalność Krajoznawczo Muzeum im. Zygmunta Glogera w Dąbrowie Górniczej; 
 
 ### Pierwsze inicjatywy 
 
