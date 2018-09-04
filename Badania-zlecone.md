@@ -1,6 +1,7 @@
-# Rewitalizacja jako model polityki publicznej
+Rewitalizacja jako model polityki publicznej
 
 
+[[Badania zlecone]]
 
 # Czym są w istocie polityki publiczne? 
 
