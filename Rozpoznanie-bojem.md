@@ -1,4 +1,4 @@
-Ważnym elementem diagnozy było to coś, co czasem nazywa się "badaniem w działaniu", a my dla ubarwienia wywodu określamy mianem "rozpoznania bojem". Były to różnego rodzaju działania animacyjne i konsultacyjne 
+Ważnym elementem diagnozy było to coś, co czasem nazywa się "badaniem w działaniu", a my dla ubarwienia wywodu określamy mianem "rozpoznania bojem". Były to różnego rodzaju działania testujące, animacyjne i konsultacyjne (z tym że te ostatnie czasem trudno przydzielić do obszaru (rozpoznaniem bojem czy wypracowywanie strategii - my linie demarkacyjną, która niewatpliwie jest płynna i wiele działań da się zaliczyć do obu obszarów, postawiliśmy pomiędzy konsultacjami jako procesem dochodzenia do rozwiazań od konsultacji jako ogólnych pytań????
 
 # Zburzenie murów
 
