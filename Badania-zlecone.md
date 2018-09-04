@@ -1,7 +1,4 @@
-Rewitalizacja jako model polityki publicznej
 
-
-[[Badania zlecone]]
 
 # Czym są w istocie polityki publiczne? 
 
@@ -22,8 +19,9 @@ W połowie 2015 słowo stało się ciałem i fabryka mogła przejść do miasta.
 Stworzono „fiszkę” i zaczęto pracować nad wnioskiem. Zorganizowano warsztaty dla
 interesariuszy, Dąbrowskie Forum Pozarządowe dyskutowało na ten temat na
 wyjazdowym spotkaniu. Na tej podstawie, jako wypadkowa pracy kilku wydziałów,
-przygotowano wniosek. NIETYPOWY wniosek - daje dużą swobodę jest ramowy….
+przygotowano wniosek.** NIETYPOWY wniosek - daje dużą swobodę jest ramowy…**.
 
+## Analiza obszaru zdegragowanego
 
 Wg wniosku pogłębiona analiza obszaru zdegradowanego była pierwszym etapem przygotowania
 modeli do multiplikacji. Sformułowana została w ten oto sposób:
