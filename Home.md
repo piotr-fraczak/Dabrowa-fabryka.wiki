@@ -17,7 +17,8 @@
 
 ## III. Badania
 
-- [[Badania zlecone]]
+- [[Rewitalizacja jako polityka publiczna]]
+
 
 - [[Rozpoznanie bojem]]
 
