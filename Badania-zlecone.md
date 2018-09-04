@@ -2,9 +2,10 @@
 
 
 
-Czym są w istocie polityki publiczne? 
+# Czym są w istocie polityki publiczne? 
 
-Wiedza pierwotna
+## Wiedza pierwotna
+
 Oczywiście nie jest tak, że proces rewitalizacji powstaje w społecznej próżni. Już na etapie
 wstępnego myślenia o procesie rewitalizacji jest jakaś twarda wiedza, jakieś przypuszczenia i
 oczekiwania co do planowanego procesu. Ponieważ nas opis modelowego działania zakłada
@@ -14,7 +15,7 @@ Po pierwsze w centrum miasta - pomiędzy Dworcem Głównym a Pałacem Kultury
 Zagłębia upadała fabryka. Miasta myśląc o swojej przyszłości postanowiło kupić tę
 fabrykę wraz z terenem wokół.
 
-Strategia rozwoju
+## Strategia rozwoju
 W połowie 2015 słowo stało się ciałem i fabryka mogła przejść do miasta. Zaczęło się
 „wymyślanie” co z tym zrobić. Pojawiała się szansa złożenia wniosku na rewitalizację.
 Stworzono „fiszkę” i zaczęto pracować nad wnioskiem. Zorganizowano warsztaty dla
@@ -49,4 +50,8 @@ obszarowi DEFUM Wnioskodawca planuje wprowadzenie funkcji handlowych, usługowyc
 gastronomii, kultury, oferty spędzania czasu wolnego. Konieczne jest przeprowadzenie badania
 wśród mieszkańców popytu na poszczególne usługi i funkcje, zastosowanie narzędzi partycypacji
 które pokażą „twarde wyniki” oraz przeprowadzenie konsultacji społecznych, które ujawnią
-potrzeby i obawy niewskazane w badaniu (bardziej miękkie wyniki).
+potrzeby i obawy niewskazane w badaniu (bardziej miękkie wyniki)."
+
+## Prowadzenie badań
+
+
