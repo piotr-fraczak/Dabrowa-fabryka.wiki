@@ -1,3 +1,5 @@
+## 2015
+
 styczeń 2015 r.
 Likwidacja przez Wojewodę Śląskiego ostatniego przedsiębiorstwa
 państwowego w województwie – Dąbrowskiej Fabryki Obrabiarek
@@ -18,7 +20,7 @@ sąsiedztwie Defum
 Podpisanie przez prezydenta Dąbrowy Górniczej aktu notarialnego
 na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł).
 
-##2016
+## 2016
 
 luty 2016 r.
 Opracowanie inwentaryzacji budynków, opinii technicznej oraz przeprowadzenie
