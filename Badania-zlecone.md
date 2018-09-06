@@ -149,17 +149,15 @@ Górnicza jest miejscem, które odwiedzają chętnie przede wszystkim mieszkańc
 zagłębiowskich oraz miejscowości usytuowanych na północ i wschód od miasta", zaś "celem wizyt w Dąbrowie Górniczej studentów (osób pełnoletnich spoza miasta) jest nie
 tylko uczelnia, ale przede wszystkim zakupy i udział w imprezach kulturalnych".
 
-6.3 Proces rewitalizacji DEFUM
- jedną z podstawowych trudności związanych z planowanym procesem rewitalizacji
+5. Proces rewitalizacji DEFUM
+* jedną z podstawowych trudności związanych z planowanym procesem rewitalizacji
 Śródmieścia Dąbrowy Górniczej, może okazać się mocno ograniczony zasób informacji jaki
 w chwili obecnej posiadają mieszkańcy o planowanym procesie, przewidywanych
 kierunkach zmian, możliwości uczestnictwa w decydowaniu etc. problem ten dotyczy
 każdej z grup objętych badaniem, wobec czego proces zmian może spotykać się z oporem
 ze strony mieszkańców oraz mocno ograniczoną partycypacją,
- wobec powyższego konieczne jest zintensyfikowanie działań informacyjnych, przy
-wykorzystaniu zarówno mediów internetowych, jak i bardziej tradycyjnych takich jak
-gazety, ulotki czy bilbordy,
- w zakresie planowanych zmian, istnieje duża zgodność między mieszkańcami
+
+* w zakresie planowanych zmian, istnieje duża zgodność między mieszkańcami
 a przedsiębiorcami co do ich ogólnego kierunku. Z przeprowadzonych badań wynika
 bowiem, że poszczególne grupy przewidują raczej duże korzyści z przeprowadzenia
 procesu rewitalizacji, dzięki czemu ich miasto zyska nową przestrzeń i nowe funkcje, przez
@@ -174,6 +172,7 @@ kosztem pozostałych części dzielnicy i odpływu klientów,
 gastronomiczna, rozrywkowa, kulturalna, przestrzeń zielona etc. a także miejsce,
 w którym będzie można bezpiecznie spędzać czas całymi rodzinami, przestrzeń
 z ograniczonym ruchem kołowym.
+
 6.4 Wnioski z badań jakościowych
  z przeprowadzonych badań wynika, że szeroko rozumiane Centrum Dąbrowy Górniczej,
 funkcjonalnie w świadomości mieszkańców dzieli się na 4 lub 5 stref, różniących się
@@ -256,7 +255,7 @@ Ograniczenie możliwych zagrożeń
 społeczną, jak i mieć określoną dynamikę. Brak konsekwencji w działaniach, a także długi
 okres wprowadzania zmian przyczynić się może do znaczącego osłabienia aktualnego
 pozytywnego nastawienia mieszkańców i przedsiębiorców do planowanych działań
-rewitalizacyjnych. RAPORT SYNTETYCZNY
+rewitalizacyjnych. {szczegółu: RAPORT SYNTETYCZNY}
 
 
 B1 RAPORT SYNTETYCZNY Diagnoza Priorytetowego
