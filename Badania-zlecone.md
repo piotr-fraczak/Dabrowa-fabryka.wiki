@@ -1,7 +1,5 @@
 
 
-# Czym są w istocie polityki publiczne? 
-
 ## Wiedza pierwotna
 
 Oczywiście nie jest tak, że proces rewitalizacji powstaje w społecznej próżni. Już na etapie
@@ -115,108 +113,42 @@ działalności oraz słabość finansową lokalnego rynku [...])
 zakładają, że głównym inwestorem na terenie byłej fabryki DEFUM będzie sektor
 publiczny. <<
 
+To podobne - choć przecież różniące się - podejście do roli obszaru wokół DEFUM znajduje uzasadnienie nie tylko w tradycyjnie innym podejściem producentów i usługodawców a konsumentów i klientów. Widać tu - na przykładzie badań szczegółowych - także specyfikę Dąbrowy. 
 
-6.1 Otoczenie gospodarcze
- na terenie Dąbrowy Górniczej funkcjonuje względnie stała liczba przedsiębiorstw – około
-12 tys. Są to przede wszystkim mikro i małe przedsiębiorstwa zatrudniające do 9 osób
-(około 94% ogółu firm),
- ze względu na funkcjonowanie w mieście i jego otoczeniu dużych przedsiębiorstw,
-dąbrowianie odznaczają się stosunkowo niskim poziomem przedsiębiorczości – na każde
-1000 mieszkańców przypada zaledwie około 101 firm, jest to poziom niższy niż w miastach
-takich jak Sosnowiec (112), czy Będzin (118),
- wśród dąbrowskich firm około 1/3 stanowią firmy o profilu handlowym, udział firm
-z branży kreatywnej oraz rzemieślniczej jest mocno ograniczony i waha się w granicach
-kilku procent,
- blisko 60% firm zarejestrowanych w Dąbrowie Górniczej prowadzi działalność na terenie
-2 dzielnic – Śródmieście oraz Gołonóg,
- zdecydowana większość dąbrowskich firm to firmy funkcjonujące powyżej 7 lat (około
-80%), z czego ponad połowa prowadzi działalność powyżej 15 lat,
- dąbrowskie firmy nastawione są przede wszystkim na rynek lokalny (48%), lub regionalny
-(20%), około 20% firm koncentruje się na rynku ogólnokrajowym, pozostałe około 10%
-prowadzi działalność międzynarodową,
- blisko połowa badanych firm, to firmy o niskich dochodach rocznych – około 1/3 do 100
-tys. zł oraz do 500 tys. zł około 17% - jest to powodowane niewielkim rozmiarem firm oraz
-ograniczonym rynkiem zbytu,
- większość badanych firm odznacza się stagnacją w zakresie zatrudniania nowych osób,
-rozszerzania asortymentu, inwestycji w firmie, czy zasięgu działania,
- firmy te nie są skłonne do współpracy z otoczeniem gospodarczym w celu rozwijania
-działalności np. instytucjami otoczenia biznesu, stowarzyszeniami przedsiębiorców oraz
-innymi podmiotami, wobec czego w najbliższych latach ich sytuacja nie ulegnie istotnej
-zmianie,
- zdaniem badanych firm Dąbrowa Górnicza jest miastem atrakcyjnym dla inwestorów,
-a najatrakcyjniejszą dzielnicą dla nowych inwestycji jest Śródmieście,
- największymi atutami Śródmieścia są natomiast duża dostępność klientów oraz niewielkie
-odległości i dobry dojazd. Wśród problemów dzielnicy upatruje się natomiast problemy
-wynikające z ruchu kołowego – brak parkingów, hałas, spaliny, korki, a także brak nowych
-klientów, wysokie czynsze oraz dużą konkurencje ze strony centrum handlowego,
- większość badanych przedsiębiorców (około 90%) uważa, że tereny DEFUM zlokalizowane
-w Śródmieściu Dąbrowy Górniczej mogą stać się w przyszłości terenami atrakcyjnymi do
-inwestowania i prowadzenia działalności gospodarczej – co może wynikać z ogólnej 
-pozytywnej oceny Śródmieścia. Warunkiem uczynienia tego miejsca atrakcyjnym jest
-jednak jego uporządkowanie i zagospodarowanie, a także co istotne częściowe
-wyłącznie/ograniczenie ruchu kołowego – stworzenie czegoś na kształt „tradycyjnego”
-rynku, po terenie którego odbywa się ruch pieszych,
- mniej więcej 1/4 przedsiębiorców z Dąbrowy Górniczej oraz 1/3 ze Śródmieścia
-potencjalnie byłaby skłonna inwestować na terenie DEFUM. Około 15% przedsiębiorców
+3. Sektor (głównie mikro i małe przedsiębiorstwa) gospodarczy jest stosunkowo słaby: 
+* "dąbrowianie odznaczają się stosunkowo niskim poziomem przedsiębiorczości" 
+* "udział firm z branży kreatywnej oraz rzemieślniczej jest mocno ograniczony"
+* "zdecydowana większość dąbrowskich firm to firmy funkcjonujące powyżej 7 lat (...) z czego ponad połowa prowadzi działalność powyżej 15 lat"
+* "blisko połowa badanych firm, to firmy o niskich dochodach rocznych" 
+* "większość badanych firm odznacza się stagnacją w zakresie zatrudniania nowych osób,
+rozszerzania asortymentu, inwestycji w firmie, czy zasięgu działania"
+* "firmy te nie są skłonne do współpracy z otoczeniem gospodarczym w celu rozwijania
+działalności"
+* "około 15% przedsiębiorców
 z miasta oraz około 25% ze Śródmieścia może rozważyć przeniesienie na teren DEFUM
-swojej działalności. Ważne jednak byłoby określenie warunków funkcjonowania na tym
-terenie, dostosowanie czynszów etc.
-6.2 Otoczenie społeczne
- z przeprowadzonych badań wynika, że zdecydowana większość mieszkańców Dąbrowy
+swojej działalności"
+
+4. Otoczenie społeczne wydaje się przyjazne zmianom:
+* zdecydowana większość mieszkańców Dąbrowy
 Górniczej, czuje się mocno związana z miastem oraz nie planuje zmiany miejsca
-zamieszkania. Może to świadczyć o ogólnie korzystnej ocenie miasta przez jego
-mieszkańców, a także stanowić duży potencjał związany z przyszłym rozwojem Dąbrowy
-Górniczej,
- Śródmieście Dąbrowy Górniczej oraz okolice Placu Wolności, stanowią miejsce chętnie
-odwiedzane przez większość dąbrowianek i dąbrowian. Zdecydowana większość badanych
-określa to miejsce jako Centrum miasta i bywa tam co najmniej raz w tygodniu,
- najchętniej w Centrum przebywają najmłodsi mieszkańcy oraz osoby zamieszkujące
-Śródmieście oraz zlokalizowane w jego pobliżu dzielnice,
- Centrum to dla mieszkańców miasta naturalne miejsce robienia zakupów, spotkań
-z rodziną i znajomymi, miejsce spędzania wolnego czasu czy korzystania z oferty
-kulturalnej. Z przeprowadzonych badań wynika zatem, że miejsce określane jako Centrum
-przez mieszkańców, stanowi miejsce w którym chętnie i naturalnie spędza się czas,
-dlatego jego przebudowa może dodatkowo sprzyjać rozwijaniu wymienianym
-aktywnościom,
- w chwili obecnej znaczący odsetek badanych osób (między 45% a 86% w zależności od
-dzielnicy) porusza się/przyjeżdża do Centrum samochodem, co może świadczyć zarówno o
-nieodpowiednim dostosowaniu oferty transportu publicznego, jak i przyzwyczajeniu
-mieszkańców do poruszania się samochodem,
- wysoki odsetek osób poruszających się/docierających do Centrum samochodem wpływa
-na najczęściej wskazywane słabości tej części miasta, wśród których wymienia się między
-innymi słabą jakość środowiska naturalnego czy brak miejsc parkingowych. Korzystnie
-natomiast oceniane są aspekty związane z dostępnością ośrodków usługowych i
-handlowych, transportem publicznym, terenami zielonymi, instytucjami kultury i
-spędzania wolnego czasu. Z przeprowadzonej diagnozy wnika, iż mieszkańcy
-zdecydowanie korzystnie oceniają infrastrukturę i dostępność usług na terenie
-Śródmieścia, niewiele miejsca poświęcając jego mankamentom,
- wśród deficytów Śródmieścia i elementów wymagających poprawy mieszkańcy najczęściej
-wskazywali na kwestie związane z miejscami parkingowymi – co wynika z faktu, iż
-większość badanych po Śródmieściu porusza się samochodem. Jednakże w dalszej kolejności ich uwagi skupiały się wokół kwestii dotyczących elementów typowych dla
-miast posiadających tradycyjną zabudowę, w których centrum wyznacza rynek wokół
-którego zlokalizowane są miejsca usług gastronomicznych, lokale rozrywkowe, instytucje
-kultury i szeroko rozumiana przestrzeń publiczna,
- z badań przeprowadzonych wśród uczniów szkół średnich wynika, iż Dąbrowa Górnicza
+zamieszkania"
+* "Śródmieście Dąbrowy Górniczej oraz okolice Placu Wolności, stanowią miejsce chętnie
+odwiedzane przez większość dąbrowianek i dąbrowian", a "najchętniej w Centrum przebywają najmłodsi mieszkańcy oraz osoby zamieszkujące
+Śródmieście oraz zlokalizowane w jego pobliżu dzielnice"
+* "Dąbrowa Górnicza
 jest miastem, w którym chętnie kontynuują naukę uczniowie z miejscowości graniczących
-z miastem,
- uczniowie w przeciwieństwie do pozostałych grup objętych badaniem, najczęściej
-poruszają się po mieście transportem publicznym oraz rowerami, różnie natomiast
-oceniają jakość dostępnych w tym zakresie rozwiązań,
- samo centrum Dąbrowy Górniczej jest dla uczniów nie tylko miejscem, w którym
+z miastem", a "samo centrum Dąbrowy Górniczej jest dla uczniów nie tylko miejscem, w którym
 korzystają ze szkół, lecz także miejscem w którym robią zakupy, spędzają czas wolny oraz
 spotykają się z rodziną i znajomymi – dotyczy to nie tylko uczniów zamieszkujących
-Dąbrowę Górniczą, lecz także mieszkańców miast ościennych,
- uczniowie i uczennice podobnie jak badane osoby dorosłe zwracają szczególną uwagę na
+Dąbrowę Górniczą, lecz także mieszkańców miast ościennych"
+* "uczniowie i uczennice podobnie jak badane osoby dorosłe zwracają szczególną uwagę na
 brak miejsc spędzania wolnego czasu, a także duży ruch kołowy i związane z nim
-zanieczyszczenie,
- w przypadku studentów uczelni wyższych, na szczególną uwagę zasługuje fakt, iż Dąbrowa
+zanieczyszczenie"
+* "w przypadku studentów uczelni wyższych, na szczególną uwagę zasługuje fakt, iż Dąbrowa
 Górnicza jest miejscem, które odwiedzają chętnie przede wszystkim mieszkańcy miast
-zagłębiowskich oraz miejscowości usytuowanych na północ i wschód od miasta,
- celem wizyt w Dąbrowie Górniczej studentów (osób pełnoletnich spoza miasta) jest nie
-tylko uczelnia, ale przede wszystkim zakupy i udział w imprezach kulturalnych. Dla osób
-spoza Dąbrowy Górniczej miasto jawi się przede wszystkim jako dobrze skomunikowany
-ośrodek handlowy, w którym niestety brakuje miejsc parkingowych, pojawiają się korki
-uliczne oraz brakuje oferty spędzania wolnego czasu,
+zagłębiowskich oraz miejscowości usytuowanych na północ i wschód od miasta", zaś "celem wizyt w Dąbrowie Górniczej studentów (osób pełnoletnich spoza miasta) jest nie
+tylko uczelnia, ale przede wszystkim zakupy i udział w imprezach kulturalnych".
+
 6.3 Proces rewitalizacji DEFUM
  jedną z podstawowych trudności związanych z planowanym procesem rewitalizacji
 Śródmieścia Dąbrowy Górniczej, może okazać się mocno ograniczony zasób informacji jaki
