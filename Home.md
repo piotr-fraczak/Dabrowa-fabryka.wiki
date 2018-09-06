@@ -17,7 +17,7 @@
 
 - [[Proces, Program, Projekt]]
 
-## III. Badania
+## III. Model kompleksowej analizy obszaru zdegradowanego
 
 - [[Rewitalizacja jako polityka publiczna]]
 
@@ -26,9 +26,11 @@
 
 - [[Co z tego wynika - model 1]]
 
-## IV. W poszukiwaniu alternatyw
+## IV. Model partycypacyjnego wypracowania modelu funkcjonalnego
 
-- [[Wizja społeczna]]
+W poszukiwaniu alternatyw
+
+- [[Wizja społeczna]] 
 
 - [[Wizja profesjonalistów]]
 
