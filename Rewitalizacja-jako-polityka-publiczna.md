@@ -18,6 +18,8 @@ Badania miały objąć otoczenie gospodarcze, otoczenie społeczne i zakres proc
 
 ## Polityki oparte na faktach
 
+
+
 ## Polityki oparte o konsensus 
 
 
