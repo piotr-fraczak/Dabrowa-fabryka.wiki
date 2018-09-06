@@ -88,12 +88,34 @@ instytucji publicznych, organizacji pozarządowych oraz mieszkańców aktywnie
 włączających się w działalność na rzecz miasta. 
 
 ## Wyniki
+Próbując zaprezentować wnioski i rekomendacje z przeprowadzonych badań postaram się wybrać te najistotniejsze:
+ 
+1. Badanie pokazało, że centrum to obszar znacznie szerszy od zakładanego i obejmuje co najmniej cztery części, które zostały podzielone na sfery zakupów, 3 maja, sportu i rekreacji oraz kultury i rozrywki
 
-6. Wnioski i rekomendacje z przeprowadzonych badań
-W przedmiotowym rozdziale w sposób skrótowy zaprezentowane zostały najważniejsze
-wnioski i rekomendacje wynikające z przeprowadzonego procesu badawczego. Wnioski
-zawarte w podsumowaniu, podzielone zostały na bloki odpowiadające poszczególnym
-rozdziałom raportu.
+2. W obszarze okolic DEFUM i Pałacu Kultury (nazwana strefą kultury i rozrywki). 
+
+>>Z perspektywy mieszkańców, organizacji pozarządowych, osób zaangażowanych
+społecznie i części instytucji publicznych, jednym z priorytetów rewitalizacji
+Śródmieścia powinno być ograniczenie ruchu kołowego na terenie Placu Wolności,
+zminimalizowanie barier w przemieszczaniu się mieszkańców pomiędzy strefą sportu
+i rekreacji a strefą kultury i rozrywki (oraz pozostałymi strefami), a także uczynienie
+z tego obszaru nowej wizytówki miasta. Zdaniem badanych teren ten może spełniać
+funkcje „quazirynkowe”, tj. przestrzeni publicznej dostępnej dla ogółu mieszkańców,
+na terenie której w stosunkowo krótkim czasie może zacząć tworzyć się „nowe
+centrum miasta”<< s. 46
+
+>>W przeciwieństwie do wymienionej powyżej grupy, priorytetem działań
+rewitalizacyjnych zdaniem lokalnych przedsiębiorców, powinny być inwestycje na
+terenie DEFUM. Przedsiębiorcy argumentują tą decyzję obawą przed skutkami
+ograniczenia ruchu kołowego – „w jaki sposób klienci dotrą do Centrum”, „kto będzie
+chciał przyjechać do Centrum, jak nie będzie mógł dojechać własnym autem” oraz
+realnymi trudnościami w zakresie dostępności do nowych lokali usługowych, nowych
+miejsc pod inwestycje. Co istotne przedsiębiorcy (w dużej mierze ze względu na profil
+działalności oraz słabość finansową lokalnego rynku [...])
+zakładają, że głównym inwestorem na terenie byłej fabryki DEFUM będzie sektor
+publiczny. <<
+
+
 6.1 Otoczenie gospodarcze
  na terenie Dąbrowy Górniczej funkcjonuje względnie stała liczba przedsiębiorstw – około
 12 tys. Są to przede wszystkim mikro i małe przedsiębiorstwa zatrudniające do 9 osób
