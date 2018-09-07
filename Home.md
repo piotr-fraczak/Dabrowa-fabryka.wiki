@@ -3,7 +3,7 @@
 
 # Spis treści
 
-## I. [[Wstęp]]
+## I. Wstęp
 
 [[Krótko o zamierzeniach]]
 
