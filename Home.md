@@ -1,7 +1,4 @@
-# "O tym jak Dąbrowianie Fabrykę swoją rewitalizowali"
-
-
-# Spis treści
+# "O tym jak Dąbrowianie Fabrykę swoją rewitalizowali - spis treści
 
 ## I. Wstęp
 
