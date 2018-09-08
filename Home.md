@@ -14,12 +14,24 @@
 [[Kalendarium]]
 
 
-
 ## II. Kontekst
+
+### element "bycia na szlaku"
+
+[[Wprowadzenie]]
+
+[[Układ przestrzenny]]
+
+[[Tradycje społeczne]]
+
 
 - [[Historia - ludzie, przestrzeń]]
 
+### krajowy model rewitalizacji
+
 - [[Rzecz o rewitalizacji]]
+
+### lokalny model tworzenia polityk publicznych
 
 - [[Proces, Program, Projekt]]
 
