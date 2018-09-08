@@ -22,6 +22,9 @@
 
 [[Układ przestrzenny]]
 
+[[Tradycje społeczne]]
+
+
 
 ### II.2 krajowy model rewitalizacji
 
