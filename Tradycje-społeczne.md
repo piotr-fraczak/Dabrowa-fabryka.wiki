@@ -9,3 +9,5 @@ Oczywiście nie jest jakiś pełen determinizm historyczny, który mówi, że ni
 Historia społeczna Dąbrowy wiąże się z kilkoma zasadniczymi czynnikami. Jest ona oczywiście powiązana z historią ziem do których należała. A odróżniała się ona od sąsiadującego Górnego Śląska granicą zaborów, granica województw w II RP, a nawet wewnętrznej granicy w ramach III Rzeszy.
 
 Ale też na tle biednej i wiejskiej Kongresówki, Zagłębie obok Warszawą i Łodzi było wyspą przemysłu i... aktywności. Na pytanie, czy ta historia ma nadal wpływ na dzisiejsze życie, odpowiedzią jest Fabryka Pełna Życia, która swoim usytuowaniem, swoimi budynkami, a także w jakimś sensie swoją historią narzuciła nam ramy rewitalizacji.
+
+zapas [[Społeczna historia Dąbrowy]]
