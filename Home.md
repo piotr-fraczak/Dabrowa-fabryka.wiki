@@ -16,22 +16,18 @@
 
 ## II. Kontekst
 
-### element "bycia na szlaku"
+### II.1 element "bycia na szlaku"
 
 [[Wprowadzenie]]
 
 [[Układ przestrzenny]]
 
-[[Tradycje społeczne]]
 
-
-- [[Historia - ludzie, przestrzeń]]
-
-### krajowy model rewitalizacji
+### II.2 krajowy model rewitalizacji
 
 - [[Rzecz o rewitalizacji]]
 
-### lokalny model tworzenia polityk publicznych
+### II.3 lokalny model tworzenia polityk publicznych
 
 - [[Proces, Program, Projekt]]
 
