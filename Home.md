@@ -13,6 +13,8 @@
 
 ## II. Kontekst
 
+? O fabryce
+
 ### II.1 element "bycia na szlaku"
 
 [[Wprowadzenie]]
