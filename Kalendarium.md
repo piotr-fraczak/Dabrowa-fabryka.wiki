@@ -20,11 +20,11 @@ Obrabiarki z Dąbrowy były eksportowane do wielu krajów świata, miedzy innymi
 
 Ma fabryka swoją historię i w czasie Solidarności, i - co ciekawe, a może nawet symboliczne - a uroczystości poświęcenia Sztandaru NSZZ-Solidarność przy Defum wyznaczono na dzień 13-go grudnia 1981 r - dzień wprowadzenia stanu wojennego...
 
-Transformacja systemowa i przejście do gospodarki rynkowej miało oczywiście konsekwencje dla przedsiębiorstw państwowych. W styczniu 2015 r. Wojewoda Śląski zlikwidował Dąbrowską Fabrykę Obrabiarek „Defum" - ostatnie przedsiębiorstwo państwowego w województwie. 
+Transformacja systemowa i przejście do gospodarki rynkowej miało oczywiście konsekwencje dla przedsiębiorstw państwowych. W styczniu 2015 r. zakończył się powolny proces upadku. Wojewoda Śląski zlikwidował Dąbrowską Fabrykę Obrabiarek „Defum" - ostatnie przedsiębiorstwo państwowego w województwie. 
 
 ## Życie po życiu
 
-Tak
+Tak oto w 
 
 
 xxx
