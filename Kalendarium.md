@@ -1,6 +1,7 @@
 # Krótko o fabryce
 
 
+## Początki i rozwój
 
 To bardzo długa historia, ale początki jej są dość oczywiste. Na terenach dzisiejszego Parku Hallera już przed III rozbiorem wydobywano odkrywkowo węgiel. Powstała w tym miejscu kopalnia otrzymała w 1796 roku nazwę REDEN. Później powstają inne zakłady przemysłowe jak chociażby Huta Bankowa. Wokół nich tworzą się osiedla i infrastruktura miejska. W 1848 na teren Dąbrowy zawitała kolej. Rozwój miejscowości - przypomnijmy Dąbrowa staje się miastem dopiero w 1916 roku - jest w dużej mierze niekontrolowany. Stanowi tło (w sensie dosłownym i przenośnym) naszej historii. 
 
@@ -17,14 +18,19 @@ Z kolei od 1970 roku "Dąbrowska Fabryka Obrabiarek" została włączona do "Kom
 
 Obrabiarki z Dąbrowy były eksportowane do wielu krajów świata, miedzy innymi na bardzo wymagające rynki w USA, Anglii, Niemiec i Japonii.
 
+Ma fabryka swoją historię i w czasie Solidarności, i - co ciekawe, a może nawet symboliczne - a uroczystości poświęcenia Sztandaru NSZZ-Solidarność przy Defum wyznaczono na dzień 13-go grudnia 1981 r - dzień wprowadzenia stanu wojennego...
+
+Transformacja systemowa i przejście do gospodarki rynkowej miało oczywiście konsekwencje dla przedsiębiorstw państwowych. W styczniu 2015 r. Wojewoda Śląski zlikwidował Dąbrowską Fabrykę Obrabiarek „Defum" - ostatnie przedsiębiorstwo państwowego w województwie. 
+
+## Życie po życiu
+
+Tak
+
 
 xxx
 ## 2015
 
-styczeń 2015 r.
-Likwidacja przez Wojewodę Śląskiego ostatniego przedsiębiorstwa
-państwowego w województwie – Dąbrowskiej Fabryki Obrabiarek
-„Defum”.
+
 
 28 października 2015 r.
 Powołanie przez Zbigniewa Podrazę, Prezydenta Dąbrowy Górniczej, zespołu
