@@ -39,10 +39,15 @@ Decyzja została podjęta, ale na nią składało się wiele różnych działań
 
 Budynki fabryczne (a właściwie tereny wokół nich - gdyż względy bezpieczeństwa nie pozwalały na szerokie otwarcie pomieszczeń) "przyłączone do miasta" zaczęły żyć własnym życiem - o tym w dalej. Jednak praca nad programowaniem rewitalizacji dopiero się zaczęła. 
 
+Zgodnie z projektem istotą podejmowanych działań miało być "kształtowanie przestrzeni miejskiej", w tym szczególności 
+* "przywracanie znaczenia centralnemu fragmentowi śródmieścia jako ważnego centrum funkcjonalnego i miejsca spotkań;
+*organizowanie nowej struktury podziału nieruchomości (scalania i podziału) w obszarze DEFUM w celu przygotowania go do przejęcia nowych funkcji
+* stworzenie systemu gospodarowania gminnym zasobem nieruchomości wz obszaru DEFUM na potrzeby efektywnego programowania i sprawnej realizacji procesu rewitalizacji;
+* organizowanie atrakcyjnych przestrzeni publicznych i ciągów komunikacyjnych w centralnym fragmencie śródmiescia Dąbrowy Górniczej". 
 
 Wydział Organizacji Pozarządowych i Aktywności Obywatelskiej 
 
-26.09.2016r. zaproszenie na składanie ofert na zadanie "Opracowanie metodologii i przeprowadzenie pilotażu działań włączających mieszkańców Dąbrowy Górniczej w proces rewitalizacji"
+26.09.2016r. zaproszenie na składanie ofert na zadanie "Opra cowanie metodologii i przeprowadzenie pilotażu działań włączających mieszkańców Dąbrowy Górniczej w proces rewitalizacji"
 
 28.10.2016  zaproszenie na składanie ofert na zadanie Opracowanie pogłębionej diagnozy Priorytetowego Obszaru Rewitalizacji CENTRUM na potrzeby realizacji projektu „Fabryka Pełna Życia-rewitalizacja śródmieścia Dąbrowy Górniczej” współfinansowanego ze środków Unii Europejskiej w ramach Programu Operacyjnego Pomoc Techniczna 2014-2020.
 
