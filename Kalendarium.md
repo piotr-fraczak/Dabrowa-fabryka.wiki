@@ -18,24 +18,29 @@ Z kolei od 1970 roku "Dąbrowska Fabryka Obrabiarek" została włączona do "Kom
 
 Obrabiarki z Dąbrowy były eksportowane do wielu krajów świata, miedzy innymi na bardzo wymagające rynki w USA, Anglii, Niemiec i Japonii.
 
-Ma fabryka swoją historię i w czasie Solidarności, i - co ciekawe, a może nawet symboliczne - a uroczystości poświęcenia Sztandaru NSZZ-Solidarność przy Defum wyznaczono na dzień 13-go grudnia 1981 r - dzień wprowadzenia stanu wojennego...
+Ma fabryka swoją historię i w czasie Solidarności, i - co ciekawe, a może nawet symboliczne - a uroczystości poświęcenia Sztandaru NSZZ-Solidarność przy "Defum" wyznaczono na dzień 13-go grudnia 1981 r - dzień wprowadzenia stanu wojennego...
 
-Transformacja systemowa i przejście do gospodarki rynkowej miało oczywiście konsekwencje dla przedsiębiorstw państwowych. W styczniu 2015 r. zakończył się powolny proces upadku. Wojewoda Śląski zlikwidował Dąbrowską Fabrykę Obrabiarek „Defum" - ostatnie przedsiębiorstwo państwowego w województwie. 
+Transformacja systemowa i przejście do gospodarki rynkowej miało oczywiście konsekwencje dla przedsiębiorstw państwowych. W styczniu 2015 r. zakończył się powolny proces upadku „Defum", choć załoga nie poddawała się bez walki. Jeszcze w 2004, pod zarządem komisarycznym, walczono o przetargi, a Tomasz Derda wspomina "W Defum z tych powodów cala załoga przechodziła szereg stresów i nikomu nie życzymy takich przeżyć. Były okresy gorsze i lepsze. Napewno ten kontrakt (chodzi o przetarg ogłoszony przez Damel- przyp. PF) i jeszcze kilka innych gdzie również wybrano wariant niemiecki mogły poprawić kondycje DEFUM i sytuacje załogi, która cały czas dzielnie walczyła o swoje stanowiska pracy. To najlepiej rozumieją fabryki i ich pracownicy którzy przchodzili podobna traumę i w dodatku wszyscy się od nich odwracali. DEFUM, takie stresy przeżywało najdłużej". Wojewoda Śląski zlikwidował Dąbrowską Fabrykę Obrabiarek - ostatnie przedsiębiorstwo państwowego w województwie. 
 
 ## Życie po życiu
 
-Tak oto w 
+Tak oto - położone w centralnym miejscu Dąbrowy, pomiędzy parkiem Hallera i Pałcem Kultury a dworcem kolejowym -  ogrodzone i niedostępne 4 hektary terenu z budynkami fabrycznymi mogły stać się dla miasta problemem - spowodować dalszą, niekontrolowaną zabudowę centrum. Jednak problem - dla aktywnych i przedsiębiorczych - może stać się szansą - szczególnie gdy umie się wykorzystać sprzyjające okoliczności. Taką okolicznością był ogłoszony  w kwietniu 2015 roku przez Ministerstwo Infrastruktury i Rozwoju konkurs dla samorządów: "Modelowa rewitalizacja miast".
 
 
-xxx
-## 2015
+### Decyzja
+
+Decyzja została podjęta, ale na nią składało się wiele różnych działań. Do 1 czerwca trzeba było złożyć fiszkę projektową.  Od października działał powołany przez prezydenta zespół ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. Gdy więc 17 grudnia 2015 r. Zbigniew Podraza, prezydent Dąbrowy Górniczej podpisał akt notarialny na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł) prace nad projektem szły już pełną parą. W lutym opracowano inwentaryzację budynków, opinie techniczną oraz przeprowadzono skaning 3D budynków, choć przecież wcale nie było pewne czy wniosek wygra konkurencję. Prawdziwe decyzje wiążą się zawsze z pewnym ryzykiem.
+
+### Burzenie murów / / otwarcie się 
+
+21 marca 2016 r. ogłoszono wyniki konkursu - Dąbrowa Górnicza otrzymuje fundusze w wysokości niemal 4 mln zł na realizację zgłoszonych przez siebie projektów: na opracowanie dokumentacji, zlecenie badań, zorganizowanie konsultacji... Dotacja nie przewiduje działań inwestycyjnych, a potrzeby są od zaraz. Trzeba wyburzyć budynki niemających żadnych walorów architektonicznych i historycznych, zabezpieczyć budynki zabytkowe, uporządkować cały teren fabryki i... zburzyć mur oddzielając teren od miasta i mieszkańców. Udaje się 18 sierpnia 2016 r. z okazji 100 lecia nadania Dąbrowie praw miejskich następuje otwarcie i udostępnienie terenu wszystkim dąbrowianom. Symbolicznego wymiaru nabiera odsłonięcie (ufundowanej przez mieszkańców) tablicy pamiątkowej przypominającą historię Komitetu Obywatelskiego i Straży Obywatelskiej z lat 1914-1915. 
+
+### Życie po życiu 
+
+Budynki fabryczne (a właściwie tereny wokół nich - gdyż względy bezpieczeństwa nie pozwalały na szerokie otwarcie pomieszczeń) "przyłączone do miasta" zaczęły żyć własnym życiem - o tym w dalej. Jednak praca nad programowaniem rewitalizacji dopiero się zaczęła. 
 
 
 
-28 października 2015 r.
-Powołanie przez Zbigniewa Podrazę, Prezydenta Dąbrowy Górniczej, zespołu
-ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja
-śródmieścia Dąbrowy Górniczej”.
 
 listopad/grudzień 2015 r.
 Prace nad projektem „Fabryka Pełna Życia – rewitalizacja…” bazujące na dyskusji
@@ -43,36 +48,15 @@ i warsztatach konsultacyjnych z interesariuszami projektu: przedsiębiorcami,
 organizacjami pozarządowymi, mieszkańcami i instytucjami działającymi w bliskim
 sąsiedztwie Defum
 
-17 grudnia 2015 r.
-Podpisanie przez prezydenta Dąbrowy Górniczej aktu notarialnego
-na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł).
+
 
 ## 2016
 
 luty 2016 r.
-Opracowanie inwentaryzacji budynków, opinii technicznej oraz przeprowadzenie
-skaningu 3D budynków znajdujących się na terenie dawnej fabryki
-obrabiarek.
 
-21 marca 2016 r.
-Ogłoszenie wyników konkursu. Dąbrowa Górnicza z niemal 4 mln zł znajduje się
-w gronie 20 miast uzyskujących fundusze na realizację zgłoszonych przez siebie
-projektów; środki można wykorzystać na opracowanie dokumentacji, zlecenie
-badań, zorganizowanie konsultacji (zakaz finansowania z tego źródła „twardych”
-działań inwestycyjnych).
 
-maj/lipiec 2016 r.
-Wyburzenie budynków niemających żadnych walorów architektonicznych
-i historycznych, zabezpieczenie zabytkowych budynków, budowa oświetlenia i uporządkowanie całego terenu fabryki.
 
-sierpień 2016 r.
-Podpisanie umowy z Ministerstwem Rozwoju na realizację projektu
-„Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”
 
-**18 sierpnia 2016 r.**
-**Otwarcie i udostępnienie terenu wszystkim dąbrowianom – w historii**
-**Dąbrowskiej Fabryki Obrabiarek „Defum” zaczyna się nowy rozdział**
-**pod hasłem „Fabryka Pełna Życia”.**
 
 _sierpień 2016 r. – nadal_
 _Działania animacyjne ożywiające przestrzeń fabryki (liczne inicjatywy_
