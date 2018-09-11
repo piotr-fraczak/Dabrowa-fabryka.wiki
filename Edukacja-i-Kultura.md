@@ -1,5 +1,7 @@
 ### Notatki 
 
+Kurier Warszawski 28 czerwca 1910.. towarzystwo krajoznawcze https://www.facebook.com/photo.php?fbid=10208505933004423&set=gm.150124482311403&type=3&theater&ifg=1
+
 
 1900 Żydowskie Towarzystwo Muzyczne
 
