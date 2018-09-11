@@ -8,6 +8,13 @@
 
 [[Krotko o procesach społecznych i politykach publicznych]]
 
+### Krótko o fabryce
+
+[[Początki i rozwój]]
+
+[[Założenia rewitalizacji]]
+
+
 [[Kalendarium]]
 
 
