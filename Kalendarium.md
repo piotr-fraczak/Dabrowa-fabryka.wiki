@@ -31,16 +31,20 @@ Tak oto - położone w centralnym miejscu Dąbrowy, pomiędzy parkiem Hallera i 
 
 Decyzja została podjęta, ale na nią składało się wiele różnych działań. Do 1 czerwca trzeba było złożyć fiszkę projektową.  Od października działał powołany przez prezydenta zespół ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. Gdy więc 17 grudnia 2015 r. Zbigniew Podraza, prezydent Dąbrowy Górniczej podpisał akt notarialny na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł) prace nad projektem szły już pełną parą. W lutym opracowano inwentaryzację budynków, opinie techniczną oraz przeprowadzono skaning 3D budynków, choć przecież wcale nie było pewne czy wniosek wygra konkurencję. Prawdziwe decyzje wiążą się zawsze z pewnym ryzykiem.
 
-### Burzenie murów / / otwarcie się 
+### Burzenie murów 
 
 21 marca 2016 r. ogłoszono wyniki konkursu - Dąbrowa Górnicza otrzymuje fundusze w wysokości niemal 4 mln zł na realizację zgłoszonych przez siebie projektów: na opracowanie dokumentacji, zlecenie badań, zorganizowanie konsultacji... Dotacja nie przewiduje działań inwestycyjnych, a potrzeby są od zaraz. Trzeba wyburzyć budynki niemających żadnych walorów architektonicznych i historycznych, zabezpieczyć budynki zabytkowe, uporządkować cały teren fabryki i... zburzyć mur oddzielając teren od miasta i mieszkańców. Udaje się 18 sierpnia 2016 r. z okazji 100 lecia nadania Dąbrowie praw miejskich następuje otwarcie i udostępnienie terenu wszystkim dąbrowianom. Symbolicznego wymiaru nabiera odsłonięcie (ufundowanej przez mieszkańców) tablicy pamiątkowej przypominającą historię Komitetu Obywatelskiego i Straży Obywatelskiej z lat 1914-1915. 
 
-### Życie po życiu 
+### Fabrykowanie fabryki
 
 Budynki fabryczne (a właściwie tereny wokół nich - gdyż względy bezpieczeństwa nie pozwalały na szerokie otwarcie pomieszczeń) "przyłączone do miasta" zaczęły żyć własnym życiem - o tym w dalej. Jednak praca nad programowaniem rewitalizacji dopiero się zaczęła. 
 
 
+Wydział Organizacji Pozarządowych i Aktywności Obywatelskiej 
 
+26.09.2016r. zaproszenie na składanie ofert na zadanie "Opracowanie metodologii i przeprowadzenie pilotażu działań włączających mieszkańców Dąbrowy Górniczej w proces rewitalizacji"
+
+28.10.2016  zaproszenie na składanie ofert na zadanie Opracowanie pogłębionej diagnozy Priorytetowego Obszaru Rewitalizacji CENTRUM na potrzeby realizacji projektu „Fabryka Pełna Życia-rewitalizacja śródmieścia Dąbrowy Górniczej” współfinansowanego ze środków Unii Europejskiej w ramach Programu Operacyjnego Pomoc Techniczna 2014-2020.
 
 listopad/grudzień 2015 r.
 Prace nad projektem „Fabryka Pełna Życia – rewitalizacja…” bazujące na dyskusji
