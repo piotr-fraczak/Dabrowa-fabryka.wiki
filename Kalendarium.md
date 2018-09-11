@@ -41,7 +41,7 @@ Budynki fabryczne (a właściwie tereny wokół nich - gdyż względy bezpiecze�
 
 Zgodnie z projektem istotą podejmowanych działań miało być "kształtowanie przestrzeni miejskiej", w tym szczególności 
 * "przywracanie znaczenia centralnemu fragmentowi śródmieścia jako ważnego centrum funkcjonalnego i miejsca spotkań;
-*organizowanie nowej struktury podziału nieruchomości (scalania i podziału) w obszarze DEFUM w celu przygotowania go do przejęcia nowych funkcji
+* organizowanie nowej struktury podziału nieruchomości (scalania i podziału) w obszarze DEFUM w celu przygotowania go do przejęcia nowych funkcji
 * stworzenie systemu gospodarowania gminnym zasobem nieruchomości wz obszaru DEFUM na potrzeby efektywnego programowania i sprawnej realizacji procesu rewitalizacji;
 * organizowanie atrakcyjnych przestrzeni publicznych i ciągów komunikacyjnych w centralnym fragmencie śródmiescia Dąbrowy Górniczej". 
 
