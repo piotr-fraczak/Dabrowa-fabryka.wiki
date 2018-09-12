@@ -8,6 +8,8 @@
 
 [[Krotko o procesach społecznych i politykach publicznych]]
 
+## II. Kontekst
+
 ### Krótko o fabryce
 
 [[Początki i rozwój]]
@@ -16,11 +18,6 @@
 
 
 [[Kalendarium]]
-
-
-## II. Kontekst
-
-? O fabryce
 
 ### II.1 element "bycia na szlaku"
 
