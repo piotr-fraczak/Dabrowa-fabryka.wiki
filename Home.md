@@ -19,7 +19,7 @@
 
 [[Kalendarium]]
 
-### II.1 element "bycia na szlaku"
+### II.1 Model "bycia na szlaku"
 
 [[Wprowadzenie]]
 
@@ -27,6 +27,7 @@
 
 [[Tradycje społeczne]]
 
+[[Model współpracy]]
 
 
 ### II.2 krajowy model rewitalizacji
@@ -47,6 +48,10 @@
 - [[Co z tego wynika - model 1]]
 
 ## IV. Model partycypacyjnego wypracowania modelu funkcjonalnego
+
+[[Model konsultacji]]
+
+[[Model partnerstwa]]
 
 W poszukiwaniu alternatyw
 
