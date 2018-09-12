@@ -11,5 +11,10 @@ jakim znaleźli się (lub znajdują zazwyczaj) w śródmieściu miasta oraz uchw
 podstawowych potrzeb i oczekiwań wobec centrum Dąbrowy Górniczej". [http://fabrykapelnazycia.pl/show/2017-10-26_17-14-33-754726/Opracowanie%20zbiorcze%20zawieraj%C4%85ce%20scenariusze%20dzia%C5%82a%C5%84_Fabryka%20Pe%C5%82na%20%C5%BBycia_v2-1.pdf]
 
 
+Nie mamy więc tradycyjnie rozumianych konsultacji. Nie ma propozycji rozwiązań, do których mają się odnieść (zaakceptować, odrzucić lub wnieść uwagi) mieszkańcy. Dotyczyło to pierwszego etapu konsultacji i częściowo powtórzone zostało w ramach opracowywania przez PRONOBIS STUDIO koncepcji funkcjonalno-przestrzennej wraz z przeprowadzeniem procesu partycypacji społecznej w ramach realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. 
 
-Nie mamy więc tradycyjnie rozumianych konsultacji. Nie ma propozycji rozwiązań, do których mają się odnieść (zaakceptować, odrzucić lub wnieść uwagi) mieszkańcy. Element tych tradycyjnych konsultacji  
+Warto przyjrzeć się temu procesowi dokładniej. Interesują nas nie tyle wyniki co model konsultacji i sposób przeprowadzenia. 
+
+## Propozycje Stoczni i pilotaż
+
+## 
