@@ -6,9 +6,19 @@ Tak oto - położone w centralnym miejscu Dąbrowy, pomiędzy parkiem Hallera i 
 
 ### Decyzja
 
-Decyzja została podjęta, ale na nią składało się wiele różnych działań. Do 1 czerwca trzeba było złożyć fiszkę projektową.  Od października działał powołany przez prezydenta zespół ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. Gdy więc 17 grudnia 2015 r. Zbigniew Podraza, prezydent Dąbrowy Górniczej podpisał akt notarialny na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł) prace nad projektem szły już pełną parą. W lutym opracowano inwentaryzację budynków, opinie techniczną oraz przeprowadzono skaning 3D budynków, choć przecież wcale nie było pewne czy wniosek wygra konkurencję. Prawdziwe decyzje wiążą się zawsze z pewnym ryzykiem.
+Decyzja została podjęta, ale na nią składało się wiele różnych działań. Do 1 czerwca trzeba było złożyć fiszkę projektową.  Od października działał powołany przez prezydenta zespół ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. Gdy więc 17 grudnia 2015 r. Zbigniew Podraza, prezydent Dąbrowy Górniczej podpisał akt notarialny na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł) prace nad projektem szły już pełną parą. W lutym opracowano inwentaryzację budynków, opinie techniczną oraz przeprowadzono skaning 3D budynków, choć przecież wcale nie było pewne czy wniosek wygra konkurencję. Prawdziwe decyzje wiążą się zawsze z pewnym ryzykiem. **Podstawowym założeniem było mieszkam, działam itp. **
 
-posiłkowanie sie ekspertami: panel dyskusyjny w dniu 1 grudnia 2015 r dotyczący
+* SPRAWOZDANIE Z WARSZTATÓW WYJAZDOWYCH DĄBROWSKIEGO FORUM ORGANIZACJI
+POZARZĄDOWYCH
+6-7 listopada 2015r. http://fabrykapelnazycia.pl/show/2017-06-27_15-57-33-670602/dokument(11).pdf
+
+* RAPORT Z WARSZTATÓW Z INTERESARIUSZAMI
+PROJEKTU „FABRYKA PEŁNA ŻYCIA”
+10 grudnia 2015 http://fabrykapelnazycia.pl/show/2017-06-27_15-57-33-761556/dokument(12).pdf Założono bowiem, że
+uczestnicy pracować będą w 4 grupach tematycznych: jestem sąsiadem, chcę tu działać, chcę tu
+prowadzić biznes oraz chcę tu spędzać wolny czas. W spotkaniu wzięło udział około 70 osób.
+
+* posiłkowanie sie ekspertami: panel dyskusyjny w dniu 1 grudnia 2015 r dotyczący
 założeń zawartych w fiszce projektowej „Fabryka pełna życia – rewitalizacja śródmieścia
 Dąbrowy Górniczej”, por.  mgr inż. arch. Paweł Jaworski
 REKOMENDACJE EKSPERCKIE W ODNIESIENIU DO FISZKI
