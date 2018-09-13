@@ -8,6 +8,13 @@ Tak oto - położone w centralnym miejscu Dąbrowy, pomiędzy parkiem Hallera i 
 
 Decyzja została podjęta, ale na nią składało się wiele różnych działań. Do 1 czerwca trzeba było złożyć fiszkę projektową.  Od października działał powołany przez prezydenta zespół ds. przygotowania i realizacji projektu „Fabryka Pełna Życia – rewitalizacja śródmieścia Dąbrowy Górniczej”. Gdy więc 17 grudnia 2015 r. Zbigniew Podraza, prezydent Dąbrowy Górniczej podpisał akt notarialny na zakup terenów Defum za 10 proc. wartości (ok. 800 tys. zł) prace nad projektem szły już pełną parą. W lutym opracowano inwentaryzację budynków, opinie techniczną oraz przeprowadzono skaning 3D budynków, choć przecież wcale nie było pewne czy wniosek wygra konkurencję. Prawdziwe decyzje wiążą się zawsze z pewnym ryzykiem.
 
+posiłkowanie sie ekspertami: panel dyskusyjny w dniu 1 grudnia 2015 r dotyczący
+założeń zawartych w fiszce projektowej „Fabryka pełna życia – rewitalizacja śródmieścia
+Dąbrowy Górniczej”, por.  mgr inż. arch. Paweł Jaworski
+REKOMENDACJE EKSPERCKIE W ODNIESIENIU DO FISZKI
+PROJEKTOWEJ „FABRYKA PEŁNA ŻYCIA – REWITALIZACJA
+ŚRÓDMIEŚCIA DĄBROWY GÓRNICZEJ” http://fabrykapelnazycia.pl/show/2017-06-27_15-57-32-22804/dokument(10).pdf
+
 ### Burzenie murów 
 
 21 marca 2016 r. ogłoszono wyniki konkursu - Dąbrowa Górnicza otrzymuje fundusze w wysokości niemal 4 mln zł na realizację zgłoszonych przez siebie projektów: na opracowanie dokumentacji, zlecenie badań, zorganizowanie konsultacji... Dotacja nie przewiduje działań inwestycyjnych, a potrzeby są od zaraz. Trzeba wyburzyć budynki niemających żadnych walorów architektonicznych i historycznych, zabezpieczyć budynki zabytkowe, uporządkować cały teren fabryki i... zburzyć mur oddzielając teren od miasta i mieszkańców. Udaje się 18 sierpnia 2016 r. z okazji 100 lecia nadania Dąbrowie praw miejskich następuje otwarcie i udostępnienie terenu wszystkim dąbrowianom. Symbolicznego wymiaru nabiera odsłonięcie (ufundowanej przez mieszkańców) tablicy pamiątkowej przypominającą historię Komitetu Obywatelskiego i Straży Obywatelskiej z lat 1914-1915. 
