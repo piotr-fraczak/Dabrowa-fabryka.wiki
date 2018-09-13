@@ -15,6 +15,18 @@ Nie mamy więc tradycyjnie rozumianych konsultacji. Nie ma propozycji rozwiąza�
 
 Warto przyjrzeć się temu procesowi dokładniej. Interesują nas nie tyle wyniki co model konsultacji i sposób przeprowadzenia. 
 
-## Propozycje Stoczni i pilotaż
+## Kaskadowa struktura modelu
+26.09.2016 ogłoszono zaproszenie do składania ofert na zadanie "Opracowanie metodologii i przeprowadzenie pilotażu działań włączających mieszkańców Dąbrowy Górniczej w proces rewitalizacji".
+Celem zamówienia było "opracowanie modelu prowadzenia rewitalizacji"  w POR CENTRUM "poprzez wypracowanie metodologii oraz sposobu podejścia do działań rewitalizacyjnych zorientowanych na osiągnięcie jak największego efektu dla miasta-beneficjenta, z uwzględnieniem jego specyfiki oraz indywidualnych uwarunkowań. Przede wszystkim opracowanie metodologii pracy ze społecznością lokalną pozwalającej w przyszłości na partycypacyjne wypracowanie programu funkcjonalnego poprzez opracowanie i przetestowanie metod i scenariuszy pracy z mieszkańcami (m.in. poprzez warsztaty i inne metody włączenia mieszkańców w proces decyzyjny) ze szczególnym naciskiem na zbadanie potrzeb i problemów mieszkańców Dąbrowy Górniczej i budowania na jej podstawie propozycji konkretnych rozwiązań rewitalizacyjnych (z zakresu zagospodarowania przestrzennego oraz programów społecznych i gospodarczych)".
 
-## 
+W przedstawionej propozycji zakładano kaskadową formułę:
+
+1. Wypracowanie metodologii i pilotaż (opracowała Fundacja Badań i innowacji Stocznia)
+2. Wybór i przeszkolenie organizacji lokalnych do pracy ze społecznością (Stowarzyszenia Civitas, Fundacja Godne Życie)
+3. Praca ze społecznością trzema różnymi metodami - spacery badawcze, mobilne punktu konsultacyjne i debaty podwórkowe.
+
+Dzięki takiej formule efektem dodatkowym prowadzonych działań miało być połączenie doświadczenia organizacji spoza  Dąbrowy (Fundacja Stocznia) z lokalnymi zasobami. Wartością dodaną miało być zdobycie dodatkowych kompetencji przez lokalne organizacje pozarządowe. 
+
+## Spacery badawcze
+
+
