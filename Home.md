@@ -36,11 +36,13 @@
 
 ### II.3 lokalny model tworzenia polityk publicznych
 
+- [[Rewitalizacja jako polityka publiczna]]
+
+
 - [[Proces, Program, Projekt]]
 
 ## III. Model kompleksowej analizy obszaru zdegradowanego
 
-- [[Rewitalizacja jako polityka publiczna]]
 
 
 - [[Rozpoznanie bojem]]
