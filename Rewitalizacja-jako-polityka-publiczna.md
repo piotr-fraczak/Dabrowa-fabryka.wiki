@@ -17,6 +17,8 @@ Inne podejście, które wcale nie wyklucza akceptacji podejścia pierwszego, zas
 
 ### * bo są słuszne
 
+Aksjologiczne uzasadnienie mówi o partycypacji, zaangażowaniu jako ważnym elemencie systemu demokratycznego. Z tego tez powodu twierdzi się, że nawet jeśli włączanie (prawdziwe) mieszkańców w proces podejmowania decyzji nie przynosiłby realnych korzyści i tak warto by go wspierać. W tym kontekscie o partycypacji mówi się "w powiązaniu z takimi kategiriamii, jak społeczeństwo obywatelskie, zasada pomocniczości, decentralizacja, dobro wspólne, kontrola władzy, artykulacja i reprezentacja interesów. W tym podejsciu partycypacja jest widziana jako cecha dobrego państwa, dobrego ustroju politycznego"{Drążkiewicz 1999 s.1)
+
 ---
 
  który można sprowadzić do "ścieżki ośmiu kroków" {por. Bardach 2007 s 22}. Oczywiście proces ten można opisywać i w innej strukturze, ale my przyjmijmy tę. Otóż zanim podejmiemy decyzję (krok siódmy, poprzedzający ostateczna prezentacje wyników analizy) trzeba przejść pewną ścieżkę. Opisując sytuację w Dąbrowie jesteśmy dopiero w połowie drogi. W tej publikacji opisujemy jedynie pierwsze trzy kroki: 
