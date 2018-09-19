@@ -38,18 +38,6 @@ Projekt >>Fabryka Pełna Życia<< zakłada przygotowanie projektów rewitalizacy
 Badania miały objąć otoczenie gospodarcze, otoczenie społeczne i zakres procesów rewitalizacji DEFUM. 
 
 
-
-## Polityki oparte na faktach
-
-W politykach społecznych - o ile mają one być skuteczne - najważniejsze są fakty. Nie jest jednak tak, że to fakty decydują o polityce. To bardziej złożony proces. Po pierwsze im więcej znamy faktów tym częściej okaże się, że nie tworzą one podstaw do jednej polityki. Np. w obszarze rynku pracy mamy dużo bezrobotnych inwalidów i zapotrzebowanie na pracowników fizycznych. Logicznie byłoby przystosować inwalidów do pracy fizycznej, ale to może się okazać niemożliwe. Z drugiej strony mamy różnego rodzaju fakty. Faktem jest zarówno obiektywna ilość zatrudnionych urzędników w samorządzie jak i oparte o subiektywne spojrzenie przekonanie mieszkańców, że w gminie panuje przerost biurokracji.  
-
-Tak oto fakty są ważne w tworzeniu polityk publicznych (ich ignorowanie lub przegapienie może skutkować porażką planowanych działań) jednak sposób w jaki przy tworzeniu programu zinterpretuje się fakty i wykorzysta je dla planowania to dopiero właściwa polityka. Rozwiązaniem ostatniego dylematu może okazać się nie tyle restrukturyzacja etatów (chociaż należałoby przyjąć taką możliwość) co wręcz przeciwnie... zatrudnienie kolejnych pracowników, którzy w pracy ze społecznością wyjaśnią potrzebę pracy tylu urzędników i zmienią subiektywne przekonania opinii publicznej.    
-
-
-
-## Polityki oparte o konsensus 
-
-
 [[Badania zlecone]]
 
 [[Konsultacje]]
