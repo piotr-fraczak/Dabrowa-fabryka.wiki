@@ -43,7 +43,11 @@
 
 ## III. Model kompleksowej analizy obszaru zdegradowanego
 
+- [[W poszukiwaniu faktów]]
 
+- [[Analiza stanu zastanego]]
+
+- [[Badania]]
 
 - [[Rozpoznanie bojem]]
 
