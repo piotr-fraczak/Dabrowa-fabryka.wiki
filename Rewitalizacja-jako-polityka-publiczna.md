@@ -17,7 +17,7 @@ Inne podejście, które wcale nie wyklucza akceptacji podejścia pierwszego, zas
 
 ### * bo są słuszne
 
-Aksjologiczne uzasadnienie mówi o partycypacji, zaangażowaniu jako ważnym elemencie systemu demokratycznego. Z tego tez powodu twierdzi się, że nawet jeśli włączanie (prawdziwe) mieszkańców w proces podejmowania decyzji nie przynosiłby realnych korzyści i tak warto by go wspierać. W tym kontekscie o partycypacji mówi się "w powiązaniu z takimi kategiriamii, jak społeczeństwo obywatelskie, zasada pomocniczości, decentralizacja, dobro wspólne, kontrola władzy, artykulacja i reprezentacja interesów. W tym podejsciu partycypacja jest widziana jako cecha dobrego państwa, dobrego ustroju politycznego"{Drążkiewicz 1999 s.1)
+Aksjologiczne uzasadnienie mówi o partycypacji, zaangażowaniu jako ważnym elemencie systemu demokratycznego. Z tego tez powodu twierdzi się, że nawet jeśli włączanie (prawdziwe) mieszkańców w proces podejmowania decyzji nie przynosiłby realnych korzyści i tak warto by go wspierać. W tym kontekscie o partycypacji mówi się "w powiązaniu z takimi kategiriamii, jak społeczeństwo obywatelskie, zasada pomocniczości, decentralizacja, dobro wspólne, kontrola władzy, artykulacja i reprezentacja interesów. W tym podejsciu partycypacja jest widziana jako cecha dobrego państwa, dobrego ustroju politycznego" {Drążkiewicz 1999 s.1)
 
 ---
 
@@ -37,7 +37,13 @@ Projekt >>Fabryka Pełna Życia<< zakłada przygotowanie projektów rewitalizacy
 
 Badania miały objąć otoczenie gospodarcze, otoczenie społeczne i zakres procesów rewitalizacji DEFUM. 
 
+
+
 ## Polityki oparte na faktach
+
+W politykach społecznych - o ile mają one być skuteczne - najważniejsze są fakty. Nie jest jednak tak, że to fakty decydują o polityce. To bardziej złożony proces. Po pierwsze im więcej znamy faktów tym częściej okaże się, że nie tworzą one podstaw do jednej polityki. Np. w obszarze rynku pracy mamy dużo bezrobotnych inwalidów i zapotrzebowanie na pracowników fizycznych. Logicznie byłoby przystosować inwalidów do pracy fizycznej, ale to może się okazać niemożliwe. Z drugiej strony mamy różnego rodzaju fakty. Faktem jest zarówno obiektywna ilość zatrudnionych urzędników w samorządzie jak i oparte o subiektywne spojrzenie przekonanie mieszkańców, że w gminie panuje przerost biurokracji.  
+
+Tak oto fakty są ważne w tworzeniu polityk publicznych (ich ignorowanie lub przegapienie może skutkować porażką planowanych działań) jednak sposób w jaki przy tworzeniu programu zinterpretuje się fakty i wykorzysta je dla planowania to dopiero właściwa polityka. Rozwiązaniem ostatniego dylematu może okazać się nie tyle restrukturyzacja etatów (chociaż należałoby przyjąć taką możliwość) co wręcz przeciwnie... zatrudnienie kolejnych pracowników, którzy w pracy ze społecznością wyjaśnią potrzebę pracy tylu urzędników i zmienią subiektywne przekonania opinii publicznej.    
 
 
 
